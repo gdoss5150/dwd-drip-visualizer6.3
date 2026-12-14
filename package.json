@@ -1,0 +1,16 @@
+{
+  "name": "dwd-drip-visualizer",
+  "version": "24.0.0",
+  "description": "Offline photography prompt compiler and mobile studio",
+  "author": "Dough Pour Down Productions",
+  "license": "MIT",
+  "private": true,
+  "main": "src/index.js",
+  "bin": { "drip": "scripts/drip.js" },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "node --test tests/*.test.js",
+    "prompt": "node scripts/drip.js"
+  },
+  "engines": { "node": ">=20" }
+}
