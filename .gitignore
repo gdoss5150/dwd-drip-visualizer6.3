@@ -1,0 +1,10 @@
+.DS_Store
+*.swp
+.env
+.env.*
+node_modules/
+coverage/
+dist/
+*.bundle
+*.zip
+.local/

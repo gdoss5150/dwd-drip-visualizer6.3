@@ -1,0 +1,5119 @@
+[
+  {
+    "id": "cur_ceiling_corner_cctv",
+    "category": "Surveillance, found footage and camera viewpoints",
+    "family": "capture_style",
+    "role": "capture_preset",
+    "modes": "a",
+    "min": 3,
+    "name": "Ceiling-corner CCTV",
+    "visual": "High fixed security-camera angle with a wide view and restrained compression.",
+    "constraints": [
+      "opt_in",
+      "overlay_only_if_requested"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_doorbell_camera",
+    "category": "Surveillance, found footage and camera viewpoints",
+    "family": "capture_style",
+    "role": "capture_preset",
+    "modes": "a",
+    "min": 3,
+    "name": "Doorbell camera",
+    "visual": "Door-height viewpoint with wide-angle perspective around the entryway.",
+    "constraints": [
+      "opt_in",
+      "interior_or_exterior"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_peephole_camera",
+    "category": "Surveillance, found footage and camera viewpoints",
+    "family": "capture_style",
+    "role": "capture_preset",
+    "modes": "a",
+    "min": 3,
+    "name": "Peephole camera",
+    "visual": "A door-viewer perspective with pronounced fisheye curvature.",
+    "constraints": [
+      "opt_in"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_bodycam_frame",
+    "category": "Surveillance, found footage and camera viewpoints",
+    "family": "capture_style",
+    "role": "capture_preset",
+    "modes": "a",
+    "min": 3,
+    "name": "Bodycam frame",
+    "visual": "Chest-height wide-angle viewpoint with an off-center, documentary composition.",
+    "constraints": [
+      "opt_in"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_dashcam_frame",
+    "category": "Surveillance, found footage and camera viewpoints",
+    "family": "capture_style",
+    "role": "capture_preset",
+    "modes": "a",
+    "min": 3,
+    "name": "Dashcam frame",
+    "visual": "Windshield-height viewpoint with reflections on the glass and the scene ahead.",
+    "constraints": [
+      "opt_in",
+      "requires_vehicle"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_trail_camera_night_ir",
+    "category": "Surveillance, found footage and camera viewpoints",
+    "family": "capture_style",
+    "role": "capture_preset",
+    "modes": "a",
+    "min": 3,
+    "name": "Trail-camera night IR",
+    "visual": "A monochrome nighttime scene illuminated by infrared-style light.",
+    "constraints": [
+      "opt_in",
+      "low_light",
+      "monochrome_only",
+      "outdoor"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_night_vision_frame",
+    "category": "Surveillance, found footage and camera viewpoints",
+    "family": "capture_style",
+    "role": "capture_preset",
+    "modes": "a",
+    "min": 3,
+    "name": "Night-vision frame",
+    "visual": "A green low-light view with bright areas around the infrared light source.",
+    "constraints": [
+      "opt_in",
+      "low_light",
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_thermal_camera_palette",
+    "category": "Surveillance, found footage and camera viewpoints",
+    "family": "capture_style",
+    "role": "capture_preset",
+    "modes": "a",
+    "min": 3,
+    "name": "Thermal-camera palette",
+    "visual": "The scene expressed as heat-like color bands rather than ordinary color.",
+    "constraints": [
+      "opt_in",
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_webcam_still",
+    "category": "Surveillance, found footage and camera viewpoints",
+    "family": "capture_style",
+    "role": "capture_preset",
+    "modes": "a",
+    "min": 3,
+    "name": "Webcam still",
+    "visual": "A frontal, slightly soft video-call perspective with modest digital noise.",
+    "constraints": [
+      "opt_in"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_minidv_still",
+    "category": "Surveillance, found footage and camera viewpoints",
+    "family": "capture_style",
+    "role": "capture_preset",
+    "modes": "a",
+    "min": 3,
+    "name": "MiniDV still",
+    "visual": "A handheld-looking frame with modest video noise and characteristic digital softness.",
+    "constraints": [
+      "opt_in"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_vhs_camcorder_frame",
+    "category": "Surveillance, found footage and camera viewpoints",
+    "family": "capture_style",
+    "role": "capture_preset",
+    "modes": "a",
+    "min": 3,
+    "name": "VHS camcorder frame",
+    "visual": "A soft analog-video frame with a single restrained horizontal tracking band.",
+    "constraints": [
+      "opt_in",
+      "analog_capture"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_y2k_digicam_flash",
+    "category": "Surveillance, found footage and camera viewpoints",
+    "family": "capture_style",
+    "role": "capture_preset",
+    "modes": "a",
+    "min": 3,
+    "name": "Y2K digicam flash",
+    "visual": "A direct-flash snapshot with crisp nearby detail and a darker background.",
+    "constraints": [
+      "opt_in"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_disposable_camera_flash",
+    "category": "Surveillance, found footage and camera viewpoints",
+    "family": "capture_style",
+    "role": "capture_preset",
+    "modes": "a",
+    "min": 3,
+    "name": "Disposable-camera flash",
+    "visual": "A direct-flash snapshot with simple focus and an analog print texture.",
+    "constraints": [
+      "opt_in",
+      "analog_capture"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_obstructed_window_candid",
+    "category": "Surveillance, found footage and camera viewpoints",
+    "family": "capture_style",
+    "role": "capture_preset",
+    "modes": "a",
+    "min": 3,
+    "name": "Obstructed window candid",
+    "visual": "A distant subject framed through a doorway or window edge, with foreground obstruction.",
+    "constraints": [
+      "opt_in"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_high_speed_freeze",
+    "category": "Motion implied in a still",
+    "family": "motion",
+    "role": "motion_still",
+    "modes": "a",
+    "min": 4,
+    "name": "High-speed freeze",
+    "visual": "The subject or action is sharp, with droplets or fragments suspended at one instant.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_panning_blur",
+    "category": "Motion implied in a still",
+    "family": "motion",
+    "role": "motion_still",
+    "modes": "a",
+    "min": 4,
+    "name": "Panning blur",
+    "visual": "The moving subject remains sharp while the surroundings stretch into horizontal streaks.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_panning_blur",
+        "name": "panning blur",
+        "family": "motion",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_rear_curtain_flash",
+    "category": "Motion implied in a still",
+    "family": "motion",
+    "role": "motion_still",
+    "modes": "a",
+    "min": 4,
+    "name": "Rear-curtain flash",
+    "visual": "A sharp flash-lit subject with an ambient motion trail behind it.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "rear_curtain_flash",
+        "name": "rear-curtain flash",
+        "family": "motion",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_step_printing_still",
+    "category": "Motion implied in a still",
+    "family": "motion",
+    "role": "motion_still",
+    "modes": "a",
+    "min": 4,
+    "name": "Step-printing still",
+    "visual": "A recognizable subject with a few translucent motion echoes trailing a gesture.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_step_printing_still",
+        "name": "step-printing still",
+        "family": "motion",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_chronophotography",
+    "category": "Motion implied in a still",
+    "family": "motion",
+    "role": "motion_still",
+    "modes": "a",
+    "min": 4,
+    "name": "Chronophotography",
+    "visual": "Several distinct positions of the same moving subject appear in one image.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "chronophotography",
+        "name": "chronophotography",
+        "family": "motion",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_snorricam_inspired_still",
+    "category": "Motion implied in a still",
+    "family": "motion",
+    "role": "motion_still",
+    "modes": "a",
+    "min": 4,
+    "name": "Snorricam-inspired still",
+    "visual": "The subject's face stays recognizable near the center while the background blurs around it.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "snorricam_inspired_still",
+        "name": "Snorricam-inspired still",
+        "family": "motion",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_whip_pan_inspired_still",
+    "category": "Motion implied in a still",
+    "family": "motion",
+    "role": "motion_still",
+    "modes": "a",
+    "min": 4,
+    "name": "Whip-pan-inspired still",
+    "visual": "A recognizable subject sits amid horizontal streaks suggesting a sudden pan.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "whip_pan_inspired_still",
+        "name": "whip-pan-inspired still",
+        "family": "motion",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_zoom_burst_exposure",
+    "category": "Motion implied in a still",
+    "family": "motion",
+    "role": "motion_still",
+    "modes": "a",
+    "min": 4,
+    "name": "Zoom-burst exposure",
+    "visual": "Radial streaks converge toward a recognizable central subject.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_intentional_camera_movement",
+    "category": "Motion implied in a still",
+    "family": "motion",
+    "role": "motion_still",
+    "modes": "a",
+    "min": 4,
+    "name": "Intentional camera movement",
+    "visual": "The environment becomes painterly streaks while the chosen subject remains readable.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_intentional_camera_movement",
+        "name": "intentional camera movement",
+        "family": "motion",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_long_exposure_light_painting",
+    "category": "Motion implied in a still",
+    "family": "motion",
+    "role": "motion_still",
+    "modes": "a",
+    "min": 4,
+    "name": "Long-exposure light painting",
+    "visual": "Distinct light trails trace a path through a fixed nighttime scene.",
+    "constraints": [
+      "low_light"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_long_exposure_light_painting",
+        "name": "long exposure light painting",
+        "family": "motion",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_dolly_zoom_inspired_still",
+    "category": "Motion implied in a still",
+    "family": "motion",
+    "role": "motion_still",
+    "modes": "a",
+    "min": 4,
+    "name": "Dolly-zoom-inspired still",
+    "visual": "A recognizable subject stays clear while the background feels unusually stretched toward the edges.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_slit_scan_still",
+    "category": "Motion implied in a still",
+    "family": "motion",
+    "role": "motion_still",
+    "modes": "a",
+    "min": 4,
+    "name": "Slit-scan still",
+    "visual": "Color and shape stretch into bands along one frame axis; keep the face intact when a person is present.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_object_mounted_frame",
+    "category": "Motion implied in a still",
+    "family": "motion",
+    "role": "motion_still",
+    "modes": "a",
+    "min": 4,
+    "name": "Object-mounted frame",
+    "visual": "A foreground object holds a stable place in the frame while the surroundings show directional blur.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_object_mounted_frame",
+        "name": "object-mounted frame",
+        "family": "motion",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_frozen_confetti_burst",
+    "category": "Motion implied in a still",
+    "family": "motion",
+    "role": "motion_still",
+    "modes": "a",
+    "min": 4,
+    "name": "Frozen confetti burst",
+    "visual": "Individual pieces of confetti hang in the air around the subject at one instant.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_frozen_liquid_splash",
+    "category": "Motion implied in a still",
+    "family": "motion",
+    "role": "motion_still",
+    "modes": "a",
+    "min": 4,
+    "name": "Frozen liquid splash",
+    "visual": "Liquid forms a clearly defined arc or crown with droplets suspended in the air.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_locked_off_multiplicity",
+    "category": "Motion implied in a still",
+    "family": "motion",
+    "role": "motion_still",
+    "modes": "a",
+    "min": 4,
+    "name": "Locked-off multiplicity",
+    "visual": "The same recognizable subject appears in several positions within a single fixed scene.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_locked_off_multiplicity",
+        "name": "locked-off multiplicity",
+        "family": "motion",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_rotating_set_still",
+    "category": "Motion implied in a still",
+    "family": "motion",
+    "role": "motion_still",
+    "modes": "a",
+    "min": 4,
+    "name": "Rotating-set still",
+    "visual": "The room appears tilted around a normally proportioned subject; objects obey the chosen gravity.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_rotating_set_still",
+        "name": "rotating set still",
+        "family": "practical",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_light_trails_behind_a_moving_car",
+    "category": "Motion implied in a still",
+    "family": "motion",
+    "role": "motion_still",
+    "modes": "a",
+    "min": 4,
+    "name": "Light trails behind a moving car",
+    "visual": "A car remains readable while surrounding road lights trail through the dark.",
+    "constraints": [
+      "requires_vehicle",
+      "low_light"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_inverted_rainfall",
+    "category": "Surreal physics and reality bends",
+    "family": "surreal",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Inverted rainfall",
+    "visual": "Droplets rise from puddles toward the sky while the street stays grounded.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_inverted_rainfall",
+        "name": "inverted rainfall",
+        "family": "surreal",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_weightless_furniture",
+    "category": "Surreal physics and reality bends",
+    "family": "surreal",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Weightless furniture",
+    "visual": "Chairs and lamps float slightly above their usual contact points.",
+    "constraints": [
+      "interior"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_weightless_furniture",
+        "name": "weightless furniture",
+        "family": "surreal",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_cloud_floor",
+    "category": "Surreal physics and reality bends",
+    "family": "surreal",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Cloud floor",
+    "visual": "Clouds lie beneath a transparent floor supporting the subject.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_cloud_floor",
+        "name": "cloud floor",
+        "family": "surreal",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_independent_mirror_image",
+    "category": "Surreal physics and reality bends",
+    "family": "surreal",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Independent mirror image",
+    "visual": "The mirror reflection makes a different gesture while the subject stays recognizable.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_independent_mirror_image",
+        "name": "independent mirror image",
+        "family": "surreal",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_detached_shadow",
+    "category": "Surreal physics and reality bends",
+    "family": "surreal",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Detached shadow",
+    "visual": "The subject's shadow falls away from its owner in a different pose.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "detached_shadow",
+        "name": "detached shadow",
+        "family": "surreal",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_portal_puddle",
+    "category": "Surreal physics and reality bends",
+    "family": "surreal",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Portal puddle",
+    "visual": "A puddle reflects a different sky while the nearby pavement remains ordinary.",
+    "constraints": [
+      "outdoor",
+      "wet_surface"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "portal_puddle",
+        "name": "portal puddle",
+        "family": "surreal",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_held_wave",
+    "category": "Surreal physics and reality bends",
+    "family": "surreal",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Held wave",
+    "visual": "A vertical wall of water stands motionless inside a room, with a person grounded nearby.",
+    "constraints": [
+      "interior"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "held_wave",
+        "name": "held wave",
+        "family": "surreal",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_orbiting_water_ribbons",
+    "category": "Surreal physics and reality bends",
+    "family": "surreal",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Orbiting water ribbons",
+    "visual": "A single ribbon of water curves around the subject without altering their body.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_orbiting_water_ribbons",
+        "name": "orbiting water ribbons",
+        "family": "surreal",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_suspended_rain",
+    "category": "Surreal physics and reality bends",
+    "family": "surreal",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Suspended rain",
+    "visual": "Individual raindrops hang motionless around the subject.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "suspended_rain",
+        "name": "suspended rain",
+        "family": "surreal",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_frozen_shatter",
+    "category": "Surreal physics and reality bends",
+    "family": "surreal",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Frozen shatter",
+    "visual": "Fragments of a single object hang in the air at the moment of breaking.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_frozen_shatter",
+        "name": "frozen shatter",
+        "family": "surreal",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_scale_violating_moon",
+    "category": "Surreal physics and reality bends",
+    "family": "surreal",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Scale-violating moon",
+    "visual": "An oversized moon-like sphere hovers near street level.",
+    "constraints": [
+      "outdoor"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_scale_violating_moon",
+        "name": "scale-violating moon",
+        "family": "surreal",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_giant_everyday_prop",
+    "category": "Surreal physics and reality bends",
+    "family": "surreal",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Giant everyday prop",
+    "visual": "One everyday object towers over a normally proportioned subject.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_giant_everyday_prop",
+        "name": "giant everyday prop",
+        "family": "surreal",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_impossible_balance",
+    "category": "Surreal physics and reality bends",
+    "family": "surreal",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Impossible balance",
+    "visual": "A heavy object rests on a contact point that appears too small to support it.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_impossible_balance",
+        "name": "impossible balance",
+        "family": "surreal",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_day_night_paradox",
+    "category": "Surreal physics and reality bends",
+    "family": "surreal",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Day-night paradox",
+    "visual": "A brightly lit daytime sky hangs over a street dressed as night.",
+    "constraints": [
+      "outdoor"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_day_night_paradox",
+        "name": "day-night paradox",
+        "family": "surreal",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_sky_peeling_back",
+    "category": "Surreal physics and reality bends",
+    "family": "surreal",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Sky peeling back",
+    "visual": "A section of sky curls back like a sheet, revealing another sky.",
+    "constraints": [
+      "outdoor"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_sky_peeling_back",
+        "name": "sky peeling back",
+        "family": "surreal",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_reflection_mismatch",
+    "category": "Surreal physics and reality bends",
+    "family": "surreal",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Reflection mismatch",
+    "visual": "A mirror shows a different room or landscape while the real setting stays stable.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "reflection_mismatch",
+        "name": "reflection mismatch",
+        "family": "surreal",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_world_inside_a_water_drop",
+    "category": "Surreal physics and reality bends",
+    "family": "surreal",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "World inside a water drop",
+    "visual": "A tiny landscape appears inside one enlarged suspended droplet.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_world_inside_a_water_drop",
+        "name": "world inside a water drop",
+        "family": "surreal",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_liquid_mirror_floor",
+    "category": "Surreal physics and reality bends",
+    "family": "surreal",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Liquid mirror floor",
+    "visual": "A reflective liquid-like floor produces a coherent reflection of the subject.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_melting_architecture",
+    "category": "Surreal physics and reality bends",
+    "family": "surreal",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Melting architecture",
+    "visual": "A building's rigid surface sags like warm wax while the subject remains unchanged.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_melting_architecture",
+        "name": "melting architecture",
+        "family": "surreal",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_floating_islands",
+    "category": "Surreal physics and reality bends",
+    "family": "surreal",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Floating islands",
+    "visual": "A single land mass hovers above an otherwise grounded landscape.",
+    "constraints": [
+      "outdoor"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_floating_islands",
+        "name": "floating islands",
+        "family": "surreal",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_negative_space_figure",
+    "category": "Surreal physics and reality bends",
+    "family": "surreal",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Negative-space figure",
+    "visual": "A clear silhouette is formed by an empty space in the surrounding set.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_negative_space_figure",
+        "name": "negative space figure",
+        "family": "surreal",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_gravity_flipped_room",
+    "category": "Surreal physics and reality bends",
+    "family": "surreal",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Gravity-flipped room",
+    "visual": "Furniture rests on the ceiling while the subject stands naturally on the floor.",
+    "constraints": [
+      "interior"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_folded_city",
+    "category": "Surreal physics and reality bends",
+    "family": "surreal",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Folded city",
+    "visual": "A street or skyline bends overhead like a sheet while the figure remains upright.",
+    "constraints": [
+      "outdoor"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "folded_city",
+        "name": "folded city",
+        "family": "surreal",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_pooling_liquid_light",
+    "category": "Surreal physics and reality bends",
+    "family": "surreal",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Pooling liquid light",
+    "visual": "A patch of light gathers in the floor's recesses like shallow water.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "pooling_liquid_light",
+        "name": "pooling liquid light",
+        "family": "surreal",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_ocean_in_a_bedroom",
+    "category": "Surreal physics and reality bends",
+    "family": "surreal",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Ocean in a bedroom",
+    "visual": "A furnished room contains an ocean-like water surface while its walls and furniture remain readable.",
+    "constraints": [
+      "interior"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_ocean_in_a_bedroom",
+        "name": "ocean in a bedroom",
+        "family": "surreal",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_penrose_staircase",
+    "category": "Impossible architecture and space",
+    "family": "architecture",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Penrose staircase",
+    "visual": "A staircase forms a visibly impossible closed loop from one viewpoint.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_droste_recursion",
+    "category": "Impossible architecture and space",
+    "family": "architecture",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Droste recursion",
+    "visual": "A picture or doorway contains progressively smaller copies of the same scene.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "droste_recursion",
+        "name": "Droste recursion",
+        "family": "surreal",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_infinite_mirror_tunnel",
+    "category": "Impossible architecture and space",
+    "family": "architecture",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Infinite mirror tunnel",
+    "visual": "Reflections recede through an apparently endless tunnel.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_infinite_mirror_tunnel",
+        "name": "infinite mirror tunnel",
+        "family": "surreal",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_non_euclidean_corridor",
+    "category": "Impossible architecture and space",
+    "family": "architecture",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Non-Euclidean corridor",
+    "visual": "An interior hallway appears longer than the building that contains it.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_non_euclidean_corridor",
+        "name": "non-Euclidean corridor",
+        "family": "architecture",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_glass_labyrinth",
+    "category": "Impossible architecture and space",
+    "family": "architecture",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Glass labyrinth",
+    "visual": "Transparent corridors overlap and bend the lines seen through them.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_glass_labyrinth",
+        "name": "glass labyrinth",
+        "family": "architecture",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_floating_brutalist_monolith",
+    "category": "Impossible architecture and space",
+    "family": "architecture",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Floating brutalist monolith",
+    "visual": "One large concrete form hovers above the ground and casts a coherent shadow.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_floating_brutalist_monolith",
+        "name": "floating brutalist monolith",
+        "family": "architecture",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_tesseract_hallway",
+    "category": "Impossible architecture and space",
+    "family": "architecture",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Tesseract hallway",
+    "visual": "Interlocking cube-like corridors fold into one another.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_tesseract_hallway",
+        "name": "tesseract hallway",
+        "family": "architecture",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_mobius_building",
+    "category": "Impossible architecture and space",
+    "family": "architecture",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Möbius building",
+    "visual": "A continuous architectural ribbon twists back into itself.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_mobius_building",
+        "name": "Mobius building",
+        "family": "architecture",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_liminal_poolrooms",
+    "category": "Impossible architecture and space",
+    "family": "architecture",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Liminal poolrooms",
+    "visual": "Empty tiled rooms join around quiet, still water.",
+    "constraints": [
+      "interior"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_liminal_poolrooms",
+        "name": "liminal poolrooms",
+        "family": "architecture",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_floating_doors",
+    "category": "Impossible architecture and space",
+    "family": "architecture",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Floating doors",
+    "visual": "Unattached doorframes hang in the air while the surrounding scene stays grounded.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_floating_doors",
+        "name": "floating doors",
+        "family": "architecture",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_infinite_library",
+    "category": "Impossible architecture and space",
+    "family": "architecture",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Infinite library",
+    "visual": "Bookshelves recede into impossible depth behind a recognizable subject.",
+    "constraints": [
+      "interior"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_infinite_library",
+        "name": "infinite library",
+        "family": "architecture",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_room_within_a_room",
+    "category": "Impossible architecture and space",
+    "family": "architecture",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Room within a room",
+    "visual": "A furnished miniature room appears inside a much larger room.",
+    "constraints": [
+      "interior"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_helical_staircase",
+    "category": "Impossible architecture and space",
+    "family": "architecture",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Helical staircase",
+    "visual": "A coiled stairway rises around a visible central void.",
+    "constraints": [
+      "interior"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_helical_staircase",
+        "name": "helical staircase",
+        "family": "architecture",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_underwater_cathedral",
+    "category": "Impossible architecture and space",
+    "family": "architecture",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Underwater cathedral",
+    "visual": "Stone arches sit beneath water with refracted light visible across them.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_underwater_cathedral",
+        "name": "underwater cathedral",
+        "family": "architecture",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_impossible_cantilever",
+    "category": "Impossible architecture and space",
+    "family": "architecture",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Impossible cantilever",
+    "visual": "A huge architectural volume extends beyond its apparent supports.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_impossible_cantilever",
+        "name": "impossible cantilever",
+        "family": "surreal",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_pepper_s_ghost",
+    "category": "Optical and in-camera illusions",
+    "family": "optical_fx",
+    "role": "optical_effect",
+    "modes": "a",
+    "min": 4,
+    "name": "Pepper's ghost",
+    "visual": "A semi-transparent figure appears in glass, with the background visible through it.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "pepper_s_ghost",
+        "name": "Pepper’s Ghost",
+        "family": "optical_fx",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_lensball_refraction",
+    "category": "Optical and in-camera illusions",
+    "family": "optical_fx",
+    "role": "optical_effect",
+    "modes": "a",
+    "min": 4,
+    "name": "Lensball refraction",
+    "visual": "The surrounding scene appears inverted within a transparent glass sphere.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_lensball_refraction",
+        "name": "lensball refraction",
+        "family": "optical_fx",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_prismatic_dispersion",
+    "category": "Optical and in-camera illusions",
+    "family": "optical_fx",
+    "role": "optical_effect",
+    "modes": "a",
+    "min": 4,
+    "name": "Prismatic dispersion",
+    "visual": "A prism splits a bright edge of the scene into spectral color.",
+    "constraints": [
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_prismatic_dispersion",
+        "name": "prismatic dispersion",
+        "family": "optical_fx",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_prism_ghost_copies",
+    "category": "Optical and in-camera illusions",
+    "family": "optical_fx",
+    "role": "optical_effect",
+    "modes": "a",
+    "min": 4,
+    "name": "Prism ghost copies",
+    "visual": "A faceted prism makes a few angular reflected copies near the frame edge.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_prism_ghost_copies",
+        "name": "prism ghost copies",
+        "family": "optical_fx",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_reeded_glass",
+    "category": "Optical and in-camera illusions",
+    "family": "optical_fx",
+    "role": "optical_effect",
+    "modes": "a",
+    "min": 4,
+    "name": "Reeded glass",
+    "visual": "Vertical ridged glass slices the view of a figure behind it into narrow strips.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_reeded_glass",
+        "name": "reeded glass",
+        "family": "optical_fx",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_pebbled_glass",
+    "category": "Optical and in-camera illusions",
+    "family": "optical_fx",
+    "role": "optical_effect",
+    "modes": "a",
+    "min": 4,
+    "name": "Pebbled glass",
+    "visual": "A figure behind textured glass appears softly refracted and partly obscured.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_pebbled_glass",
+        "name": "pebbled glass",
+        "family": "optical_fx",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_dichroic_glass",
+    "category": "Optical and in-camera illusions",
+    "family": "optical_fx",
+    "role": "optical_effect",
+    "modes": "a",
+    "min": 4,
+    "name": "Dichroic glass",
+    "visual": "A transparent glass surface reflects and transmits visibly different colors.",
+    "constraints": [
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "dichroic_glass",
+        "name": "dichroic glass",
+        "family": "optical_fx",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_cross_polarized_birefringence",
+    "category": "Optical and in-camera illusions",
+    "family": "optical_fx",
+    "role": "optical_effect",
+    "modes": "a",
+    "min": 4,
+    "name": "Cross-polarized birefringence",
+    "visual": "Rainbow stress bands appear inside clear plastic under polarized light.",
+    "constraints": [
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_newton_s_rings",
+    "category": "Optical and in-camera illusions",
+    "family": "optical_fx",
+    "role": "optical_effect",
+    "modes": "a",
+    "min": 4,
+    "name": "Newton's rings",
+    "visual": "Fine concentric interference rings appear across a smooth glass surface.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "newton_s_rings",
+        "name": "Newton’s rings",
+        "family": "optical_fx",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_thin_film_interference",
+    "category": "Optical and in-camera illusions",
+    "family": "optical_fx",
+    "role": "optical_effect",
+    "modes": "a",
+    "min": 4,
+    "name": "Thin-film interference",
+    "visual": "A soap-film surface shows shifting bands of iridescent color.",
+    "constraints": [
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "thin_film_interference",
+        "name": "thin-film interference",
+        "family": "optical_fx",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_diffraction_grating",
+    "category": "Optical and in-camera illusions",
+    "family": "optical_fx",
+    "role": "optical_effect",
+    "modes": "a",
+    "min": 4,
+    "name": "Diffraction grating",
+    "visual": "Bright light sources separate into orderly spectral streaks.",
+    "constraints": [
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "diffraction_grating",
+        "name": "diffraction grating",
+        "family": "optical_fx",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_camera_obscura",
+    "category": "Optical and in-camera illusions",
+    "family": "optical_fx",
+    "role": "optical_effect",
+    "modes": "a",
+    "min": 4,
+    "name": "Camera obscura",
+    "visual": "An inverted outdoor view projects onto a dim interior wall.",
+    "constraints": [
+      "interior"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "camera_obscura",
+        "name": "camera obscura",
+        "family": "optical_fx",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_schufftan_style_composite",
+    "category": "Optical and in-camera illusions",
+    "family": "optical_fx",
+    "role": "optical_effect",
+    "modes": "a",
+    "min": 4,
+    "name": "Schüfftan-style composite",
+    "visual": "A miniature architectural structure appears merged with a real set and person.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_glass_matte_painting",
+    "category": "Optical and in-camera illusions",
+    "family": "optical_fx",
+    "role": "optical_effect",
+    "modes": "a",
+    "min": 4,
+    "name": "Glass matte painting",
+    "visual": "A painted extension visually continues a real building or landscape.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_glass_matte_painting",
+        "name": "glass matte painting",
+        "family": "optical_fx",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_ames_room_scale_illusion",
+    "category": "Optical and in-camera illusions",
+    "family": "optical_fx",
+    "role": "optical_effect",
+    "modes": "a",
+    "min": 4,
+    "name": "Ames-room scale illusion",
+    "visual": "A sloping room creates the appearance of one giant and one tiny figure.",
+    "constraints": [
+      "interior"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_forced_perspective",
+    "category": "Optical and in-camera illusions",
+    "family": "optical_fx",
+    "role": "optical_effect",
+    "modes": "a",
+    "min": 4,
+    "name": "Forced perspective",
+    "visual": "Near and distant objects appear unexpectedly different in scale through careful placement.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_calcite_doubling",
+    "category": "Optical and in-camera illusions",
+    "family": "optical_fx",
+    "role": "optical_effect",
+    "modes": "a",
+    "min": 4,
+    "name": "Calcite doubling",
+    "visual": "An object viewed through a clear crystal has subtly doubled edges.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "calcite_doubling",
+        "name": "calcite doubling",
+        "family": "optical_fx",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_anaglyph_offset",
+    "category": "Optical and in-camera illusions",
+    "family": "optical_fx",
+    "role": "optical_effect",
+    "modes": "a",
+    "min": 4,
+    "name": "Anaglyph offset",
+    "visual": "Red and cyan outlines separate slightly around selected edges.",
+    "constraints": [
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_anaglyph_offset",
+        "name": "anaglyph offset",
+        "family": "optical_fx",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_split_field_diopter",
+    "category": "Lenses, focus and optical character",
+    "family": "optics",
+    "role": "support",
+    "modes": "a",
+    "min": 3,
+    "name": "Split-field diopter",
+    "visual": "A near object and a distant subject stay sharp, with softer space between them.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "split_field_diopter",
+        "name": "split-field diopter",
+        "family": "optics",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_tilted_focal_plane",
+    "category": "Lenses, focus and optical character",
+    "family": "optics",
+    "role": "support",
+    "modes": "a",
+    "min": 3,
+    "name": "Tilted focal plane",
+    "visual": "A diagonal slice of the scene is sharp while surrounding areas soften.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_petzval_style_swirl",
+    "category": "Lenses, focus and optical character",
+    "family": "optics",
+    "role": "support",
+    "modes": "a",
+    "min": 3,
+    "name": "Petzval-style swirl",
+    "visual": "A sharp central subject is surrounded by a subtly swirling blurred background.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_soap_bubble_bokeh",
+    "category": "Lenses, focus and optical character",
+    "family": "optics",
+    "role": "support",
+    "modes": "a",
+    "min": 3,
+    "name": "Soap-bubble bokeh",
+    "visual": "Out-of-focus points of light appear as bright-edged circles.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_mirror_lens_donut_bokeh",
+    "category": "Lenses, focus and optical character",
+    "family": "optics",
+    "role": "support",
+    "modes": "a",
+    "min": 3,
+    "name": "Mirror-lens donut bokeh",
+    "visual": "Defocused background lights form hollow rings.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_cat_eye_bokeh",
+    "category": "Lenses, focus and optical character",
+    "family": "optics",
+    "role": "support",
+    "modes": "a",
+    "min": 3,
+    "name": "Cat-eye bokeh",
+    "visual": "Out-of-focus highlights narrow into oval or lemon shapes near the frame edges.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "cat_eye_bokeh",
+        "name": "cat-eye bokeh",
+        "family": "optics",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_onion_ring_bokeh",
+    "category": "Lenses, focus and optical character",
+    "family": "optics",
+    "role": "support",
+    "modes": "a",
+    "min": 3,
+    "name": "Onion-ring bokeh",
+    "visual": "Defocused highlights contain fine concentric rings.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "onion_ring_bokeh",
+        "name": "onion-ring bokeh",
+        "family": "optics",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_anamorphic_oval_bokeh",
+    "category": "Lenses, focus and optical character",
+    "family": "optics",
+    "role": "support",
+    "modes": "a",
+    "min": 3,
+    "name": "Anamorphic oval bokeh",
+    "visual": "Background highlights appear oval behind the subject.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "anamorphic_oval_bokeh",
+        "name": "anamorphic oval bokeh",
+        "family": "optics",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_aperture_shape_bokeh",
+    "category": "Lenses, focus and optical character",
+    "family": "optics",
+    "role": "support",
+    "modes": "a",
+    "min": 3,
+    "name": "Aperture-shape bokeh",
+    "visual": "Defocused lights take a single chosen shape, such as stars or hearts.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_lensbaby_sweet_spot",
+    "category": "Lenses, focus and optical character",
+    "family": "optics",
+    "role": "support",
+    "modes": "a",
+    "min": 3,
+    "name": "Lensbaby sweet spot",
+    "visual": "A clear center falls off into soft radial blur at the edges.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_lensbaby_sweet_spot",
+        "name": "Lensbaby sweet spot",
+        "family": "optics",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_probe_lens_macro",
+    "category": "Lenses, focus and optical character",
+    "family": "optics",
+    "role": "support",
+    "modes": "a",
+    "min": 3,
+    "name": "Probe-lens macro",
+    "visual": "A low, close viewpoint shows a detailed miniature-scale scene with foreground depth.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_fisheye_perspective",
+    "category": "Lenses, focus and optical character",
+    "family": "optics",
+    "role": "support",
+    "modes": "a",
+    "min": 3,
+    "name": "Fisheye perspective",
+    "visual": "Straight lines curve near the edges of a very wide view.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_telephoto_compression",
+    "category": "Lenses, focus and optical character",
+    "family": "optics",
+    "role": "support",
+    "modes": "a",
+    "min": 3,
+    "name": "Telephoto compression",
+    "visual": "Background elements appear visually close together behind the subject.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_soft_highlight_diffusion",
+    "category": "Lenses, focus and optical character",
+    "family": "optics",
+    "role": "support",
+    "modes": "a",
+    "min": 3,
+    "name": "Soft highlight diffusion",
+    "visual": "Bright highlights bloom gently while important detail remains clear.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_veiling_glare",
+    "category": "Lenses, focus and optical character",
+    "family": "optics",
+    "role": "support",
+    "modes": "a",
+    "min": 3,
+    "name": "Veiling glare",
+    "visual": "Stray backlight adds a milky wash that lifts dark areas.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "veiling_glare",
+        "name": "veiling glare",
+        "family": "optics",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_coma_flared_point_lights",
+    "category": "Lenses, focus and optical character",
+    "family": "optics",
+    "role": "support",
+    "modes": "a",
+    "min": 3,
+    "name": "Coma-flared point lights",
+    "visual": "Small lights near the edge of the image stretch into subtle comet shapes.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_rain_on_lens",
+    "category": "Lenses, focus and optical character",
+    "family": "optics",
+    "role": "support",
+    "modes": "a",
+    "min": 3,
+    "name": "Rain on lens",
+    "visual": "A few droplets on the front glass refract selected parts of the scene.",
+    "constraints": [
+      "weather_rain"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_rain_on_lens",
+        "name": "rain on lens",
+        "family": "optics",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_tilt_shift_miniature",
+    "category": "Lenses, focus and optical character",
+    "family": "optics",
+    "role": "support",
+    "modes": "a",
+    "min": 3,
+    "name": "Tilt-shift miniature",
+    "visual": "Selective focus makes an ordinary scene resemble a small-scale model.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_tilt_shift_miniature",
+        "name": "tilt-shift miniature",
+        "family": "optics",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_aperture_sunstar",
+    "category": "Lenses, focus and optical character",
+    "family": "optics",
+    "role": "support",
+    "modes": "a",
+    "min": 3,
+    "name": "Aperture sunstar",
+    "visual": "A bright point of light produces a crisp multi-point starburst.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_aperture_sunstar",
+        "name": "aperture sunstar",
+        "family": "optics",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_ferrofluid_crown",
+    "category": "Science imagery, patterns and macro",
+    "family": "science",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Ferrofluid crown",
+    "visual": "Glossy dark liquid forms pointed magnetic-looking peaks.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ferrofluid_crown",
+        "name": "ferrofluid crown",
+        "family": "science",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_worthington_jet",
+    "category": "Science imagery, patterns and macro",
+    "family": "science",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Worthington jet",
+    "visual": "A single upward liquid spike rises from a circular splash crown.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "worthington_jet",
+        "name": "Worthington jet",
+        "family": "science",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_chladni_sand_pattern",
+    "category": "Science imagery, patterns and macro",
+    "family": "science",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Chladni sand pattern",
+    "visual": "Fine sand forms clear nodal lines on a flat plate.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_cymatic_water_pattern",
+    "category": "Science imagery, patterns and macro",
+    "family": "science",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Cymatic water pattern",
+    "visual": "A water surface forms an orderly vibration-like geometric pattern.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_reaction_diffusion_pattern",
+    "category": "Science imagery, patterns and macro",
+    "family": "science",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Reaction-diffusion pattern",
+    "visual": "Organic spots and branching maze-like stripes cover a chosen surface.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_voronoi_cells",
+    "category": "Science imagery, patterns and macro",
+    "family": "science",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Voronoi cells",
+    "visual": "An irregular network of polygon-like cells divides a surface.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_voronoi_cells",
+        "name": "Voronoi cells",
+        "family": "science",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_moire_interference",
+    "category": "Science imagery, patterns and macro",
+    "family": "science",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Moiré interference",
+    "visual": "Overlapping line patterns create broad visual ripples.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_moire_interference",
+        "name": "moire interference",
+        "family": "science",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_lichtenberg_figures",
+    "category": "Science imagery, patterns and macro",
+    "family": "science",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Lichtenberg figures",
+    "visual": "Fine branching discharge-like marks spread through a clear material.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "lichtenberg_figures",
+        "name": "Lichtenberg figures",
+        "family": "science",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_frost_fractals",
+    "category": "Science imagery, patterns and macro",
+    "family": "science",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Frost fractals",
+    "visual": "Branching ice crystals spread across a pane of glass.",
+    "constraints": [
+      "cold_scene"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_frost_fractals",
+        "name": "frost fractals",
+        "family": "science",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_oil_and_water_macro",
+    "category": "Science imagery, patterns and macro",
+    "family": "science",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Oil-and-water macro",
+    "visual": "Small beads of oil float on water, forming round reflective patterns.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_oil_and_water_macro",
+        "name": "oil and water macro",
+        "family": "science",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_ink_in_water_bloom",
+    "category": "Science imagery, patterns and macro",
+    "family": "science",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Ink-in-water bloom",
+    "visual": "A colored ink cloud billows through clear water.",
+    "constraints": [
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_mineral_birefringence",
+    "category": "Science imagery, patterns and macro",
+    "family": "science",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Mineral birefringence",
+    "visual": "A thin mineral slice shows colorful optical bands under polarized light.",
+    "constraints": [
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_mineral_birefringence",
+        "name": "mineral birefringence",
+        "family": "science",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_vinyl_groove_canyon",
+    "category": "Science imagery, patterns and macro",
+    "family": "science",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Vinyl-groove canyon",
+    "visual": "The groove of a record looks like a winding landscape at macro scale.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_vinyl_groove_canyon",
+        "name": "vinyl groove canyon",
+        "family": "science",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_snowflake_macro",
+    "category": "Science imagery, patterns and macro",
+    "family": "science",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Snowflake macro",
+    "visual": "A single sharply defined snow crystal fills much of the frame.",
+    "constraints": [
+      "cold_scene"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_snowflake_macro",
+        "name": "snowflake macro",
+        "family": "science",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_mandelbulb_structure",
+    "category": "Science imagery, patterns and macro",
+    "family": "science",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Mandelbulb structure",
+    "visual": "A three-dimensional form repeats intricate curved structures at smaller scales.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_lissajous_curves",
+    "category": "Science imagery, patterns and macro",
+    "family": "science",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Lissajous curves",
+    "visual": "Thin luminous lines trace looping, intersecting curves.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_lissajous_curves",
+        "name": "Lissajous curves",
+        "family": "science",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_gyroid_surface",
+    "category": "Science imagery, patterns and macro",
+    "family": "science",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Gyroid surface",
+    "visual": "A continuous curved lattice folds through repeating openings.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_crystal_growth",
+    "category": "Science imagery, patterns and macro",
+    "family": "science",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Crystal growth",
+    "visual": "Delicate transparent crystals branch across a surface.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_crystal_growth",
+        "name": "crystal growth",
+        "family": "science",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_rayleightaylor_fingers",
+    "category": "Science imagery, patterns and macro",
+    "family": "science",
+    "role": "hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Rayleigh–Taylor fingers",
+    "visual": "Darker fluid forms mushroom-shaped tendrils in lighter fluid.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "rayleigh_taylor_fingers",
+        "name": "Rayleigh–Taylor fingers",
+        "family": "science",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_datamosh_inspired_still",
+    "category": "Digital, analog video and signal artifacts",
+    "family": "signal",
+    "role": "signal_hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Datamosh-inspired still",
+    "visual": "Fragments of an earlier-looking image smear into another scene while the face stays readable.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_pixel_sorting",
+    "category": "Digital, analog video and signal artifacts",
+    "family": "signal",
+    "role": "signal_hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Pixel sorting",
+    "visual": "Selected highlights stretch into orderly vertical pixel streaks.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "pixel_sorting",
+        "name": "pixel sorting",
+        "family": "signal",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_macroblocking",
+    "category": "Digital, analog video and signal artifacts",
+    "family": "signal",
+    "role": "signal_hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Macroblocking",
+    "visual": "Square compression tiles interrupt selected parts of the image.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "macroblocking",
+        "name": "macroblocking",
+        "family": "signal",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_chroma_bleed",
+    "category": "Digital, analog video and signal artifacts",
+    "family": "signal",
+    "role": "signal_hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Chroma bleed",
+    "visual": "Color extends slightly past the edge of a subject while the shape remains recognizable.",
+    "constraints": [
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_rgb_channel_split",
+    "category": "Digital, analog video and signal artifacts",
+    "family": "signal",
+    "role": "signal_hero",
+    "modes": "a",
+    "min": 5,
+    "name": "RGB channel split",
+    "visual": "Red, green and blue edges separate subtly at the frame boundary.",
+    "constraints": [
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_vhs_tracking_band",
+    "category": "Digital, analog video and signal artifacts",
+    "family": "signal",
+    "role": "signal_hero",
+    "modes": "a",
+    "min": 5,
+    "name": "VHS tracking band",
+    "visual": "A horizontal band of distortion crosses a soft analog-video image.",
+    "constraints": [
+      "analog_capture"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_head_switching_noise",
+    "category": "Digital, analog video and signal artifacts",
+    "family": "signal",
+    "role": "signal_hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Head-switching noise",
+    "visual": "A narrow distorted band appears along the bottom edge of an analog-video frame.",
+    "constraints": [
+      "analog_capture"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "head_switching_noise",
+        "name": "head-switching noise",
+        "family": "signal",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_tape_dropout",
+    "category": "Digital, analog video and signal artifacts",
+    "family": "signal",
+    "role": "signal_hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Tape dropout",
+    "visual": "Short white horizontal flecks interrupt a video image.",
+    "constraints": [
+      "analog_capture"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_tape_dropout",
+        "name": "tape dropout",
+        "family": "signal",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_crt_scanlines",
+    "category": "Digital, analog video and signal artifacts",
+    "family": "signal",
+    "role": "signal_hero",
+    "modes": "a",
+    "min": 5,
+    "name": "CRT scanlines",
+    "visual": "Fine horizontal lines and screen glow suggest a photographed tube display.",
+    "constraints": [
+      "analog_capture"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_crt_aperture_grille",
+    "category": "Digital, analog video and signal artifacts",
+    "family": "signal",
+    "role": "signal_hero",
+    "modes": "a",
+    "min": 5,
+    "name": "CRT aperture grille",
+    "visual": "Fine vertical phosphor stripes appear when the screen is seen close up.",
+    "constraints": [
+      "color_only",
+      "analog_capture"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "crt_aperture_grille",
+        "name": "CRT aperture grille",
+        "family": "signal",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_interlace_combing",
+    "category": "Digital, analog video and signal artifacts",
+    "family": "signal",
+    "role": "signal_hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Interlace combing",
+    "visual": "Small horizontal teeth appear along the edge of a moving object.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "interlace_combing",
+        "name": "interlace combing",
+        "family": "signal",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_ccd_vertical_smear",
+    "category": "Digital, analog video and signal artifacts",
+    "family": "signal",
+    "role": "signal_hero",
+    "modes": "a",
+    "min": 5,
+    "name": "CCD vertical smear",
+    "visual": "A bright light source sends a narrow vertical streak across the image.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_pixel_dithering",
+    "category": "Digital, analog video and signal artifacts",
+    "family": "signal",
+    "role": "signal_hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Pixel dithering",
+    "visual": "A limited palette is rendered using an intentional pattern of small pixels.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_halftone_rosette",
+    "category": "Digital, analog video and signal artifacts",
+    "family": "signal",
+    "role": "signal_hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Halftone rosette",
+    "visual": "Overlapping print dots create a visible rosette pattern across selected areas.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_halftone_rosette",
+        "name": "halftone rosette",
+        "family": "signal",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_point_cloud_dissolve",
+    "category": "Digital, analog video and signal artifacts",
+    "family": "signal",
+    "role": "signal_hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Point-cloud dissolve",
+    "visual": "The outer edge of a chosen object breaks into sparse scanned-looking points.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "point_cloud_dissolve",
+        "name": "point-cloud dissolve",
+        "family": "signal",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_photogrammetry_holes",
+    "category": "Digital, analog video and signal artifacts",
+    "family": "signal",
+    "role": "signal_hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Photogrammetry holes",
+    "visual": "A scanned-looking background has a few missing or stretched surface patches.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "photogrammetry_holes",
+        "name": "photogrammetry holes",
+        "family": "signal",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_gaussian_splat_floaters",
+    "category": "Digital, analog video and signal artifacts",
+    "family": "signal",
+    "role": "signal_hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Gaussian-splat floaters",
+    "visual": "A few translucent reconstruction blobs hover near the edge of a scanned-looking scene.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "gaussian_splat_floaters",
+        "name": "Gaussian splat floaters",
+        "family": "signal",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_video_feedback_tunnel",
+    "category": "Digital, analog video and signal artifacts",
+    "family": "signal",
+    "role": "signal_hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Video feedback tunnel",
+    "visual": "A display repeats its own image into a receding glowing tunnel.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_video_feedback_tunnel",
+        "name": "video feedback tunnel",
+        "family": "signal",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_slit_scan_light_tunnel",
+    "category": "Digital, analog video and signal artifacts",
+    "family": "signal",
+    "role": "signal_hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Slit-scan light tunnel",
+    "visual": "Stretched luminous bands suggest a passage captured through a narrow scanning slit.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_rolling_shutter_skew",
+    "category": "Digital, analog video and signal artifacts",
+    "family": "signal",
+    "role": "signal_hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Rolling-shutter skew",
+    "visual": "Fast-moving background verticals appear slightly slanted in a single frame.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_kinescope_look",
+    "category": "Digital, analog video and signal artifacts",
+    "family": "signal",
+    "role": "signal_hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Kinescope look",
+    "visual": "A screen-photographed image has softened contrast and faint scan structure.",
+    "constraints": [
+      "analog_capture"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_kinescope_look",
+        "name": "kinescope look",
+        "family": "signal",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_optical_flow_ghost",
+    "category": "Digital, analog video and signal artifacts",
+    "family": "signal",
+    "role": "signal_hero",
+    "modes": "a",
+    "min": 5,
+    "name": "Optical-flow ghost",
+    "visual": "One part of the background is softly warped as if between two motion frames.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_wet_down_pavement",
+    "category": "Practical effects and atmospheric staging",
+    "family": "practical",
+    "role": "support",
+    "modes": "a",
+    "min": 4,
+    "name": "Wet-down pavement",
+    "visual": "A wet street or floor reflects the surrounding practical lights.",
+    "constraints": [
+      "wet_surface"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_ground_fog",
+    "category": "Practical effects and atmospheric staging",
+    "family": "practical",
+    "role": "support",
+    "modes": "a",
+    "min": 4,
+    "name": "Ground fog",
+    "visual": "Low mist rolls close to the floor without hiding the subject's face.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ground_fog",
+        "name": "ground fog",
+        "family": "practical",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_backlit_rain_curtain",
+    "category": "Practical effects and atmospheric staging",
+    "family": "practical",
+    "role": "support",
+    "modes": "a",
+    "min": 4,
+    "name": "Backlit rain curtain",
+    "visual": "A sheet of rain is visible because light catches it from behind.",
+    "constraints": [
+      "weather_rain"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_theatrical_haze",
+    "category": "Practical effects and atmospheric staging",
+    "family": "practical",
+    "role": "support",
+    "modes": "a",
+    "min": 4,
+    "name": "Theatrical haze",
+    "visual": "A light haze makes a selected beam visible through the scene.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "theatrical_haze",
+        "name": "theatrical haze",
+        "family": "practical",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_smoke_vortex",
+    "category": "Practical effects and atmospheric staging",
+    "family": "practical",
+    "role": "support",
+    "modes": "a",
+    "min": 4,
+    "name": "Smoke vortex",
+    "visual": "One coherent ring of smoke floats through a beam of light.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "smoke_vortex",
+        "name": "smoke vortex",
+        "family": "practical",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_smoke_filled_bubbles",
+    "category": "Practical effects and atmospheric staging",
+    "family": "practical",
+    "role": "support",
+    "modes": "a",
+    "min": 4,
+    "name": "Smoke-filled bubbles",
+    "visual": "Transparent bubbles contain small clouds of smoke.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_smoke_filled_bubbles",
+        "name": "smoke-filled bubbles",
+        "family": "practical",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_hanging_miniature",
+    "category": "Practical effects and atmospheric staging",
+    "family": "practical",
+    "role": "support",
+    "modes": "a",
+    "min": 4,
+    "name": "Hanging miniature",
+    "visual": "A nearby physical model extends a real building or background.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "hanging_miniature",
+        "name": "hanging miniature",
+        "family": "practical",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_cloud_tank_effect",
+    "category": "Practical effects and atmospheric staging",
+    "family": "practical",
+    "role": "support",
+    "modes": "a",
+    "min": 4,
+    "name": "Cloud-tank effect",
+    "visual": "Dense, sculptural clouds resemble colored fluid suspended in water.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_dry_for_wet_still",
+    "category": "Practical effects and atmospheric staging",
+    "family": "practical",
+    "role": "support",
+    "modes": "a",
+    "min": 4,
+    "name": "Dry-for-wet still",
+    "visual": "Suspended fabric and rippling light give the scene an underwater illusion.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_rear_projection",
+    "category": "Practical effects and atmospheric staging",
+    "family": "practical",
+    "role": "support",
+    "modes": "a",
+    "min": 4,
+    "name": "Rear projection",
+    "visual": "A deliberately vintage-looking projected backdrop sits behind the subject.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "rear_projection",
+        "name": "rear projection",
+        "family": "practical",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_wind_machine_frame",
+    "category": "Practical effects and atmospheric staging",
+    "family": "practical",
+    "role": "support",
+    "modes": "a",
+    "min": 4,
+    "name": "Wind-machine frame",
+    "visual": "Hair and fabric stream in one consistent direction at the captured instant.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_wind_machine_frame",
+        "name": "wind-machine frame",
+        "family": "practical",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_breakaway_glass",
+    "category": "Practical effects and atmospheric staging",
+    "family": "practical",
+    "role": "support",
+    "modes": "a",
+    "min": 4,
+    "name": "Breakaway glass",
+    "visual": "Translucent fragments hang around a single broken object.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "breakaway_glass",
+        "name": "breakaway glass",
+        "family": "practical",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_miniature_wave_tank",
+    "category": "Practical effects and atmospheric staging",
+    "family": "practical",
+    "role": "support",
+    "modes": "a",
+    "min": 4,
+    "name": "Miniature wave tank",
+    "visual": "A tactile model-scale ocean shows a small breaking wave.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_miniature_wave_tank",
+        "name": "miniature wave tank",
+        "family": "practical",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_bigature_set",
+    "category": "Practical effects and atmospheric staging",
+    "family": "practical",
+    "role": "support",
+    "modes": "a",
+    "min": 4,
+    "name": "Bigature set",
+    "visual": "A large-scale miniature building has tactile seams, weathering and believable lighting.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_soft_window_light",
+    "category": "Lighting and shadow",
+    "family": "light",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Soft window light",
+    "visual": "Soft daylight enters from one side and wraps around the subject's face.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_soft_window_light",
+        "name": "soft window light",
+        "family": "light",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_book_light",
+    "category": "Lighting and shadow",
+    "family": "light",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Book light",
+    "visual": "A broad reflected and diffused source gives gentle directional light.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "book_light",
+        "name": "book light",
+        "family": "light",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_negative_fill",
+    "category": "Lighting and shadow",
+    "family": "light",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Negative fill",
+    "visual": "One side of the subject falls into deeper, controlled shadow.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "negative_fill",
+        "name": "negative fill",
+        "family": "light",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_rembrandt_lighting",
+    "category": "Lighting and shadow",
+    "family": "light",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Rembrandt lighting",
+    "visual": "A small triangle of light appears on the shadow-side cheek.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_butterfly_lighting",
+    "category": "Lighting and shadow",
+    "family": "light",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Butterfly lighting",
+    "visual": "A soft frontal source creates a small shadow beneath the nose.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_clamshell_beauty_light",
+    "category": "Lighting and shadow",
+    "family": "light",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Clamshell beauty light",
+    "visual": "Soft light above and below the face produces gentle flattering shadows.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_clamshell_beauty_light",
+        "name": "clamshell beauty light",
+        "family": "light",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_hard_rim_light",
+    "category": "Lighting and shadow",
+    "family": "light",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Hard rim light",
+    "visual": "A narrow backlight outlines the edge of the subject.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_hard_rim_light",
+        "name": "hard rim light",
+        "family": "light",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_snoot_and_grid_pool",
+    "category": "Lighting and shadow",
+    "family": "light",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Snoot-and-grid pool",
+    "visual": "A tightly controlled circle of light isolates one part of the scene.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_cucoloris_breakup",
+    "category": "Lighting and shadow",
+    "family": "light",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Cucoloris breakup",
+    "visual": "Irregular dappled shadows fall across the set.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "cucoloris_breakup",
+        "name": "cucoloris breakup",
+        "family": "light",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_venetian_blind_shadows",
+    "category": "Lighting and shadow",
+    "family": "light",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Venetian-blind shadows",
+    "visual": "Parallel slats cast defined stripes across a wall or subject.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_venetian_blind_shadows",
+        "name": "Venetian blind shadows",
+        "family": "light",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_window_slash_lighting",
+    "category": "Lighting and shadow",
+    "family": "light",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Window-slash lighting",
+    "visual": "A narrow diagonal patch of daylight cuts across a darker interior.",
+    "constraints": [
+      "interior"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_window_slash_lighting",
+        "name": "window slash lighting",
+        "family": "light",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_practical_lamp_pool",
+    "category": "Lighting and shadow",
+    "family": "light",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Practical lamp pool",
+    "visual": "A visible lamp creates a local pool of warm light.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_practical_lamp_pool",
+        "name": "practical lamp pool",
+        "family": "light",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_hard_direct_flash",
+    "category": "Lighting and shadow",
+    "family": "light",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Hard direct flash",
+    "visual": "A frontal flash produces firm shadows and fast light falloff.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_hard_direct_flash",
+        "name": "hard direct flash",
+        "family": "light",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_water_caustic_bounce",
+    "category": "Lighting and shadow",
+    "family": "light",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Water-caustic bounce",
+    "visual": "Rippled water reflections play across a nearby wall or ceiling.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_neon_sign_spill",
+    "category": "Lighting and shadow",
+    "family": "light",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Neon-sign spill",
+    "visual": "A visible sign casts a colored glow onto nearby surfaces.",
+    "constraints": [
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_sodium_vapor_streetlight",
+    "category": "Lighting and shadow",
+    "family": "light",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Sodium-vapor streetlight",
+    "visual": "An amber streetlight gives the nearby street a warm orange cast.",
+    "constraints": [
+      "outdoor",
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_mercury_vapor_cast",
+    "category": "Lighting and shadow",
+    "family": "light",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Mercury-vapor cast",
+    "visual": "A cool green-blue streetlight tint falls on nearby surfaces.",
+    "constraints": [
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_blacklight_fluorescence",
+    "category": "Lighting and shadow",
+    "family": "light",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Blacklight fluorescence",
+    "visual": "Selected pigments glow vividly under a dark ultraviolet-style light.",
+    "constraints": [
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_blacklight_fluorescence",
+        "name": "blacklight fluorescence",
+        "family": "light",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_lightning_backlight",
+    "category": "Lighting and shadow",
+    "family": "light",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Lightning backlight",
+    "visual": "A bright white flash outlines the subject against a stormy background.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_lightning_backlight",
+        "name": "lightning backlight",
+        "family": "light",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_tv_screen_glow",
+    "category": "Lighting and shadow",
+    "family": "light",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "TV-screen glow",
+    "visual": "A screen casts soft colored light across the nearby face.",
+    "constraints": [
+      "interior"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_floating_dust_motes",
+    "category": "Air, weather and particles",
+    "family": "atmosphere",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Floating dust motes",
+    "visual": "Small dust particles show inside a beam of light.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_floating_dust_motes",
+        "name": "floating dust motes",
+        "family": "atmosphere",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_backlit_rain",
+    "category": "Air, weather and particles",
+    "family": "atmosphere",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Backlit rain",
+    "visual": "Individual rain streaks catch light against a darker background.",
+    "constraints": [
+      "weather_rain"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_backlit_rain",
+        "name": "backlit rain",
+        "family": "atmosphere",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_rain_on_window",
+    "category": "Air, weather and particles",
+    "family": "atmosphere",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Rain on window",
+    "visual": "Droplets cling to the glass between the subject and camera.",
+    "constraints": [
+      "weather_rain"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_drifting_embers",
+    "category": "Air, weather and particles",
+    "family": "atmosphere",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Drifting embers",
+    "visual": "A few glowing embers hang in the air near a visible warm light source.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_drifting_embers",
+        "name": "drifting embers",
+        "family": "atmosphere",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_mist_layers",
+    "category": "Air, weather and particles",
+    "family": "atmosphere",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Mist layers",
+    "visual": "Soft layers of mist separate near and distant scenery.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_mist_layers",
+        "name": "mist layers",
+        "family": "atmosphere",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_heat_haze",
+    "category": "Air, weather and particles",
+    "family": "atmosphere",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Heat haze",
+    "visual": "Subtle ripples bend the view above a visibly hot surface.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_heat_haze",
+        "name": "heat haze",
+        "family": "atmosphere",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_breath_vapor",
+    "category": "Air, weather and particles",
+    "family": "atmosphere",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Breath vapor",
+    "visual": "A small cloud of condensation appears near the subject's mouth in cold air.",
+    "constraints": [
+      "cold_scene"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_breath_vapor",
+        "name": "breath vapor",
+        "family": "atmosphere",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_falling_petals",
+    "category": "Air, weather and particles",
+    "family": "atmosphere",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Falling petals",
+    "visual": "A few petals are caught midair around the subject.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_steam_plume",
+    "category": "Air, weather and particles",
+    "family": "atmosphere",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Steam plume",
+    "visual": "Warm vapor rises from a visible source and catches nearby light.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_sunbeam_through_haze",
+    "category": "Air, weather and particles",
+    "family": "atmosphere",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Sunbeam through haze",
+    "visual": "A single shaft of sunlight crosses lightly hazy air.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_bioluminescent_tide",
+    "category": "Air, weather and particles",
+    "family": "atmosphere",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Bioluminescent tide",
+    "visual": "A shoreline glows where the disturbed water meets the beach.",
+    "constraints": [
+      "outdoor",
+      "low_light",
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "bioluminescent_tide",
+        "name": "bioluminescent tide",
+        "family": "nature",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_glowing_spores",
+    "category": "Air, weather and particles",
+    "family": "atmosphere",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Glowing spores",
+    "visual": "Small luminous particles hang in the dark around the subject.",
+    "constraints": [
+      "low_light",
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_snow_flurry",
+    "category": "Air, weather and particles",
+    "family": "atmosphere",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Snow flurry",
+    "visual": "A few snowflakes cross the frame and catch the available light.",
+    "constraints": [
+      "cold_scene"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_prism_rainbow_spill",
+    "category": "Air, weather and particles",
+    "family": "atmosphere",
+    "role": "support",
+    "modes": "a",
+    "min": 2,
+    "name": "Prism rainbow spill",
+    "visual": "A patch of spectral light falls from a prism onto a nearby surface.",
+    "constraints": [
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_prism_rainbow_spill",
+        "name": "prism rainbow spill",
+        "family": "light",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_kodak_vision3_500t",
+    "category": "Film, historical processes and print",
+    "family": "film",
+    "role": "film_treatment",
+    "modes": "a",
+    "min": 4,
+    "name": "Kodak Vision3 500T",
+    "visual": "A tungsten-balanced motion-picture film reference; describe any desired grain and color separately.",
+    "constraints": [
+      "analog_capture"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "kodak_vision3_500t",
+        "name": "Kodak Vision3 500T",
+        "family": "film",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_kodak_vision3_250d",
+    "category": "Film, historical processes and print",
+    "family": "film",
+    "role": "film_treatment",
+    "modes": "a",
+    "min": 4,
+    "name": "Kodak Vision3 250D",
+    "visual": "A daylight-balanced motion-picture film reference; describe the wanted contrast and color.",
+    "constraints": [
+      "analog_capture"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "kodak_vision3_250d",
+        "name": "Kodak Vision3 250D",
+        "family": "film",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_kodak_vision3_50d",
+    "category": "Film, historical processes and print",
+    "family": "film",
+    "role": "film_treatment",
+    "modes": "a",
+    "min": 4,
+    "name": "Kodak Vision3 50D",
+    "visual": "A fine-grained daylight motion-picture film reference.",
+    "constraints": [
+      "analog_capture"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "kodak_vision3_50d",
+        "name": "Kodak Vision3 50D",
+        "family": "film",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_kodak_portra_400",
+    "category": "Film, historical processes and print",
+    "family": "film",
+    "role": "film_treatment",
+    "modes": "a",
+    "min": 4,
+    "name": "Kodak Portra 400",
+    "visual": "A portrait-film reference with natural-looking skin tones and gentle color.",
+    "constraints": [
+      "analog_capture"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "kodak_portra_400",
+        "name": "Kodak Portra 400",
+        "family": "film",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_kodak_gold_200",
+    "category": "Film, historical processes and print",
+    "family": "film",
+    "role": "film_treatment",
+    "modes": "a",
+    "min": 4,
+    "name": "Kodak Gold 200",
+    "visual": "A warm consumer-film snapshot reference with modest grain.",
+    "constraints": [
+      "analog_capture"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "kodak_gold_200",
+        "name": "Kodak Gold 200",
+        "family": "film",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_cinestill_800t",
+    "category": "Film, historical processes and print",
+    "family": "film",
+    "role": "film_treatment",
+    "modes": "a",
+    "min": 4,
+    "name": "CineStill 800T",
+    "visual": "A night-film reference with warm halos around intense highlights.",
+    "constraints": [
+      "analog_capture"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "cinestill_800t",
+        "name": "CineStill 800T",
+        "family": "film",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_ilford_hp5",
+    "category": "Film, historical processes and print",
+    "family": "mono",
+    "role": "film_treatment",
+    "modes": "a",
+    "min": 4,
+    "name": "Ilford HP5",
+    "visual": "A black-and-white film reference with visible organic grain.",
+    "constraints": [
+      "analog_capture",
+      "monochrome_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ilford_hp5",
+        "name": "Ilford HP5",
+        "family": "mono",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_kodak_tri_x",
+    "category": "Film, historical processes and print",
+    "family": "mono",
+    "role": "film_treatment",
+    "modes": "a",
+    "min": 4,
+    "name": "Kodak Tri-X",
+    "visual": "A black-and-white film reference with strong tonal contrast and visible grain.",
+    "constraints": [
+      "analog_capture",
+      "monochrome_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "kodak_tri_x",
+        "name": "Kodak Tri-X",
+        "family": "mono",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_bleach_bypass",
+    "category": "Film, historical processes and print",
+    "family": "film",
+    "role": "film_treatment",
+    "modes": "a",
+    "min": 4,
+    "name": "Bleach bypass",
+    "visual": "Muted color and dense contrast suggest a silver-retention film process.",
+    "constraints": [
+      "analog_capture"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "bleach_bypass",
+        "name": "bleach bypass",
+        "family": "film",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_cross_processing",
+    "category": "Film, historical processes and print",
+    "family": "film",
+    "role": "film_treatment",
+    "modes": "a",
+    "min": 4,
+    "name": "Cross-processing",
+    "visual": "An intentionally shifted film palette has unusual shadow and highlight colors.",
+    "constraints": [
+      "analog_capture",
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "cross_processing",
+        "name": "cross processing",
+        "family": "film",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_pre_flashed_negative",
+    "category": "Film, historical processes and print",
+    "family": "film",
+    "role": "film_treatment",
+    "modes": "a",
+    "min": 4,
+    "name": "Pre-flashed negative",
+    "visual": "Blacks lift slightly and shadow contrast becomes softer.",
+    "constraints": [
+      "analog_capture"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_pre_flashed_negative",
+        "name": "pre-flashed negative",
+        "family": "analog",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_two_strip_technicolor",
+    "category": "Film, historical processes and print",
+    "family": "film",
+    "role": "film_treatment",
+    "modes": "a",
+    "min": 4,
+    "name": "Two-strip Technicolor",
+    "visual": "A limited red-orange and cyan-green palette suggests an early color-film look.",
+    "constraints": [
+      "analog_capture",
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_two_strip_technicolor",
+        "name": "two-strip Technicolor",
+        "family": "film",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_three_strip_dye_transfer_look",
+    "category": "Film, historical processes and print",
+    "family": "film",
+    "role": "film_treatment",
+    "modes": "a",
+    "min": 4,
+    "name": "Three-strip dye-transfer look",
+    "visual": "Dense, separated colors and deep shadows suggest a classic dye-transfer print.",
+    "constraints": [
+      "analog_capture",
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_autochrome",
+    "category": "Film, historical processes and print",
+    "family": "film",
+    "role": "film_treatment",
+    "modes": "a",
+    "min": 4,
+    "name": "Autochrome",
+    "visual": "Soft pastel colors resolve into a delicate pointillist-like photographic texture.",
+    "constraints": [
+      "analog_capture",
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "autochrome",
+        "name": "Autochrome",
+        "family": "film",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_wet_plate_collodion",
+    "category": "Film, historical processes and print",
+    "family": "mono",
+    "role": "film_treatment",
+    "modes": "a",
+    "min": 4,
+    "name": "Wet-plate collodion",
+    "visual": "An antique portrait shows dark metallic tonality and irregular emulsion edges.",
+    "constraints": [
+      "analog_capture",
+      "monochrome_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "wet_plate_collodion",
+        "name": "wet-plate collodion",
+        "family": "analog",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_cyanotype",
+    "category": "Film, historical processes and print",
+    "family": "film",
+    "role": "film_treatment",
+    "modes": "a",
+    "min": 4,
+    "name": "Cyanotype",
+    "visual": "A photographic print appears in Prussian blue and pale highlights.",
+    "constraints": [
+      "analog_capture",
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "cyanotype",
+        "name": "cyanotype",
+        "family": "analog",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_sabattier_solarization",
+    "category": "Film, historical processes and print",
+    "family": "film",
+    "role": "film_treatment",
+    "modes": "a",
+    "min": 4,
+    "name": "Sabattier solarization",
+    "visual": "Selected tones partially reverse and create bright outlines around some edges.",
+    "constraints": [
+      "analog_capture"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_emulsion_lift",
+    "category": "Film, historical processes and print",
+    "family": "film",
+    "role": "film_treatment",
+    "modes": "a",
+    "min": 4,
+    "name": "Emulsion lift",
+    "visual": "A photograph appears as a thin wrinkled film transferred onto a surface.",
+    "constraints": [
+      "analog_capture"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_emulsion_lift",
+        "name": "emulsion lift",
+        "family": "analog",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_optical_printer_generation_loss",
+    "category": "Film, historical processes and print",
+    "family": "film",
+    "role": "film_treatment",
+    "modes": "a",
+    "min": 4,
+    "name": "Optical-printer generation loss",
+    "visual": "A rephotographed-looking image has softened edges and accumulated grain.",
+    "constraints": [
+      "analog_capture"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_halation",
+    "category": "Film, historical processes and print",
+    "family": "film",
+    "role": "film_treatment",
+    "modes": "a",
+    "min": 4,
+    "name": "Halation",
+    "visual": "A warm reddish halo wraps around exceptionally bright highlights.",
+    "constraints": [
+      "analog_capture",
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_light_leak",
+    "category": "Film, historical processes and print",
+    "family": "film",
+    "role": "film_treatment",
+    "modes": "a",
+    "min": 4,
+    "name": "Light leak",
+    "visual": "A localized warm or colored glow enters from the edge of an analog-looking frame.",
+    "constraints": [
+      "analog_capture"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_light_leak",
+        "name": "light leak",
+        "family": "analog",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_film_burn",
+    "category": "Film, historical processes and print",
+    "family": "film",
+    "role": "film_treatment",
+    "modes": "a",
+    "min": 4,
+    "name": "Film burn",
+    "visual": "A portion of the frame edge has an irregular light-struck burn-like mark.",
+    "constraints": [
+      "analog_capture"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "film_burn",
+        "name": "film burn",
+        "family": "analog",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_mordancage_veil",
+    "category": "Film, historical processes and print",
+    "family": "film",
+    "role": "film_treatment",
+    "modes": "a",
+    "min": 4,
+    "name": "Mordançage veil",
+    "visual": "Pale, peeling emulsion appears to drape across part of a photographic print.",
+    "constraints": [
+      "analog_capture"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_mordancage_veil",
+        "name": "mordancage veil",
+        "family": "analog",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_natural_color",
+    "category": "Color and monochrome treatments",
+    "family": "grade",
+    "role": "grade",
+    "modes": "a",
+    "min": 2,
+    "name": "Natural color",
+    "visual": "Balanced color, believable skin tones and restrained saturation.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_black_and_white_contrast",
+    "category": "Color and monochrome treatments",
+    "family": "grade",
+    "role": "grade",
+    "modes": "a",
+    "min": 2,
+    "name": "Black-and-white contrast",
+    "visual": "A monochrome image with a clear separation between dark and light values.",
+    "constraints": [
+      "monochrome_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_ortho_style_monochrome",
+    "category": "Color and monochrome treatments",
+    "family": "grade",
+    "role": "grade",
+    "modes": "a",
+    "min": 2,
+    "name": "Ortho-style monochrome",
+    "visual": "Red objects reproduce unusually dark in a black-and-white image.",
+    "constraints": [
+      "monochrome_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_selenium_toned_print",
+    "category": "Color and monochrome treatments",
+    "family": "grade",
+    "role": "grade",
+    "modes": "a",
+    "min": 2,
+    "name": "Selenium-toned print",
+    "visual": "Dark areas have a subtle purplish-brown tint suggestive of a toned print.",
+    "constraints": [
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_infrared_false_color",
+    "category": "Color and monochrome treatments",
+    "family": "grade",
+    "role": "grade",
+    "modes": "a",
+    "min": 2,
+    "name": "Infrared false color",
+    "visual": "Foliage appears pale pink or red while the rest of the scene remains recognizable.",
+    "constraints": [
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_two_tone_split",
+    "category": "Color and monochrome treatments",
+    "family": "grade",
+    "role": "grade",
+    "modes": "a",
+    "min": 2,
+    "name": "Two-tone split",
+    "visual": "Shadows lean toward one chosen color while highlights lean toward another.",
+    "constraints": [
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_lifted_shadow_floor",
+    "category": "Color and monochrome treatments",
+    "family": "grade",
+    "role": "grade",
+    "modes": "a",
+    "min": 2,
+    "name": "Lifted shadow floor",
+    "visual": "The darkest areas retain a gentle matte gray rather than falling to solid black.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_dense_shadows",
+    "category": "Color and monochrome treatments",
+    "family": "grade",
+    "role": "grade",
+    "modes": "a",
+    "min": 2,
+    "name": "Dense shadows",
+    "visual": "Deep shadows anchor the scene while visible detail remains only where requested.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_highlight_rolloff",
+    "category": "Color and monochrome treatments",
+    "family": "grade",
+    "role": "grade",
+    "modes": "a",
+    "min": 2,
+    "name": "Highlight rolloff",
+    "visual": "Bright areas fade gently toward white instead of forming harsh transitions.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_muted_palette",
+    "category": "Color and monochrome treatments",
+    "family": "grade",
+    "role": "grade",
+    "modes": "a",
+    "min": 2,
+    "name": "Muted palette",
+    "visual": "Colors remain present but restrained, with one clear dominant accent.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_neon_magenta_and_cyan",
+    "category": "Color and monochrome treatments",
+    "family": "grade",
+    "role": "grade",
+    "modes": "a",
+    "min": 2,
+    "name": "Neon magenta and cyan",
+    "visual": "Magenta and cyan dominate a deliberately artificial nighttime palette.",
+    "constraints": [
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_warm_amber_nostalgia",
+    "category": "Color and monochrome treatments",
+    "family": "grade",
+    "role": "grade",
+    "modes": "a",
+    "min": 2,
+    "name": "Warm amber nostalgia",
+    "visual": "A warm amber palette suggests an older, familiar snapshot.",
+    "constraints": [
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_cool_clinical_steel",
+    "category": "Color and monochrome treatments",
+    "family": "grade",
+    "role": "grade",
+    "modes": "a",
+    "min": 2,
+    "name": "Cool clinical steel",
+    "visual": "Cool blue-gray hues and restrained saturation give a clean, clinical tone.",
+    "constraints": [
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_single_hue_isolation",
+    "category": "Color and monochrome treatments",
+    "family": "grade",
+    "role": "grade",
+    "modes": "a",
+    "min": 2,
+    "name": "Single-hue isolation",
+    "visual": "One selected hue remains prominent against otherwise subdued colors.",
+    "constraints": [
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_micro_scratched_chrome",
+    "category": "Material, garments and production design",
+    "family": "material",
+    "role": "surface",
+    "modes": "a",
+    "min": 3,
+    "name": "Micro-scratched chrome",
+    "visual": "Fine scratches catch light across a reflective chrome surface.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "micro_scratched_chrome",
+        "name": "micro-scratched chrome",
+        "family": "material",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_frosted_glass",
+    "category": "Material, garments and production design",
+    "family": "material",
+    "role": "surface",
+    "modes": "a",
+    "min": 3,
+    "name": "Frosted glass",
+    "visual": "A translucent glass surface scatters and softens the view behind it.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_frosted_glass",
+        "name": "frosted glass",
+        "family": "material",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_iridescent_foil",
+    "category": "Material, garments and production design",
+    "family": "material",
+    "role": "surface",
+    "modes": "a",
+    "min": 3,
+    "name": "Iridescent foil",
+    "visual": "A reflective foil surface shows shifting bands of color.",
+    "constraints": [
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_iridescent_foil",
+        "name": "iridescent foil",
+        "family": "material",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_brushed_metal",
+    "category": "Material, garments and production design",
+    "family": "material",
+    "role": "surface",
+    "modes": "a",
+    "min": 3,
+    "name": "Brushed metal",
+    "visual": "Directional fine marks produce elongated highlights along the metal grain.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_brushed_metal",
+        "name": "brushed metal",
+        "family": "material",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_liquid_metal",
+    "category": "Material, garments and production design",
+    "family": "material",
+    "role": "surface",
+    "modes": "a",
+    "min": 3,
+    "name": "Liquid metal",
+    "visual": "A mirrorlike metallic surface bends and pools like liquid.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_liquid_metal",
+        "name": "liquid metal",
+        "family": "material",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_pearlescent_finish",
+    "category": "Material, garments and production design",
+    "family": "material",
+    "role": "surface",
+    "modes": "a",
+    "min": 3,
+    "name": "Pearlescent finish",
+    "visual": "A smooth surface carries a soft, changing pearly sheen.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "pearlescent_finish",
+        "name": "pearlescent finish",
+        "family": "material",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_shot_silk",
+    "category": "Material, garments and production design",
+    "family": "material",
+    "role": "surface",
+    "modes": "a",
+    "min": 3,
+    "name": "Shot silk",
+    "visual": "A woven fabric shows two related colors as the folds catch light.",
+    "constraints": [
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "shot_silk",
+        "name": "shot silk",
+        "family": "material",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_velvet_nap",
+    "category": "Material, garments and production design",
+    "family": "material",
+    "role": "surface",
+    "modes": "a",
+    "min": 3,
+    "name": "Velvet nap",
+    "visual": "Directional fibers give the cloth alternating light and dark patches.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "velvet_nap",
+        "name": "velvet nap",
+        "family": "material",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_devore_velvet",
+    "category": "Material, garments and production design",
+    "family": "material",
+    "role": "surface",
+    "modes": "a",
+    "min": 3,
+    "name": "Devoré velvet",
+    "visual": "A velvet garment contains a translucent patterned section.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_devore_velvet",
+        "name": "devore velvet",
+        "family": "material",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_patent_leather",
+    "category": "Material, garments and production design",
+    "family": "material",
+    "role": "surface",
+    "modes": "a",
+    "min": 3,
+    "name": "Patent leather",
+    "visual": "A glossy leather garment shows bright reflections and natural creases.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_patent_leather",
+        "name": "patent leather",
+        "family": "material",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_waxed_canvas",
+    "category": "Material, garments and production design",
+    "family": "material",
+    "role": "surface",
+    "modes": "a",
+    "min": 3,
+    "name": "Waxed canvas",
+    "visual": "A worn canvas garment shows pale creases along folds.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_waxed_canvas",
+        "name": "waxed canvas",
+        "family": "material",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_denim_whiskering",
+    "category": "Material, garments and production design",
+    "family": "material",
+    "role": "surface",
+    "modes": "a",
+    "min": 3,
+    "name": "Denim whiskering",
+    "visual": "Subtle faded creases radiate from the hips of worn denim.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_denim_whiskering",
+        "name": "denim whiskering",
+        "family": "material",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_boucle",
+    "category": "Material, garments and production design",
+    "family": "material",
+    "role": "surface",
+    "modes": "a",
+    "min": 3,
+    "name": "Bouclé",
+    "visual": "Small looped fibers give a garment a visibly nubby surface.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_boucle",
+        "name": "boucle",
+        "family": "material",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_gold_leaf",
+    "category": "Material, garments and production design",
+    "family": "material",
+    "role": "surface",
+    "modes": "a",
+    "min": 3,
+    "name": "Gold leaf",
+    "visual": "Thin irregular metallic leaf catches warm reflections on a chosen object.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_gold_leaf",
+        "name": "gold leaf",
+        "family": "material",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_kintsugi_seams",
+    "category": "Material, garments and production design",
+    "family": "material",
+    "role": "surface",
+    "modes": "a",
+    "min": 3,
+    "name": "Kintsugi seams",
+    "visual": "Fine gold-colored seams follow cracks across one repaired object.",
+    "constraints": [
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_spalled_concrete",
+    "category": "Material, garments and production design",
+    "family": "material",
+    "role": "surface",
+    "modes": "a",
+    "min": 3,
+    "name": "Spalled concrete",
+    "visual": "A concrete surface is chipped, with rough aggregate visible underneath.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_ghost_signage",
+    "category": "Material, garments and production design",
+    "family": "material",
+    "role": "surface",
+    "modes": "a",
+    "min": 3,
+    "name": "Ghost signage",
+    "visual": "Faded painted lettering remains faintly visible beneath newer wall paint.",
+    "constraints": [
+      "overlay_only_if_requested"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_pressed_tin_ceiling",
+    "category": "Material, garments and production design",
+    "family": "material",
+    "role": "surface",
+    "modes": "a",
+    "min": 3,
+    "name": "Pressed-tin ceiling",
+    "visual": "Embossed metal ceiling panels catch shallow highlights and shadows.",
+    "constraints": [
+      "interior"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_trompe_l_il_mural",
+    "category": "Material, garments and production design",
+    "family": "material",
+    "role": "surface",
+    "modes": "a",
+    "min": 3,
+    "name": "Trompe-l'œil mural",
+    "visual": "A painted wall creates a convincing illusion of extra architectural depth.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_sashiko_mending",
+    "category": "Material, garments and production design",
+    "family": "material",
+    "role": "surface",
+    "modes": "a",
+    "min": 3,
+    "name": "Sashiko mending",
+    "visual": "Visible rows of small running stitches repair a garment.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_rule_of_thirds",
+    "category": "Composition and framing",
+    "family": "composition",
+    "role": "composition",
+    "modes": "a",
+    "min": 1,
+    "name": "Rule of thirds",
+    "visual": "Place the subject off center with purposeful surrounding space.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "rule_of_thirds",
+        "name": "rule of thirds",
+        "family": "composition",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_centered_symmetry",
+    "category": "Composition and framing",
+    "family": "composition",
+    "role": "composition",
+    "modes": "a",
+    "min": 1,
+    "name": "Centered symmetry",
+    "visual": "Align the subject with a balanced, symmetrical background.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_one_point_perspective",
+    "category": "Composition and framing",
+    "family": "composition",
+    "role": "composition",
+    "modes": "a",
+    "min": 1,
+    "name": "One-point perspective",
+    "visual": "Receding lines converge toward one clear vanishing point.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_one_point_perspective",
+        "name": "one-point perspective",
+        "family": "composition",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_layered_depth",
+    "category": "Composition and framing",
+    "family": "composition",
+    "role": "composition",
+    "modes": "a",
+    "min": 1,
+    "name": "Layered depth",
+    "visual": "Keep readable foreground, middle ground and background layers.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "layered_depth",
+        "name": "layered depth",
+        "family": "composition",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_frame_within_a_frame",
+    "category": "Composition and framing",
+    "family": "composition",
+    "role": "composition",
+    "modes": "a",
+    "min": 1,
+    "name": "Frame within a frame",
+    "visual": "A doorway, window or arch surrounds the subject.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_leading_lines",
+    "category": "Composition and framing",
+    "family": "composition",
+    "role": "composition",
+    "modes": "a",
+    "min": 1,
+    "name": "Leading lines",
+    "visual": "Environmental lines guide the eye toward the subject.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "leading_lines",
+        "name": "leading lines",
+        "family": "composition",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_negative_space",
+    "category": "Composition and framing",
+    "family": "composition",
+    "role": "composition",
+    "modes": "a",
+    "min": 1,
+    "name": "Negative space",
+    "visual": "Leave a deliberate uncluttered area on one side of the subject.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "negative_space",
+        "name": "negative space",
+        "family": "composition",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_low_angle_hero",
+    "category": "Composition and framing",
+    "family": "composition",
+    "role": "composition",
+    "modes": "a",
+    "min": 1,
+    "name": "Low-angle hero",
+    "visual": "View the subject from below while preserving natural proportions.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_high_corner_angle",
+    "category": "Composition and framing",
+    "family": "composition",
+    "role": "composition",
+    "modes": "a",
+    "min": 1,
+    "name": "High-corner angle",
+    "visual": "View the scene from near the upper corner of a room.",
+    "constraints": [
+      "interior"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_top_down_overhead",
+    "category": "Composition and framing",
+    "family": "composition",
+    "role": "composition",
+    "modes": "a",
+    "min": 1,
+    "name": "Top-down overhead",
+    "visual": "Look straight down onto the subject or arrangement.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_three_quarter_portrait",
+    "category": "Composition and framing",
+    "family": "composition",
+    "role": "composition",
+    "modes": "a",
+    "min": 1,
+    "name": "Three-quarter portrait",
+    "visual": "Show the face or body turned partly away from the camera.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_ground_level_perspective",
+    "category": "Composition and framing",
+    "family": "composition",
+    "role": "composition",
+    "modes": "a",
+    "min": 1,
+    "name": "Ground-level perspective",
+    "visual": "Place the viewpoint close to the ground with a clear subject.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_tiny_figure_for_scale",
+    "category": "Composition and framing",
+    "family": "composition",
+    "role": "composition",
+    "modes": "a",
+    "min": 1,
+    "name": "Tiny figure for scale",
+    "visual": "A small, recognizable subject establishes the size of a large environment.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_foreground_silhouette",
+    "category": "Composition and framing",
+    "family": "composition",
+    "role": "composition",
+    "modes": "a",
+    "min": 1,
+    "name": "Foreground silhouette",
+    "visual": "A dark foreground shape frames the better-lit subject.",
+    "constraints": [],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_sun_dogs",
+    "category": "Rare skies and nature",
+    "family": "nature",
+    "role": "environment",
+    "modes": "a",
+    "min": 5,
+    "name": "Sun dogs",
+    "visual": "Two bright patches flank the sun in an icy sky.",
+    "constraints": [
+      "outdoor"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "ax_sun_dogs",
+        "name": "sun dogs",
+        "family": "nature",
+        "source": "abstract_expansion"
+      }
+    ]
+  },
+  {
+    "id": "cur_noctilucent_clouds",
+    "category": "Rare skies and nature",
+    "family": "nature",
+    "role": "environment",
+    "modes": "a",
+    "min": 5,
+    "name": "Noctilucent clouds",
+    "visual": "High, silvery clouds glow against a dark twilight sky.",
+    "constraints": [
+      "outdoor",
+      "twilight"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "noctilucent_clouds",
+        "name": "noctilucent clouds",
+        "family": "nature",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_light_pillars",
+    "category": "Rare skies and nature",
+    "family": "nature",
+    "role": "environment",
+    "modes": "a",
+    "min": 5,
+    "name": "Light pillars",
+    "visual": "Vertical columns of light appear above bright sources in a cold atmosphere.",
+    "constraints": [
+      "outdoor",
+      "cold_scene"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "light_pillars",
+        "name": "light pillars",
+        "family": "nature",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_fogbow",
+    "category": "Rare skies and nature",
+    "family": "nature",
+    "role": "environment",
+    "modes": "a",
+    "min": 5,
+    "name": "Fogbow",
+    "visual": "A pale, broad arc appears against a misty background.",
+    "constraints": [
+      "outdoor"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "fogbow",
+        "name": "fogbow",
+        "family": "nature",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_moonbow",
+    "category": "Rare skies and nature",
+    "family": "nature",
+    "role": "environment",
+    "modes": "a",
+    "min": 5,
+    "name": "Moonbow",
+    "visual": "A faint pale arc appears in moonlit spray at night.",
+    "constraints": [
+      "outdoor",
+      "low_light"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "moonbow",
+        "name": "moonbow",
+        "family": "nature",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_lenticular_clouds",
+    "category": "Rare skies and nature",
+    "family": "nature",
+    "role": "environment",
+    "modes": "a",
+    "min": 5,
+    "name": "Lenticular clouds",
+    "visual": "Smooth, lens-shaped clouds stack above a mountain or horizon.",
+    "constraints": [
+      "outdoor"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "lenticular_clouds",
+        "name": "lenticular clouds",
+        "family": "nature",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_mammatus_clouds",
+    "category": "Rare skies and nature",
+    "family": "nature",
+    "role": "environment",
+    "modes": "a",
+    "min": 5,
+    "name": "Mammatus clouds",
+    "visual": "Rounded cloud pouches hang beneath a storm-cloud layer.",
+    "constraints": [
+      "outdoor"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "mammatus_clouds",
+        "name": "mammatus clouds",
+        "family": "nature",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_kelvinhelmholtz_cloud_curls",
+    "category": "Rare skies and nature",
+    "family": "nature",
+    "role": "environment",
+    "modes": "a",
+    "min": 5,
+    "name": "Kelvin–Helmholtz cloud curls",
+    "visual": "A row of cloud formations resembles breaking waves across the sky.",
+    "constraints": [
+      "outdoor"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_aurora_corona",
+    "category": "Rare skies and nature",
+    "family": "nature",
+    "role": "environment",
+    "modes": "a",
+    "min": 5,
+    "name": "Aurora corona",
+    "visual": "Colored auroral curtains appear to radiate across a night sky.",
+    "constraints": [
+      "outdoor",
+      "low_light",
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "aurora_corona",
+        "name": "aurora corona",
+        "family": "nature",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_fata_morgana_mirage",
+    "category": "Rare skies and nature",
+    "family": "nature",
+    "role": "environment",
+    "modes": "a",
+    "min": 5,
+    "name": "Fata Morgana mirage",
+    "visual": "A distant object appears stretched and stacked above a flat horizon.",
+    "constraints": [
+      "outdoor"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  },
+  {
+    "id": "cur_brocken_spectre",
+    "category": "Rare skies and nature",
+    "family": "nature",
+    "role": "environment",
+    "modes": "a",
+    "min": 5,
+    "name": "Brocken spectre",
+    "visual": "A large shadow falls onto mist, surrounded by a circular rainbow-like glory.",
+    "constraints": [
+      "outdoor",
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": [
+      {
+        "id": "brocken_spectre",
+        "name": "Brocken spectre",
+        "family": "nature",
+        "source": "html_BANK"
+      }
+    ]
+  },
+  {
+    "id": "cur_sprites_above_a_storm",
+    "category": "Rare skies and nature",
+    "family": "nature",
+    "role": "environment",
+    "modes": "a",
+    "min": 5,
+    "name": "Sprites above a storm",
+    "visual": "Red branching flashes appear high above a distant thunderstorm.",
+    "constraints": [
+      "outdoor",
+      "low_light",
+      "color_only"
+    ],
+    "verification": "untested",
+    "v23_exact_name_matches": []
+  }
+]

@@ -1,0 +1,1782 @@
+{
+  "MODES": {
+    "candid": {
+      "label": "CANDID DRIP RL",
+      "prefix": "HEIC_img",
+      "styles": [
+        "Smartphone Candid",
+        "Leica Street",
+        "Automotive Lifestyle",
+        "Direct Flash",
+        "Nightlife Flex",
+        "Travel Lifestyle",
+        "Event Coverage",
+        "Social Snapshot"
+      ],
+      "cameras": [
+        "iPhone 17 Pro Max",
+        "Leica M11 Summilux"
+      ]
+    },
+    "cinematic": {
+      "label": "Cinematic",
+      "prefix": "Marvel_img",
+      "styles": [
+        "Hollywood Cinema",
+        "Neo-Noir",
+        "IMAX Epic",
+        "Analog Cinema",
+        "Southern Chrome",
+        "Music Video",
+        "Practical FX",
+        "Vintage Cinema"
+      ],
+      "cameras": [
+        "ARRI Alexa 35",
+        "RED Komodo",
+        "ARRI Alexa 65",
+        "35mm motion-picture film",
+        "Sony Venice 2"
+      ]
+    },
+    "vogue": {
+      "label": "Vogue Editorial",
+      "prefix": "VOGUE_EDITORIALimg",
+      "styles": [
+        "Luxury Streetwear",
+        "Haute Couture",
+        "Avant-Garde",
+        "Gilded Luxury",
+        "Automotive Editorial",
+        "Environmental Portrait",
+        "Studio Fashion"
+      ],
+      "cameras": [
+        "Leica SL2-S",
+        "Hasselblad medium format",
+        "Phase One IQ4"
+      ]
+    },
+    "abstract": {
+      "label": "Abstract Drip",
+      "prefix": "ABSTRACT_img",
+      "styles": [
+        "Hyperglass",
+        "Liquid Chrome",
+        "Impossible Architecture",
+        "Infinite Recursion",
+        "Surreal Physics",
+        "Optical Illusions",
+        "Psychedelic",
+        "Glitch Art",
+        "Experimental Photography",
+        "Cosmic",
+        "Absurdism",
+        "Visual Candy"
+      ],
+      "cameras": [
+        "Hasselblad medium format",
+        "Phase One IQ4",
+        "ARRI Alexa 65"
+      ]
+    }
+  },
+  "HAIR": [
+    "Bald",
+    "Completely shaved head",
+    "Buzz cut",
+    "Close-cropped hair",
+    "Low fade",
+    "Mid fade",
+    "High fade",
+    "Taper fade",
+    "Waves 360",
+    "Afro",
+    "Curls",
+    "Straight hair",
+    "Wavy hair",
+    "Locs",
+    "Dreadlocks",
+    "Braids",
+    "Cornrows",
+    "Twists",
+    "Long hair",
+    "Medium hair",
+    "Short hair",
+    "Ponytail",
+    "Bun",
+    "Mohawk",
+    "Undercut",
+    "Random"
+  ],
+  "BODY": [
+    "Slim",
+    "Lean",
+    "Athletic",
+    "Muscular",
+    "Average",
+    "Stocky",
+    "Broad",
+    "Curvy",
+    "Full-figured",
+    "Heavy-set",
+    "Tall & Lean",
+    "Short & Stocky",
+    "Random"
+  ],
+  "SKIN": [
+    "Porcelain",
+    "Fair",
+    "Light Beige",
+    "Medium Beige",
+    "Olive",
+    "Tan",
+    "Caramel",
+    "Deep Brown",
+    "Espresso",
+    "Ebony"
+  ],
+  "TIMES": [
+    "dawn",
+    "morning",
+    "afternoon",
+    "golden hour",
+    "sunset",
+    "dusk",
+    "blue hour",
+    "night"
+  ],
+  "LOC": [
+    {
+      "id": 0,
+      "name": "Graffiti-covered alleyway",
+      "tier": "parking",
+      "env": "out",
+      "access": true,
+      "time": "dusk",
+      "season": "fall",
+      "temp": "cool",
+      "weather": "clear",
+      "detail": "spray-painted brick, fire escapes, textured pavement"
+    },
+    {
+      "id": 1,
+      "name": "Warehouse interior",
+      "tier": "studio",
+      "env": "in",
+      "access": true,
+      "time": "afternoon",
+      "season": "winter",
+      "temp": "cold",
+      "weather": "clear",
+      "detail": "large vehicle-accessible industrial bay, exposed beams, concrete"
+    },
+    {
+      "id": 2,
+      "name": "Rooftop skyline",
+      "tier": "parking",
+      "env": "out",
+      "access": false,
+      "time": "night",
+      "season": "summer",
+      "temp": "warm",
+      "weather": "clear",
+      "detail": "parapet, skyline, string lights"
+    },
+    {
+      "id": 3,
+      "name": "Subway platform",
+      "tier": "parking",
+      "env": "in",
+      "access": false,
+      "time": "blue hour",
+      "season": "winter",
+      "temp": "cold",
+      "weather": "clear",
+      "detail": "tiled walls, fluorescent fixtures, platform"
+    },
+    {
+      "id": 4,
+      "name": "Brownstone stoop",
+      "tier": "parking",
+      "env": "out",
+      "access": true,
+      "time": "golden hour",
+      "season": "fall",
+      "temp": "cool",
+      "weather": "clear",
+      "detail": "historic steps, iron railings, curbside parking"
+    },
+    {
+      "id": 5,
+      "name": "Tokyo street",
+      "tier": "parking",
+      "env": "out",
+      "access": true,
+      "time": "night",
+      "season": "spring",
+      "temp": "mild",
+      "weather": "rain",
+      "detail": "neon signage, roadway, umbrellas"
+    },
+    {
+      "id": 6,
+      "name": "ATL house exterior",
+      "tier": "parking",
+      "env": "out",
+      "access": true,
+      "time": "dusk",
+      "season": "summer",
+      "temp": "warm",
+      "weather": "clear",
+      "detail": "porch, maintained driveway, suburban street"
+    },
+    {
+      "id": 7,
+      "name": "Detroit industrial exterior",
+      "tier": "parking",
+      "env": "out",
+      "access": true,
+      "time": "afternoon",
+      "season": "fall",
+      "temp": "cool",
+      "weather": "clear",
+      "detail": "industrial brick, spacious lot"
+    },
+    {
+      "id": 8,
+      "name": "Houston slab culture parking lot",
+      "tier": "parking",
+      "env": "out",
+      "access": true,
+      "time": "sunset",
+      "season": "summer",
+      "temp": "warm",
+      "weather": "clear",
+      "detail": "wide asphalt lot, urban backdrop"
+    },
+    {
+      "id": 9,
+      "name": "LA skyline overlook",
+      "tier": "outdoor",
+      "env": "out",
+      "access": true,
+      "time": "night",
+      "season": "summer",
+      "temp": "warm",
+      "weather": "clear",
+      "detail": "Hollywood Hills vista, paved pullout, city below"
+    },
+    {
+      "id": 10,
+      "name": "Penthouse windows",
+      "tier": "redcarpet",
+      "env": "in",
+      "access": false,
+      "time": "afternoon",
+      "season": "spring",
+      "temp": "mild",
+      "weather": "clear",
+      "detail": "designer furniture, floor-to-ceiling glass"
+    },
+    {
+      "id": 11,
+      "name": "Private jet tarmac",
+      "tier": "redcarpet",
+      "env": "out",
+      "access": true,
+      "time": "sunset",
+      "season": "summer",
+      "temp": "warm",
+      "weather": "clear",
+      "detail": "private aircraft, stairs, designated vehicle staging area"
+    },
+    {
+      "id": 12,
+      "name": "Art gallery opening",
+      "tier": "redcarpet",
+      "env": "in",
+      "access": false,
+      "time": "night",
+      "season": "spring",
+      "temp": "mild",
+      "weather": "clear",
+      "detail": "white walls, contemporary sculptures, track lighting"
+    },
+    {
+      "id": 13,
+      "name": "Yacht deck",
+      "tier": "redcarpet",
+      "env": "out",
+      "access": false,
+      "time": "sunset",
+      "season": "summer",
+      "temp": "warm",
+      "weather": "clear",
+      "detail": "teak deck, chrome rails, harbor"
+    },
+    {
+      "id": 14,
+      "name": "Rooftop helipad",
+      "tier": "redcarpet",
+      "env": "out",
+      "access": false,
+      "time": "golden hour",
+      "season": "spring",
+      "temp": "mild",
+      "weather": "clear",
+      "detail": "helipad markings, city panorama"
+    },
+    {
+      "id": 15,
+      "name": "Mansion driveway",
+      "tier": "redcarpet",
+      "env": "out",
+      "access": true,
+      "time": "dusk",
+      "season": "fall",
+      "temp": "cool",
+      "weather": "clear",
+      "detail": "cobblestone driveway, hedges, fountain"
+    },
+    {
+      "id": 16,
+      "name": "Parking garage top floor",
+      "tier": "parking",
+      "env": "out",
+      "access": true,
+      "time": "night",
+      "season": "winter",
+      "temp": "cold",
+      "weather": "clear",
+      "detail": "open-air concrete deck, city skyline"
+    },
+    {
+      "id": 17,
+      "name": "Desert highway",
+      "tier": "outdoor",
+      "env": "out",
+      "access": true,
+      "time": "dusk",
+      "season": "summer",
+      "temp": "hot",
+      "weather": "clear",
+      "detail": "two-lane road, Joshua trees, safe roadside pullout"
+    },
+    {
+      "id": 18,
+      "name": "Retro gas station",
+      "tier": "outdoor",
+      "env": "out",
+      "access": true,
+      "time": "night",
+      "season": "summer",
+      "temp": "warm",
+      "weather": "clear",
+      "detail": "vintage pumps, paved forecourt, signage"
+    },
+    {
+      "id": 19,
+      "name": "Car meet venue",
+      "tier": "parking",
+      "env": "out",
+      "access": true,
+      "time": "night",
+      "season": "summer",
+      "temp": "warm",
+      "weather": "clear",
+      "detail": "warehouse lot, event fixtures, spectator area"
+    },
+    {
+      "id": 20,
+      "name": "Underground parking garage",
+      "tier": "parking",
+      "env": "in",
+      "access": true,
+      "time": "night",
+      "season": "winter",
+      "temp": "cold",
+      "weather": "clear",
+      "detail": "concrete columns, fluorescent fixtures, parking bays"
+    },
+    {
+      "id": 21,
+      "name": "Miami Beach boardwalk",
+      "tier": "outdoor",
+      "env": "out",
+      "access": false,
+      "time": "sunset",
+      "season": "summer",
+      "temp": "warm",
+      "weather": "clear",
+      "detail": "pastel art deco, palms, ocean breeze"
+    },
+    {
+      "id": 22,
+      "name": "Dirty South backroads",
+      "tier": "outdoor",
+      "env": "out",
+      "access": true,
+      "time": "afternoon",
+      "season": "summer",
+      "temp": "hot",
+      "weather": "clear",
+      "detail": "tree-lined dirt road, Southern pines, pullout"
+    },
+    {
+      "id": 23,
+      "name": "Desert trail",
+      "tier": "outdoor",
+      "env": "out",
+      "access": true,
+      "time": "golden hour",
+      "season": "summer",
+      "temp": "hot",
+      "weather": "clear",
+      "detail": "wide vehicle-accessible trail, cacti, desert dust"
+    },
+    {
+      "id": 24,
+      "name": "Secluded tree-lined dirt road",
+      "tier": "outdoor",
+      "env": "out",
+      "access": true,
+      "time": "morning",
+      "season": "spring",
+      "temp": "mild",
+      "weather": "clear",
+      "detail": "tree canopy, dirt road"
+    },
+    {
+      "id": 25,
+      "name": "Swamp dock",
+      "tier": "outdoor",
+      "env": "out",
+      "access": false,
+      "time": "dawn",
+      "season": "spring",
+      "temp": "mild",
+      "weather": "rain",
+      "detail": "wooden dock, cypress trees, wetlands"
+    },
+    {
+      "id": 26,
+      "name": "Horse stable loft",
+      "tier": "outdoor",
+      "env": "in",
+      "access": false,
+      "time": "morning",
+      "season": "fall",
+      "temp": "cool",
+      "weather": "clear",
+      "detail": "wooden stable, hay bales, loft windows"
+    },
+    {
+      "id": 27,
+      "name": "Grass field with mountains",
+      "tier": "outdoor",
+      "env": "out",
+      "access": true,
+      "time": "golden hour",
+      "season": "summer",
+      "temp": "warm",
+      "weather": "clear",
+      "detail": "field edge, mountain backdrop, access track"
+    },
+    {
+      "id": 28,
+      "name": "Intimate jazz club",
+      "tier": "nightclub",
+      "env": "in",
+      "access": false,
+      "time": "night",
+      "season": "winter",
+      "temp": "cool",
+      "weather": "clear",
+      "detail": "velvet booths, stage fixtures"
+    },
+    {
+      "id": 29,
+      "name": "Public library corner",
+      "tier": "studio",
+      "env": "in",
+      "access": false,
+      "time": "dawn",
+      "season": "spring",
+      "temp": "mild",
+      "weather": "clear",
+      "detail": "wood shelves, tall windows"
+    },
+    {
+      "id": 30,
+      "name": "Arena backstage",
+      "tier": "nightclub",
+      "env": "in",
+      "access": false,
+      "time": "night",
+      "season": "fall",
+      "temp": "cool",
+      "weather": "clear",
+      "detail": "LED panels, road cases, velvet ropes"
+    },
+    {
+      "id": 31,
+      "name": "Windswept lighthouse",
+      "tier": "outdoor",
+      "env": "out",
+      "access": true,
+      "time": "dusk",
+      "season": "winter",
+      "temp": "cold",
+      "weather": "clear",
+      "detail": "lighthouse, waves, designated approach road"
+    },
+    {
+      "id": 32,
+      "name": "Marrakech street market",
+      "tier": "outdoor",
+      "env": "out",
+      "access": false,
+      "time": "afternoon",
+      "season": "spring",
+      "temp": "warm",
+      "weather": "clear",
+      "detail": "vibrant stalls, textiles, pedestrian lane"
+    },
+    {
+      "id": 33,
+      "name": "Private poker room",
+      "tier": "nightclub",
+      "env": "in",
+      "access": false,
+      "time": "night",
+      "season": "winter",
+      "temp": "cool",
+      "weather": "clear",
+      "detail": "green felt, chandeliers, rich decor"
+    },
+    {
+      "id": 34,
+      "name": "Amusement park ruins",
+      "tier": "outdoor",
+      "env": "out",
+      "access": false,
+      "time": "dusk",
+      "season": "fall",
+      "temp": "cool",
+      "weather": "clear",
+      "detail": "rusted rides, overgrown paths"
+    },
+    {
+      "id": 35,
+      "name": "Ancient forest trail",
+      "tier": "outdoor",
+      "env": "out",
+      "access": true,
+      "time": "dusk",
+      "season": "fall",
+      "temp": "cool",
+      "weather": "rain",
+      "detail": "dense trees, mist, broad vehicle trail"
+    },
+    {
+      "id": 36,
+      "name": "Vintage laundromat",
+      "tier": "studio",
+      "env": "in",
+      "access": false,
+      "time": "night",
+      "season": "winter",
+      "temp": "cold",
+      "weather": "clear",
+      "detail": "washers, fluorescent fixtures, tiled floor"
+    },
+    {
+      "id": 37,
+      "name": "Observatory control room",
+      "tier": "studio",
+      "env": "in",
+      "access": false,
+      "time": "night",
+      "season": "winter",
+      "temp": "cold",
+      "weather": "clear",
+      "detail": "consoles, observatory windows"
+    },
+    {
+      "id": 38,
+      "name": "Airport terminal",
+      "tier": "studio",
+      "env": "in",
+      "access": false,
+      "time": "afternoon",
+      "season": "summer",
+      "temp": "mild",
+      "weather": "clear",
+      "detail": "departure boards, glass concourse"
+    },
+    {
+      "id": 39,
+      "name": "Botanical greenhouse",
+      "tier": "studio",
+      "env": "in",
+      "access": false,
+      "time": "morning",
+      "season": "spring",
+      "temp": "warm",
+      "weather": "clear",
+      "detail": "glass structure, lush plants, humidity"
+    },
+    {
+      "id": 40,
+      "name": "Basketball courtside",
+      "tier": "nightclub",
+      "env": "in",
+      "access": false,
+      "time": "night",
+      "season": "winter",
+      "temp": "mild",
+      "weather": "clear",
+      "detail": "hardwood court, arena seats, arena fixtures"
+    },
+    {
+      "id": 41,
+      "name": "Antique shop",
+      "tier": "studio",
+      "env": "in",
+      "access": false,
+      "time": "golden hour",
+      "season": "fall",
+      "temp": "cool",
+      "weather": "clear",
+      "detail": "vintage shelves, collectibles, windows"
+    }
+  ],
+  "GAR": [
+    {
+      "name": "[Gucci] Interlocking G cotton hoodie",
+      "type": "hoodie",
+      "family": "designer",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Gucci] logo hoodie",
+      "type": "hoodie",
+      "family": "designer",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Gucci] embroidered jersey hoodie",
+      "type": "hoodie",
+      "family": "designer",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Gucci] GG monogram zip hoodie",
+      "type": "hoodie",
+      "family": "designer",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Prada] technical cotton triangle-logo hoodie",
+      "type": "hoodie",
+      "family": "designer",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Prada] soft cotton hoodie",
+      "type": "hoodie",
+      "family": "designer",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Prada] jersey hoodie",
+      "type": "hoodie",
+      "family": "designer",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Supreme] Box Logo hoodie",
+      "type": "hoodie",
+      "family": "street",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[BAPE] Shark full-zip hoodie",
+      "type": "hoodie",
+      "family": "street",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[BAPE] ABC camo Shark hoodie",
+      "type": "hoodie",
+      "family": "camo",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[MossyOak] Cottrell Camp hoodie",
+      "type": "hoodie",
+      "family": "work",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[MossyOak] polar fleece hoodie",
+      "type": "hoodie",
+      "family": "work",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[MossyOak] Tibbee Flex vented hoodie",
+      "type": "hoodie",
+      "family": "work",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[Carhartt] logo sleeve graphic hoodie",
+      "type": "hoodie",
+      "family": "work",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Carhartt] Rain Defender hoodie",
+      "type": "hoodie",
+      "family": "work",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Dickies] Icon logo hoodie",
+      "type": "hoodie",
+      "family": "work",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Dickies] midweight fleece hoodie",
+      "type": "hoodie",
+      "family": "work",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Ariat] logo hoodie",
+      "type": "hoodie",
+      "family": "work",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Ariat] Rebar graphic hoodie",
+      "type": "hoodie",
+      "family": "work",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Ariat] Mexico flag hoodie",
+      "type": "hoodie",
+      "family": "work",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Realtree] AeroFlex hoodie",
+      "type": "hoodie",
+      "family": "camo",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[Realtree] performance hoodie",
+      "type": "hoodie",
+      "family": "camo",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Gucci] cotton logo tee",
+      "type": "tee",
+      "family": "designer",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[Supreme] graphic tee",
+      "type": "tee",
+      "family": "street",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[BAPE] Ape Head tee",
+      "type": "tee",
+      "family": "street",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[Carhartt] Force tee",
+      "type": "tee",
+      "family": "work",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[Prada] fine knit top",
+      "type": "tee",
+      "family": "designer",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[Gucci] polo",
+      "type": "button-up",
+      "family": "designer",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[Supreme] plaid corduroy button-up",
+      "type": "button-up",
+      "family": "street",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[Dickies] short-sleeve work shirt",
+      "type": "button-up",
+      "family": "work",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[RedWing] work shirt",
+      "type": "button-up",
+      "family": "work",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[Gucci] ribbed tank",
+      "type": "tank",
+      "family": "designer",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[Prada] technical tank",
+      "type": "tank",
+      "family": "designer",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[Supreme] box logo tank",
+      "type": "tank",
+      "family": "street",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[BAPE] camo tank",
+      "type": "tank",
+      "family": "camo",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[Carhartt] heavyweight tank",
+      "type": "tank",
+      "family": "work",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[NBA] Luka Dončić Swingman jersey",
+      "type": "jersey",
+      "family": "sport",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[NBA] Stephen Curry Statement jersey",
+      "type": "jersey",
+      "family": "sport",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[NBA] LeBron James Icon jersey",
+      "type": "jersey",
+      "family": "sport",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[NBA] Jayson Tatum jersey",
+      "type": "jersey",
+      "family": "sport",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[NBA] Victor Wembanyama jersey",
+      "type": "jersey",
+      "family": "sport",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[NBA] Anthony Edwards jersey",
+      "type": "jersey",
+      "family": "sport",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[NBA] Ja Morant jersey",
+      "type": "jersey",
+      "family": "sport",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[NBA] Shai Gilgeous-Alexander jersey",
+      "type": "jersey",
+      "family": "sport",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[NFL] Travis Hunter jersey",
+      "type": "jersey",
+      "family": "sport",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[NFL] Cam Ward jersey",
+      "type": "jersey",
+      "family": "sport",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[NFL] Shedeur Sanders jersey",
+      "type": "jersey",
+      "family": "sport",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[NFL] Ashton Jeanty jersey",
+      "type": "jersey",
+      "family": "sport",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[MLB] Shohei Ohtani City Connect jersey",
+      "type": "jersey",
+      "family": "sport",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[MLB] Aaron Judge jersey",
+      "type": "jersey",
+      "family": "sport",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[MLB] Freddie Freeman jersey",
+      "type": "jersey",
+      "family": "sport",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[MLB] Mookie Betts jersey",
+      "type": "jersey",
+      "family": "sport",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[College Football] Shilo Sanders Colorado jersey",
+      "type": "jersey",
+      "family": "sport",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[College Football] Arch Manning Texas jersey",
+      "type": "jersey",
+      "family": "sport",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[College Basketball] Michael Jordan UNC jersey",
+      "type": "jersey",
+      "family": "sport",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[College Basketball] Vince Carter jersey",
+      "type": "jersey",
+      "family": "sport",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[College Basketball] Caitlin Clark Iowa tee",
+      "type": "tee",
+      "family": "sport",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[Gucci] tailored silk shirt",
+      "type": "button-up",
+      "family": "formal",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[Prada] tailored evening blouse",
+      "type": "button-up",
+      "family": "formal",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[Gucci] tailored trousers",
+      "type": "bottom",
+      "family": "formal",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[Prada] tailored wool trousers",
+      "type": "bottom",
+      "family": "formal",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Gucci] silk dress",
+      "type": "outfit",
+      "family": "formal",
+      "warmth": "light",
+      "sex": "female"
+    },
+    {
+      "name": "[Prada] evening dress",
+      "type": "outfit",
+      "family": "formal",
+      "warmth": "light",
+      "sex": "female"
+    },
+    {
+      "name": "[Gucci] GG wool overcoat",
+      "type": "outer",
+      "family": "formal",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Gucci] leather jacket",
+      "type": "outer",
+      "family": "designer",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Gucci] knit cardigan",
+      "type": "outer",
+      "family": "designer",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Prada] tailored coat",
+      "type": "outer",
+      "family": "formal",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Prada] triangle-logo windbreaker",
+      "type": "outer",
+      "family": "designer",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[Supreme] cow-print leather jacket",
+      "type": "outer",
+      "family": "street",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Supreme] GORE-TEX windbreaker",
+      "type": "outer",
+      "family": "street",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[BAPE] varsity jacket",
+      "type": "outer",
+      "family": "street",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[BAPE] camo full-zip hoodie jacket",
+      "type": "outer",
+      "family": "camo",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[BAPE] denim jacket",
+      "type": "outer",
+      "family": "street",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[MossyOak] Woodsman jacket",
+      "type": "outer",
+      "family": "camo",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[MossyOak] polar fleece jacket",
+      "type": "outer",
+      "family": "work",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[MossyOak] hunting hoodie jacket",
+      "type": "outer",
+      "family": "camo",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Carhartt] Detroit jacket",
+      "type": "outer",
+      "family": "work",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Carhartt] insulated Active jacket",
+      "type": "outer",
+      "family": "work",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Carhartt] sherpa-lined full zip",
+      "type": "outer",
+      "family": "work",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Dickies] Eisenhower jacket",
+      "type": "outer",
+      "family": "work",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Dickies] thermal-lined fleece jacket",
+      "type": "outer",
+      "family": "work",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Ariat] work jacket",
+      "type": "outer",
+      "family": "work",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[RedWing] rainwear parka",
+      "type": "outer",
+      "family": "work",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Realtree] Whitetail jacket",
+      "type": "outer",
+      "family": "camo",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Realtree] Strike Performance APX jacket",
+      "type": "outer",
+      "family": "camo",
+      "warmth": "light",
+      "sex": "both"
+    },
+    {
+      "name": "[Gucci] denim jeans",
+      "type": "bottom",
+      "family": "designer",
+      "sex": "both",
+      "warmth": "all"
+    },
+    {
+      "name": "[Supreme] GORE-TEX cargo pants",
+      "type": "bottom",
+      "family": "street",
+      "sex": "both",
+      "warmth": "all"
+    },
+    {
+      "name": "[Supreme] track pants",
+      "type": "bottom",
+      "family": "athletic",
+      "sex": "male",
+      "warmth": "all"
+    },
+    {
+      "name": "[Supreme] patchwork denim workwear pants",
+      "type": "bottom",
+      "family": "street",
+      "sex": "both",
+      "warmth": "all"
+    },
+    {
+      "name": "[Supreme] leather shorts",
+      "type": "bottom",
+      "family": "street",
+      "sex": "both",
+      "warmth": "light"
+    },
+    {
+      "name": "[Supreme] denim cargo shorts",
+      "type": "bottom",
+      "family": "street",
+      "sex": "both",
+      "warmth": "light"
+    },
+    {
+      "name": "[BAPE] camo cargo pants",
+      "type": "bottom",
+      "family": "camo",
+      "sex": "both",
+      "warmth": "all"
+    },
+    {
+      "name": "[MossyOak] Woodsman camo pants",
+      "type": "bottom",
+      "family": "camo",
+      "sex": "both",
+      "warmth": "all"
+    },
+    {
+      "name": "[Carhartt] Rugged Flex work pants",
+      "type": "bottom",
+      "family": "work",
+      "sex": "both",
+      "warmth": "all"
+    },
+    {
+      "name": "[Dickies] 874 work pants",
+      "type": "bottom",
+      "family": "work",
+      "sex": "both",
+      "warmth": "all"
+    },
+    {
+      "name": "[Dickies] FLEX cargo pants",
+      "type": "bottom",
+      "family": "work",
+      "sex": "both",
+      "warmth": "all"
+    },
+    {
+      "name": "[Dickies] loose-fit double-knee pants",
+      "type": "bottom",
+      "family": "work",
+      "sex": "both",
+      "warmth": "all"
+    },
+    {
+      "name": "[Ariat] work jeans",
+      "type": "bottom",
+      "family": "work",
+      "sex": "both",
+      "warmth": "all"
+    },
+    {
+      "name": "[RedWing] work trousers",
+      "type": "bottom",
+      "family": "work",
+      "sex": "both",
+      "warmth": "all"
+    },
+    {
+      "name": "[Realtree] ElimiTick pants",
+      "type": "bottom",
+      "family": "camo",
+      "sex": "both",
+      "warmth": "all"
+    },
+    {
+      "name": "[Gucci] GG denim Horsebit skirt",
+      "type": "bottom",
+      "family": "designer",
+      "sex": "female",
+      "warmth": "light"
+    },
+    {
+      "name": "[Prada] rush-stitch denim skirt",
+      "type": "bottom",
+      "family": "designer",
+      "sex": "female",
+      "warmth": "light"
+    },
+    {
+      "name": "[Prada] pleated cady crepe skirt",
+      "type": "bottom",
+      "family": "formal",
+      "sex": "female",
+      "warmth": "light"
+    },
+    {
+      "name": "[Prada] technical wool miniskirt",
+      "type": "bottom",
+      "family": "formal",
+      "sex": "female",
+      "warmth": "light"
+    },
+    {
+      "name": "[Prada] leather miniskirt with rings",
+      "type": "bottom",
+      "family": "designer",
+      "sex": "female",
+      "warmth": "light"
+    },
+    {
+      "name": "[BAPE] Moonface camo miniskirt",
+      "type": "bottom",
+      "family": "camo",
+      "sex": "female",
+      "warmth": "light"
+    },
+    {
+      "name": "[BAPE] belted cargo maxi skirt",
+      "type": "bottom",
+      "family": "street",
+      "sex": "female",
+      "warmth": "light"
+    },
+    {
+      "name": "[Dickies] high-waisted carpenter skirt",
+      "type": "bottom",
+      "family": "work",
+      "sex": "female",
+      "warmth": "light"
+    },
+    {
+      "name": "[Supreme] stretch leggings",
+      "type": "bottom",
+      "family": "athletic",
+      "sex": "female",
+      "warmth": "light"
+    },
+    {
+      "name": "[MossyOak] camo bib overalls",
+      "type": "outfit",
+      "family": "work",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Carhartt] duck bib overalls",
+      "type": "outfit",
+      "family": "work",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[Ariat] flame-resistant bib overalls",
+      "type": "outfit",
+      "family": "work",
+      "warmth": "warm",
+      "sex": "both"
+    },
+    {
+      "name": "[RedWing] shop coveralls",
+      "type": "outfit",
+      "family": "work",
+      "warmth": "warm",
+      "sex": "both"
+    }
+  ],
+  "VEH": {
+    "slab_candy": [
+      "1971 Cadillac Eldorado",
+      "1986 Chevrolet Caprice Box Chevy",
+      "1979 Lincoln Continental",
+      "1984 Chevrolet Impala Box Chevy",
+      "1975 Cadillac Coupe DeVille",
+      "1995 Cadillac Fleetwood",
+      "1989 Chevrolet Caprice Classic",
+      "1995 Lincoln Town Car"
+    ],
+    "muscle_classic": [
+      "1968 AMC AMX",
+      "1965 Buick Wildcat",
+      "1966 Chevrolet Chevy II SS327",
+      "1967 Chevrolet Corvette 427",
+      "1968 Chevrolet Camaro SS",
+      "1969 Chevrolet Camaro Z/28",
+      "1970 Chevrolet Chevelle SS 454",
+      "1964 Dodge Dart 426 Hemi",
+      "1966 Dodge Coronet 426 Hemi",
+      "1968 Dodge Charger",
+      "1969 Dodge Charger R/T-SE",
+      "1969 Dodge Charger Daytona",
+      "1964 Chevrolet Impala SS",
+      "1967 Chevrolet Chevelle SS 396",
+      "1971 Chevrolet Camaro SS",
+      "1970 Chevrolet Monte Carlo SS",
+      "1987 Chevrolet Monte Carlo SS",
+      "1996 Chevrolet Impala SS",
+      "1965 Chevrolet C10",
+      "1966 Ford F-100",
+      "1993 Chevrolet C1500 454 SS",
+      "1991 GMC Syclone",
+      "1969 Dodge Charger R/T",
+      "1970 Plymouth Hemi Cuda",
+      "1969 Chevrolet Camaro SS"
+    ],
+    "everyday": [
+      "2025 Toyota Camry",
+      "2025 Ford F-150",
+      "2025 Honda CR-V",
+      "2025 Chevrolet Silverado",
+      "2025 Toyota RAV4",
+      "2025 Ford Bronco",
+      "2025 GMC Sierra",
+      "2025 Ram 1500",
+      "1970 Chevrolet K5 Blazer",
+      "1983 GMC Jimmy",
+      "1993 GMC Yukon",
+      "1975 Ford Bronco",
+      "1965 Morris Minor Pick-up",
+      "1964 Chevrolet C10",
+      "1965 Ford F-100",
+      "1985 GMC Caballero"
+    ],
+    "luxury": [
+      "1960 Abarth Porsche 356 B Carrera GTL",
+      "1965 Shelby Cobra",
+      "1963 Alfa Romeo 2600 Spider",
+      "1974 Alfa Romeo Spider",
+      "1972 Alfa Romeo Montreal",
+      "2003 Alfa Romeo 147 GTA",
+      "1962 Aston Martin DB4 GT Zagato",
+      "1964 Aston Martin DB5",
+      "2012 Aston Martin V8 Vantage",
+      "2025 Aston Martin Vantage",
+      "1981 Porsche 924 Turbo",
+      "1965 Porsche 911",
+      "1967 Porsche 912",
+      "1995 Ferrari F50",
+      "1997 Ferrari F355",
+      "1967 Maserati Sebring 3700 GTI",
+      "1995 Maserati Ghibli AM336",
+      "2000 Lotus Esprit V8",
+      "1973 Jensen Interceptor Mk III",
+      "2008 Lamborghini Gallardo",
+      "2025 Audi RS e-tron GT",
+      "2025 Audi RS 5 Sportback",
+      "2025 BMW M4",
+      "2025 Mercedes-AMG SL",
+      "2025 Mercedes-AMG CLE 53",
+      "2025 Porsche 911",
+      "2025 Porsche 718 Cayman",
+      "2025 McLaren Artura"
+    ]
+  },
+  "TIER": {
+    "nightclub": [
+      "luxury",
+      "everyday"
+    ],
+    "parking": [
+      "slab_candy",
+      "muscle_classic",
+      "everyday",
+      "luxury"
+    ],
+    "studio": [
+      "everyday"
+    ],
+    "redcarpet": [
+      "luxury"
+    ],
+    "outdoor": [
+      "everyday",
+      "muscle_classic",
+      "slab_candy"
+    ]
+  },
+  "PAINT": [
+    "Pearl White",
+    "Matte Black",
+    "Nardo Gray",
+    "Candy Apple Red",
+    "Midnight Purple",
+    "British Racing Green",
+    "Liquid Metal Silver",
+    "Satin Bronze",
+    "Electric Blue",
+    "Olive Drab Green",
+    "Soul Red Crystal",
+    "Nori Green Pearl",
+    "Kandy Solar Gold",
+    "Large metallic flake silver",
+    "Holographic flake purple",
+    "Two-tone black and silver",
+    "Chalk Gray",
+    "Grabber Blue",
+    "Competition Orange",
+    "Purple Basil"
+  ],
+  "WRAPS": [
+    "matte",
+    "satin",
+    "gloss",
+    "metallic",
+    "chrome",
+    "carbon fiber texture",
+    "brushed metal texture",
+    "color-shifting chameleon",
+    "camouflage",
+    "animal print",
+    "graphic printed",
+    "pearlescent",
+    "textured leather-look"
+  ],
+  "WHEELS": {
+    "classic": [
+      "American Racing Torq Thrust",
+      "US Mags classic five-spoke",
+      "Cragar classic chrome",
+      "Ridler retro five-spoke",
+      "Weld Racing",
+      "Centerline",
+      "Halibrand",
+      "Foose retro"
+    ],
+    "street": [
+      "BBS mesh",
+      "Enkei RPF1",
+      "Volk Racing TE37",
+      "WORK deep dish",
+      "Aodhan deep dish",
+      "F1R deep dish",
+      "Rotiform mesh",
+      "Konig multi-spoke",
+      "Advan Racing",
+      "OZ Racing",
+      "Fifteen52",
+      "Vors"
+    ],
+    "luxury": [
+      "HRE forged",
+      "Vossen concave",
+      "Asanti luxury",
+      "Forgiato forged",
+      "Rohana concave",
+      "Ferrada concave",
+      "Niche luxury",
+      "Mandrus"
+    ],
+    "truck": [
+      "Fuel Off-Road",
+      "Moto Metal",
+      "Black Rhino",
+      "Method Race Wheels",
+      "Vision Wheels",
+      "Raceline Wheels",
+      "TIS",
+      "XD",
+      "Hostile",
+      "Dropstar",
+      "Helo",
+      "Vision Tactical",
+      "TSW performance SUV"
+    ]
+  },
+  "SHOES": [
+    "[Nike] Air Force 1 Low white",
+    "[Nike] Air Force 1 Mid",
+    "[Nike] Air Force 1 High",
+    "[Nike] Air Trainer SC High Auburn",
+    "[Nike] Air Penny 2",
+    "[Nike] LeBron XXII",
+    "[Nike] LeBron Soldier",
+    "[Nike] LeBron Witness",
+    "[Jordan] Air Jordan 1 Chicago",
+    "[Jordan] Air Jordan 3 Elephant Print",
+    "[Jordan] Air Jordan 4",
+    "[Jordan] Air Jordan 5",
+    "[Jordan] Air Jordan 6",
+    "[Jordan] Air Jordan 11 Concord",
+    "[Jordan] Air Jordan 11 Bred",
+    "[Reebok] Pump Omni Zone II",
+    "[Reebok] Instapump Fury",
+    "[Reebok] Question Mid",
+    "[Reebok] Answer III",
+    "[Adidas] Superstar Shell Toe",
+    "[Converse] Chuck Taylor High Top",
+    "[Converse] Chuck Taylor Low Top",
+    "[Converse] Chuck Taylor Platform",
+    "[Puma] Suede Classic",
+    "[Puma] Speedcat OG",
+    "[RedWing] Iron Ranger boots",
+    "[Timberland] 6-inch Premium Boots",
+    "[Ariat] work boots",
+    "[Carhartt] work boots",
+    "[Gucci] polished leather loafers",
+    "[Prada] leather dress shoes",
+    "[Gucci] elegant heels",
+    "[Prada] evening pumps"
+  ],
+  "JEWEL": [
+    "heavy gold Cuban link chain",
+    "diamond pendant necklace",
+    "diamond tennis chain",
+    "gold Chino link chain",
+    "layered gold chains",
+    "gold diamond-set wristwatch",
+    "luxury octagonal wristwatch",
+    "gold diamond bracelet",
+    "gold gemstone statement ring",
+    "diamond stud earrings",
+    "gold diamond grillz",
+    "diamond tennis bracelet and matching chain",
+    "gold bracelet and cross pendant",
+    "chunky gold hoop earrings",
+    "sculptural gold bangles",
+    "gold nameplate necklace",
+    "gemstone brooch",
+    "diamond ear cuffs",
+    "none"
+  ],
+  "HATS": [
+    "[New Era] NBA 59FIFTY fitted",
+    "[New Era] NBA 9FIFTY snapback",
+    "[New Era] NBA A-Frame trucker",
+    "[New Era] NBA 9FORTY",
+    "[New Era] NBA 9SEVENTY",
+    "[New Era] NBA knit beanie",
+    "[New Era] NFL 59FIFTY",
+    "[New Era] NFL 9FIFTY",
+    "[New Era] NFL 39THIRTY",
+    "[New Era] NFL 9FORTY",
+    "[New Era] MLB 59FIFTY",
+    "[New Era] MLB 9FIFTY",
+    "[New Era] MLB 9FORTY",
+    "[Gucci] GG cap",
+    "[Prada] nylon bucket hat",
+    "[Supreme] box logo beanie",
+    "[BAPE] camo snapback",
+    "[Carhartt] WIP Acrylic Watch Hat",
+    "[Dickies] flat brim cap",
+    "[MossyOak] camo cap",
+    "[Realtree] camo cap",
+    "none"
+  ],
+  "POSES": {
+    "general": [
+      "one hand in pocket, slight smirk, weight shifted",
+      "walking toward camera with relaxed swagger",
+      "caught mid-laugh",
+      "mid-conversation, hand gesturing naturally",
+      "smirking after noticing camera",
+      "holding phone to ear, relaxed posture",
+      "waving at someone, hand mid-air",
+      "looking over shoulder, body turned three quarters away",
+      "standing with weight on one leg",
+      "hands in pockets, shoulders relaxed",
+      "one hand adjusting collar",
+      "standing against wall, one knee bent",
+      "one hand holding phone, natural eye contact",
+      "holding a takeout bag, walking casually",
+      "mid-step, one foot off ground",
+      "looking toward a companion",
+      "relaxed arms crossed",
+      "confident direct gaze",
+      "adjusting sunglasses",
+      "checking phone while standing"
+    ],
+    "car": [
+      "leaning lightly against hood, one arm resting",
+      "driver door open, seated with one foot on pavement",
+      "holding vehicle keys beside driver door",
+      "leaning against driver door, arms crossed",
+      "standing beside open trunk, looking over shoulder",
+      "arms crossed beside rear quarter panel",
+      "fixing collar in car window reflection",
+      "gesturing toward vehicle",
+      "crouching beside wheel, showing wheel design",
+      "walking away from vehicle, looking back",
+      "sitting on hood at a plausible position",
+      "standing beside front fender",
+      "standing near driver door holding phone",
+      "resting one hand on roof"
+    ],
+    "jewel": [
+      "adjusting selected necklace, looking away",
+      "turning wrist toward light to check selected watch",
+      "gesturing with selected ring visible"
+    ],
+    "special": {
+      "Yacht deck": [
+        "raising a champagne glass on the deck"
+      ],
+      "Private jet tarmac": [
+        "mid-step across designated tarmac staging area"
+      ],
+      "Rooftop skyline": [
+        "arms open toward the skyline"
+      ]
+    }
+  }
+}

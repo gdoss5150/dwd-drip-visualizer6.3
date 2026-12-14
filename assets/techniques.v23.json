@@ -1,0 +1,4871 @@
+[
+  {
+    "id": "soft_highlight_rolloff",
+    "family": "optics",
+    "modes": "cvma",
+    "min": 2,
+    "name": "soft highlight rolloff",
+    "visual": "bright highlights fade gently into white",
+    "verification": "untested"
+  },
+  {
+    "id": "natural_focus_falloff",
+    "family": "optics",
+    "modes": "cvma",
+    "min": 2,
+    "name": "natural focus falloff",
+    "visual": "background detail softens naturally",
+    "verification": "untested"
+  },
+  {
+    "id": "subtle_lens_flare",
+    "family": "optics",
+    "modes": "cvma",
+    "min": 2,
+    "name": "subtle lens flare",
+    "visual": "small light reflection near a bright source",
+    "verification": "untested"
+  },
+  {
+    "id": "fine_micro_contrast",
+    "family": "optics",
+    "modes": "cvma",
+    "min": 2,
+    "name": "fine micro-contrast",
+    "visual": "small surface details remain distinct",
+    "verification": "untested"
+  },
+  {
+    "id": "split_field_diopter",
+    "family": "optics",
+    "modes": "vma",
+    "min": 4,
+    "name": "split-field diopter",
+    "visual": "near and far objects sharply defined with a softened middle distance",
+    "verification": "untested"
+  },
+  {
+    "id": "petzval_swirl",
+    "family": "optics",
+    "modes": "vma",
+    "min": 4,
+    "name": "Petzval swirl",
+    "visual": "sharp center surrounded by swirling background blur",
+    "verification": "untested"
+  },
+  {
+    "id": "trioplan_soap_bubble_bokeh",
+    "family": "optics",
+    "modes": "vma",
+    "min": 4,
+    "name": "Trioplan soap-bubble bokeh",
+    "visual": "bright rimmed defocused circles",
+    "verification": "untested"
+  },
+  {
+    "id": "anamorphic_oval_bokeh",
+    "family": "optics",
+    "modes": "vma",
+    "min": 4,
+    "name": "anamorphic oval bokeh",
+    "visual": "oval defocused highlights",
+    "verification": "untested"
+  },
+  {
+    "id": "sagittal_coma",
+    "family": "optics",
+    "modes": "vma",
+    "min": 4,
+    "name": "sagittal coma",
+    "visual": "peripheral point lights stretch into comet tails",
+    "verification": "untested"
+  },
+  {
+    "id": "scheimpflug_tilt",
+    "family": "optics",
+    "modes": "vma",
+    "min": 4,
+    "name": "Scheimpflug tilt",
+    "visual": "diagonal plane of sharp focus",
+    "verification": "untested"
+  },
+  {
+    "id": "cat_eye_bokeh",
+    "family": "optics",
+    "modes": "vma",
+    "min": 4,
+    "name": "cat-eye bokeh",
+    "visual": "lemon-shaped peripheral highlights",
+    "verification": "untested"
+  },
+  {
+    "id": "onion_ring_bokeh",
+    "family": "optics",
+    "modes": "vma",
+    "min": 4,
+    "name": "onion-ring bokeh",
+    "visual": "concentric patterns inside blur circles",
+    "verification": "untested"
+  },
+  {
+    "id": "nisen_bokeh",
+    "family": "optics",
+    "modes": "vma",
+    "min": 4,
+    "name": "nisen bokeh",
+    "visual": "double-edged nervous blur rings",
+    "verification": "untested"
+  },
+  {
+    "id": "mirror_lens_donuts",
+    "family": "optics",
+    "modes": "vma",
+    "min": 4,
+    "name": "mirror lens donuts",
+    "visual": "hollow circular background highlights",
+    "verification": "untested"
+  },
+  {
+    "id": "freelensing",
+    "family": "optics",
+    "modes": "vma",
+    "min": 4,
+    "name": "freelensing",
+    "visual": "off-axis focus slice and light leaks",
+    "verification": "untested"
+  },
+  {
+    "id": "veiling_glare",
+    "family": "optics",
+    "modes": "vma",
+    "min": 4,
+    "name": "veiling glare",
+    "visual": "milky contrast reduction near bright light",
+    "verification": "untested"
+  },
+  {
+    "id": "decentered_optics",
+    "family": "optics",
+    "modes": "vma",
+    "min": 4,
+    "name": "decentered optics",
+    "visual": "asymmetric edge softness",
+    "verification": "untested"
+  },
+  {
+    "id": "zone_plate",
+    "family": "optics",
+    "modes": "vma",
+    "min": 4,
+    "name": "zone plate",
+    "visual": "soft diffractive ring halos",
+    "verification": "untested"
+  },
+  {
+    "id": "balsam_separation",
+    "family": "optics",
+    "modes": "vma",
+    "min": 4,
+    "name": "balsam separation",
+    "visual": "rainbow-mottled edge haze",
+    "verification": "untested"
+  },
+  {
+    "id": "anamorphic_mumps",
+    "family": "optics",
+    "modes": "vma",
+    "min": 4,
+    "name": "anamorphic mumps",
+    "visual": "slightly widened close-up facial proportions",
+    "verification": "untested"
+  },
+  {
+    "id": "rear_net_diffusion",
+    "family": "optics",
+    "modes": "vma",
+    "min": 4,
+    "name": "rear-net diffusion",
+    "visual": "soft luminous highlights",
+    "verification": "untested"
+  },
+  {
+    "id": "black_pro_mist",
+    "family": "optics",
+    "modes": "vma",
+    "min": 4,
+    "name": "Black Pro-Mist",
+    "visual": "soft highlight diffusion",
+    "verification": "untested"
+  },
+  {
+    "id": "glimmerglass",
+    "family": "optics",
+    "modes": "vma",
+    "min": 4,
+    "name": "Glimmerglass",
+    "visual": "delicate luminous highlights",
+    "verification": "untested"
+  },
+  {
+    "id": "cross_screen_filter",
+    "family": "optics",
+    "modes": "vma",
+    "min": 4,
+    "name": "cross-screen filter",
+    "visual": "star-shaped highlights",
+    "verification": "untested"
+  },
+  {
+    "id": "motivated_lighting",
+    "family": "light",
+    "modes": "cvma",
+    "min": 1,
+    "name": "motivated lighting",
+    "visual": "light direction agrees with visible environmental sources",
+    "verification": "untested"
+  },
+  {
+    "id": "available_light",
+    "family": "light",
+    "modes": "cvma",
+    "min": 1,
+    "name": "available light",
+    "visual": "natural scene illumination",
+    "verification": "untested"
+  },
+  {
+    "id": "natural_catchlights",
+    "family": "light",
+    "modes": "cvma",
+    "min": 1,
+    "name": "natural catchlights",
+    "visual": "small believable eye reflections",
+    "verification": "untested"
+  },
+  {
+    "id": "book_light",
+    "family": "light",
+    "modes": "vma",
+    "min": 3,
+    "name": "book light",
+    "visual": "large soft wrapping key",
+    "verification": "untested"
+  },
+  {
+    "id": "negative_fill",
+    "family": "light",
+    "modes": "vma",
+    "min": 3,
+    "name": "negative fill",
+    "visual": "deeper shadows on one side",
+    "verification": "untested"
+  },
+  {
+    "id": "cucoloris_breakup",
+    "family": "light",
+    "modes": "vma",
+    "min": 3,
+    "name": "cucoloris breakup",
+    "visual": "dappled patterned shadows",
+    "verification": "untested"
+  },
+  {
+    "id": "leko_pool",
+    "family": "light",
+    "modes": "vma",
+    "min": 3,
+    "name": "Leko pool",
+    "visual": "precisely bounded light shape",
+    "verification": "untested"
+  },
+  {
+    "id": "obie_eye_light",
+    "family": "light",
+    "modes": "vma",
+    "min": 3,
+    "name": "Obie eye light",
+    "visual": "small frontal catchlight",
+    "verification": "untested"
+  },
+  {
+    "id": "unbleached_muslin_bounce",
+    "family": "light",
+    "modes": "vma",
+    "min": 3,
+    "name": "unbleached muslin bounce",
+    "visual": "creamy soft reflected light",
+    "verification": "untested"
+  },
+  {
+    "id": "eggcrate_diffusion",
+    "family": "light",
+    "modes": "vma",
+    "min": 3,
+    "name": "eggcrate diffusion",
+    "visual": "directional soft illumination",
+    "verification": "untested"
+  },
+  {
+    "id": "short_side_key",
+    "family": "light",
+    "modes": "vma",
+    "min": 3,
+    "name": "short-side key",
+    "visual": "far cheek illuminated",
+    "verification": "untested"
+  },
+  {
+    "id": "feathered_key",
+    "family": "light",
+    "modes": "vma",
+    "min": 3,
+    "name": "feathered key",
+    "visual": "soft edge of light on subject",
+    "verification": "untested"
+  },
+  {
+    "id": "strip_box_edge",
+    "family": "light",
+    "modes": "vma",
+    "min": 3,
+    "name": "strip-box edge",
+    "visual": "thin luminous contour",
+    "verification": "untested"
+  },
+  {
+    "id": "cross_key_lighting",
+    "family": "light",
+    "modes": "vma",
+    "min": 3,
+    "name": "cross-key lighting",
+    "visual": "opposing directional light",
+    "verification": "untested"
+  },
+  {
+    "id": "floor_bounce",
+    "family": "light",
+    "modes": "vma",
+    "min": 3,
+    "name": "floor bounce",
+    "visual": "soft reflected underlight",
+    "verification": "untested"
+  },
+  {
+    "id": "window_slash",
+    "family": "light",
+    "modes": "vma",
+    "min": 3,
+    "name": "window slash",
+    "visual": "narrow diagonal light beam",
+    "verification": "untested"
+  },
+  {
+    "id": "tyndall_beam",
+    "family": "light",
+    "modes": "vma",
+    "min": 3,
+    "name": "Tyndall beam",
+    "visual": "hard shaft visible through haze",
+    "verification": "untested"
+  },
+  {
+    "id": "dedo_pin_spot",
+    "family": "light",
+    "modes": "vma",
+    "min": 3,
+    "name": "Dedo pin spot",
+    "visual": "small controlled hard highlight",
+    "verification": "untested"
+  },
+  {
+    "id": "china_ball_lantern",
+    "family": "light",
+    "modes": "vma",
+    "min": 3,
+    "name": "China-ball lantern",
+    "visual": "soft spherical illumination",
+    "verification": "untested"
+  },
+  {
+    "id": "kodak_vision3_500t",
+    "family": "film",
+    "modes": "ma",
+    "min": 4,
+    "name": "Kodak Vision3 500T",
+    "visual": "cinema negative color response",
+    "verification": "untested"
+  },
+  {
+    "id": "kodak_vision3_250d",
+    "family": "film",
+    "modes": "ma",
+    "min": 4,
+    "name": "Kodak Vision3 250D",
+    "visual": "natural daylight cinema color",
+    "verification": "untested"
+  },
+  {
+    "id": "kodak_vision3_50d",
+    "family": "film",
+    "modes": "ma",
+    "min": 4,
+    "name": "Kodak Vision3 50D",
+    "visual": "fine daylight film texture",
+    "verification": "untested"
+  },
+  {
+    "id": "cinestill_800t",
+    "family": "film",
+    "modes": "ma",
+    "min": 4,
+    "name": "CineStill 800T",
+    "visual": "red halation around bright lamps",
+    "verification": "untested"
+  },
+  {
+    "id": "kodak_portra_400",
+    "family": "film",
+    "modes": "ma",
+    "min": 4,
+    "name": "Kodak Portra 400",
+    "visual": "restrained natural portrait color",
+    "verification": "untested"
+  },
+  {
+    "id": "kodak_ektar_100",
+    "family": "film",
+    "modes": "ma",
+    "min": 4,
+    "name": "Kodak Ektar 100",
+    "visual": "rich saturated colors",
+    "verification": "untested"
+  },
+  {
+    "id": "kodak_gold_200",
+    "family": "film",
+    "modes": "ma",
+    "min": 4,
+    "name": "Kodak Gold 200",
+    "visual": "warm snapshot color",
+    "verification": "untested"
+  },
+  {
+    "id": "kodachrome_64",
+    "family": "film",
+    "modes": "ma",
+    "min": 4,
+    "name": "Kodachrome 64",
+    "visual": "dense archival color",
+    "verification": "untested"
+  },
+  {
+    "id": "ektachrome_e100",
+    "family": "film",
+    "modes": "ma",
+    "min": 4,
+    "name": "Ektachrome E100",
+    "visual": "crisp reversal color",
+    "verification": "untested"
+  },
+  {
+    "id": "fuji_velvia_50",
+    "family": "film",
+    "modes": "ma",
+    "min": 4,
+    "name": "Fuji Velvia 50",
+    "visual": "saturated slide color",
+    "verification": "untested"
+  },
+  {
+    "id": "fuji_provia_100f",
+    "family": "film",
+    "modes": "ma",
+    "min": 4,
+    "name": "Fuji Provia 100F",
+    "visual": "balanced slide color",
+    "verification": "untested"
+  },
+  {
+    "id": "harman_phoenix_200",
+    "family": "film",
+    "modes": "ma",
+    "min": 4,
+    "name": "Harman Phoenix 200",
+    "visual": "unusual contrast and grain",
+    "verification": "untested"
+  },
+  {
+    "id": "enr_silver_retention",
+    "family": "film",
+    "modes": "ma",
+    "min": 4,
+    "name": "ENR silver retention",
+    "visual": "steely contrast and reduced chroma",
+    "verification": "untested"
+  },
+  {
+    "id": "bleach_bypass",
+    "family": "film",
+    "modes": "ma",
+    "min": 4,
+    "name": "bleach bypass",
+    "visual": "dense shadows and muted colors",
+    "verification": "untested"
+  },
+  {
+    "id": "pre_flashing",
+    "family": "film",
+    "modes": "ma",
+    "min": 4,
+    "name": "pre-flashing",
+    "visual": "lifted shadow floor",
+    "verification": "untested"
+  },
+  {
+    "id": "cross_processing",
+    "family": "film",
+    "modes": "ma",
+    "min": 4,
+    "name": "cross processing",
+    "visual": "unexpected dye shifts",
+    "verification": "untested"
+  },
+  {
+    "id": "kodak_2383_print",
+    "family": "film",
+    "modes": "ma",
+    "min": 4,
+    "name": "Kodak 2383 print",
+    "visual": "compressed highlight shoulder and rich mids",
+    "verification": "untested"
+  },
+  {
+    "id": "ib_technicolor",
+    "family": "film",
+    "modes": "ma",
+    "min": 4,
+    "name": "IB Technicolor",
+    "visual": "dense separated colors",
+    "verification": "untested"
+  },
+  {
+    "id": "eastmancolor_fade",
+    "family": "film",
+    "modes": "ma",
+    "min": 4,
+    "name": "Eastmancolor fade",
+    "visual": "aged magenta color drift",
+    "verification": "untested"
+  },
+  {
+    "id": "autochrome",
+    "family": "film",
+    "modes": "ma",
+    "min": 4,
+    "name": "Autochrome",
+    "visual": "muted pastel mosaic",
+    "verification": "untested"
+  },
+  {
+    "id": "dufaycolor",
+    "family": "film",
+    "modes": "ma",
+    "min": 4,
+    "name": "Dufaycolor",
+    "visual": "fine historical color grid",
+    "verification": "untested"
+  },
+  {
+    "id": "path_color",
+    "family": "film",
+    "modes": "ma",
+    "min": 4,
+    "name": "Pathécolor",
+    "visual": "slightly off-register stencil color",
+    "verification": "untested"
+  },
+  {
+    "id": "ilford_hp5",
+    "family": "mono",
+    "modes": "vma",
+    "min": 3,
+    "name": "Ilford HP5",
+    "visual": "organic black and white contrast",
+    "verification": "untested"
+  },
+  {
+    "id": "kodak_tri_x",
+    "family": "mono",
+    "modes": "vma",
+    "min": 3,
+    "name": "Kodak Tri-X",
+    "visual": "classic silver-grain monochrome",
+    "verification": "untested"
+  },
+  {
+    "id": "kodak_double_x",
+    "family": "mono",
+    "modes": "vma",
+    "min": 3,
+    "name": "Kodak Double-X",
+    "visual": "cinema monochrome density",
+    "verification": "untested"
+  },
+  {
+    "id": "orthochromatic_monochrome",
+    "family": "mono",
+    "modes": "vma",
+    "min": 3,
+    "name": "orthochromatic monochrome",
+    "visual": "reds render dark",
+    "verification": "untested"
+  },
+  {
+    "id": "selenium_toning",
+    "family": "mono",
+    "modes": "vma",
+    "min": 3,
+    "name": "selenium toning",
+    "visual": "purplish-black print shadows",
+    "verification": "untested"
+  },
+  {
+    "id": "lith_print",
+    "family": "mono",
+    "modes": "vma",
+    "min": 3,
+    "name": "lith print",
+    "visual": "graphic blacks and soft highlights",
+    "verification": "untested"
+  },
+  {
+    "id": "pepper_s_ghost",
+    "family": "optical_fx",
+    "modes": "vma",
+    "min": 5,
+    "name": "Pepper’s Ghost",
+    "visual": "semi-transparent reflected apparition",
+    "verification": "untested"
+  },
+  {
+    "id": "sch_fftan_process",
+    "family": "optical_fx",
+    "modes": "vma",
+    "min": 5,
+    "name": "Schüfftan process",
+    "visual": "miniature architecture merged with physical set",
+    "verification": "untested"
+  },
+  {
+    "id": "camera_obscura",
+    "family": "optical_fx",
+    "modes": "vma",
+    "min": 5,
+    "name": "camera obscura",
+    "visual": "inverted exterior scene projected indoors",
+    "verification": "untested"
+  },
+  {
+    "id": "teleidoscope",
+    "family": "optical_fx",
+    "modes": "vma",
+    "min": 5,
+    "name": "teleidoscope",
+    "visual": "repeated angular reflections",
+    "verification": "untested"
+  },
+  {
+    "id": "calcite_doubling",
+    "family": "optical_fx",
+    "modes": "vma",
+    "min": 5,
+    "name": "calcite doubling",
+    "visual": "transparent doubled edges",
+    "verification": "untested"
+  },
+  {
+    "id": "newton_s_rings",
+    "family": "optical_fx",
+    "modes": "vma",
+    "min": 5,
+    "name": "Newton’s rings",
+    "visual": "concentric interference rings",
+    "verification": "untested"
+  },
+  {
+    "id": "birefringence",
+    "family": "optical_fx",
+    "modes": "vma",
+    "min": 5,
+    "name": "birefringence",
+    "visual": "rainbow stress bands in transparent material",
+    "verification": "untested"
+  },
+  {
+    "id": "thin_film_interference",
+    "family": "optical_fx",
+    "modes": "vma",
+    "min": 5,
+    "name": "thin-film interference",
+    "visual": "soap-film spectral bands",
+    "verification": "untested"
+  },
+  {
+    "id": "dichroic_glass",
+    "family": "optical_fx",
+    "modes": "vma",
+    "min": 5,
+    "name": "dichroic glass",
+    "visual": "distinct reflected and transmitted colors",
+    "verification": "untested"
+  },
+  {
+    "id": "fresnel_sheet_distortion",
+    "family": "optical_fx",
+    "modes": "vma",
+    "min": 5,
+    "name": "Fresnel-sheet distortion",
+    "visual": "concentric optical segmentation",
+    "verification": "untested"
+  },
+  {
+    "id": "diffraction_grating",
+    "family": "optical_fx",
+    "modes": "vma",
+    "min": 5,
+    "name": "diffraction grating",
+    "visual": "rainbow copies of bright lights",
+    "verification": "untested"
+  },
+  {
+    "id": "caustic_web",
+    "family": "optical_fx",
+    "modes": "vma",
+    "min": 5,
+    "name": "caustic web",
+    "visual": "rippling refracted light network",
+    "verification": "untested"
+  },
+  {
+    "id": "chatoyancy",
+    "family": "optical_fx",
+    "modes": "vma",
+    "min": 5,
+    "name": "chatoyancy",
+    "visual": "narrow luminous band along material grain",
+    "verification": "untested"
+  },
+  {
+    "id": "slit_scan",
+    "family": "optical_fx",
+    "modes": "vma",
+    "min": 5,
+    "name": "slit-scan",
+    "visual": "time stretched into luminous streaks",
+    "verification": "untested"
+  },
+  {
+    "id": "beam_splitter_composite",
+    "family": "optical_fx",
+    "modes": "vma",
+    "min": 5,
+    "name": "beam-splitter composite",
+    "visual": "reflected and transmitted scenes coexist",
+    "verification": "untested"
+  },
+  {
+    "id": "prism_multiplication",
+    "family": "optical_fx",
+    "modes": "vma",
+    "min": 5,
+    "name": "prism multiplication",
+    "visual": "angular ghost copies of subject",
+    "verification": "untested"
+  },
+  {
+    "id": "schlieren",
+    "family": "optical_fx",
+    "modes": "vma",
+    "min": 5,
+    "name": "Schlieren",
+    "visual": "visible air density ripples",
+    "verification": "untested"
+  },
+  {
+    "id": "shadowgraph",
+    "family": "optical_fx",
+    "modes": "vma",
+    "min": 5,
+    "name": "shadowgraph",
+    "visual": "fluid density variations visible as shadows",
+    "verification": "untested"
+  },
+  {
+    "id": "droste_recursion",
+    "family": "surreal",
+    "modes": "a",
+    "min": 6,
+    "name": "Droste recursion",
+    "visual": "scene repeats inside smaller copies",
+    "verification": "untested"
+  },
+  {
+    "id": "penrose_stairs",
+    "family": "surreal",
+    "modes": "a",
+    "min": 6,
+    "name": "Penrose stairs",
+    "visual": "staircase loops impossibly",
+    "verification": "untested"
+  },
+  {
+    "id": "ames_room",
+    "family": "surreal",
+    "modes": "a",
+    "min": 6,
+    "name": "Ames room",
+    "visual": "trapezoid room creates giant and tiny figures",
+    "verification": "untested"
+  },
+  {
+    "id": "gravity_inversion",
+    "family": "surreal",
+    "modes": "a",
+    "min": 6,
+    "name": "gravity inversion",
+    "visual": "selected objects fall upward",
+    "verification": "untested"
+  },
+  {
+    "id": "liquid_mirror",
+    "family": "surreal",
+    "modes": "a",
+    "min": 6,
+    "name": "liquid mirror",
+    "visual": "mirror-polished liquid reflection plane",
+    "verification": "untested"
+  },
+  {
+    "id": "folded_city",
+    "family": "surreal",
+    "modes": "a",
+    "min": 6,
+    "name": "folded city",
+    "visual": "street curves overhead",
+    "verification": "untested"
+  },
+  {
+    "id": "einstein_ring",
+    "family": "surreal",
+    "modes": "a",
+    "min": 6,
+    "name": "Einstein ring",
+    "visual": "background light bends into luminous arcs",
+    "verification": "untested"
+  },
+  {
+    "id": "reflection_mismatch",
+    "family": "surreal",
+    "modes": "a",
+    "min": 6,
+    "name": "reflection mismatch",
+    "visual": "mirror shows an alternate environment",
+    "verification": "untested"
+  },
+  {
+    "id": "detached_shadow",
+    "family": "surreal",
+    "modes": "a",
+    "min": 6,
+    "name": "detached shadow",
+    "visual": "shadow separates from subject",
+    "verification": "untested"
+  },
+  {
+    "id": "held_wave",
+    "family": "surreal",
+    "modes": "a",
+    "min": 6,
+    "name": "held wave",
+    "visual": "vertical wall of water stands motionless",
+    "verification": "untested"
+  },
+  {
+    "id": "tesseract_projection",
+    "family": "surreal",
+    "modes": "a",
+    "min": 6,
+    "name": "tesseract projection",
+    "visual": "interconnected impossible cubes",
+    "verification": "untested"
+  },
+  {
+    "id": "klein_bottle",
+    "family": "surreal",
+    "modes": "a",
+    "min": 6,
+    "name": "Klein bottle",
+    "visual": "surface passes through itself",
+    "verification": "untested"
+  },
+  {
+    "id": "m_bius_corridor",
+    "family": "surreal",
+    "modes": "a",
+    "min": 6,
+    "name": "Möbius corridor",
+    "visual": "continuous twisted passage",
+    "verification": "untested"
+  },
+  {
+    "id": "hyperbolic_tessellation",
+    "family": "surreal",
+    "modes": "a",
+    "min": 6,
+    "name": "hyperbolic tessellation",
+    "visual": "geometry contracts toward infinity",
+    "verification": "untested"
+  },
+  {
+    "id": "portal_puddle",
+    "family": "surreal",
+    "modes": "a",
+    "min": 6,
+    "name": "portal puddle",
+    "visual": "puddle reflects an incompatible sky",
+    "verification": "untested"
+  },
+  {
+    "id": "suspended_rain",
+    "family": "surreal",
+    "modes": "a",
+    "min": 6,
+    "name": "suspended rain",
+    "visual": "droplets hang motionless in air",
+    "verification": "untested"
+  },
+  {
+    "id": "hyperglass",
+    "family": "surreal",
+    "modes": "a",
+    "min": 6,
+    "name": "hyperglass",
+    "visual": "monumental refractive polished glass architecture",
+    "verification": "untested"
+  },
+  {
+    "id": "liquid_chrome",
+    "family": "surreal",
+    "modes": "a",
+    "min": 6,
+    "name": "liquid chrome",
+    "visual": "mirror-like metallic waves",
+    "verification": "untested"
+  },
+  {
+    "id": "pooling_liquid_light",
+    "family": "surreal",
+    "modes": "a",
+    "min": 6,
+    "name": "pooling liquid light",
+    "visual": "light gathers in floor recesses like water",
+    "verification": "untested"
+  },
+  {
+    "id": "scale_paradox",
+    "family": "surreal",
+    "modes": "a",
+    "min": 6,
+    "name": "scale paradox",
+    "visual": "oversized object with believable contact shadows",
+    "verification": "untested"
+  },
+  {
+    "id": "spaghettification",
+    "family": "surreal",
+    "modes": "a",
+    "min": 6,
+    "name": "spaghettification",
+    "visual": "object stretches toward a gravitational center",
+    "verification": "untested"
+  },
+  {
+    "id": "impossible_occlusion",
+    "family": "surreal",
+    "modes": "a",
+    "min": 6,
+    "name": "impossible occlusion",
+    "visual": "foreground and background order contradicts itself",
+    "verification": "untested"
+  },
+  {
+    "id": "rosensweig_spikes",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "Rosensweig spikes",
+    "visual": "glossy magnetic fluid forms peaks",
+    "verification": "untested"
+  },
+  {
+    "id": "worthington_jet",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "Worthington jet",
+    "visual": "liquid rebound spike above circular splash",
+    "verification": "untested"
+  },
+  {
+    "id": "chladni_figures",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "Chladni figures",
+    "visual": "sand collects into vibration geometry",
+    "verification": "untested"
+  },
+  {
+    "id": "reaction_diffusion",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "reaction diffusion",
+    "visual": "organic labyrinth spots and stripes",
+    "verification": "untested"
+  },
+  {
+    "id": "lichtenberg_figures",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "Lichtenberg figures",
+    "visual": "branching discharge scars",
+    "verification": "untested"
+  },
+  {
+    "id": "liesegang_bands",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "Liesegang bands",
+    "visual": "repeated mineral rings",
+    "verification": "untested"
+  },
+  {
+    "id": "kelvin_helmholtz_curls",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "Kelvin–Helmholtz curls",
+    "visual": "breaking-wave-shaped cloud billows",
+    "verification": "untested"
+  },
+  {
+    "id": "rayleigh_taylor_fingers",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "Rayleigh–Taylor fingers",
+    "visual": "mushroom shaped fluid fingers",
+    "verification": "untested"
+  },
+  {
+    "id": "plateau_rayleigh_breakup",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "Plateau–Rayleigh breakup",
+    "visual": "liquid stream breaks into beads",
+    "verification": "untested"
+  },
+  {
+    "id": "dendritic_crystallization",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "dendritic crystallization",
+    "visual": "branching frost crystals",
+    "verification": "untested"
+  },
+  {
+    "id": "ferrofluid_crown",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "ferrofluid crown",
+    "visual": "glossy black spiked sculpture",
+    "verification": "untested"
+  },
+  {
+    "id": "cymatics",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "cymatics",
+    "visual": "geometric standing wave patterns",
+    "verification": "untested"
+  },
+  {
+    "id": "slime_mold_network",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "slime mold network",
+    "visual": "branching biological network",
+    "verification": "untested"
+  },
+  {
+    "id": "fata_morgana",
+    "family": "nature",
+    "modes": "ma",
+    "min": 5,
+    "name": "Fata Morgana",
+    "visual": "stacked mirage silhouettes near horizon",
+    "verification": "untested"
+  },
+  {
+    "id": "brocken_spectre",
+    "family": "nature",
+    "modes": "ma",
+    "min": 5,
+    "name": "Brocken spectre",
+    "visual": "large shadow on mist with rainbow glory",
+    "verification": "untested"
+  },
+  {
+    "id": "noctilucent_clouds",
+    "family": "nature",
+    "modes": "ma",
+    "min": 5,
+    "name": "noctilucent clouds",
+    "visual": "silvery high twilight clouds",
+    "verification": "untested"
+  },
+  {
+    "id": "light_pillars",
+    "family": "nature",
+    "modes": "ma",
+    "min": 5,
+    "name": "light pillars",
+    "visual": "vertical luminous ice-crystal columns",
+    "verification": "untested"
+  },
+  {
+    "id": "moonbow",
+    "family": "nature",
+    "modes": "ma",
+    "min": 5,
+    "name": "moonbow",
+    "visual": "pale rainbow illuminated by moonlight",
+    "verification": "untested"
+  },
+  {
+    "id": "fogbow",
+    "family": "nature",
+    "modes": "ma",
+    "min": 5,
+    "name": "fogbow",
+    "visual": "white arc in fog",
+    "verification": "untested"
+  },
+  {
+    "id": "sprites",
+    "family": "nature",
+    "modes": "ma",
+    "min": 5,
+    "name": "sprites",
+    "visual": "red branching light above storm clouds",
+    "verification": "untested"
+  },
+  {
+    "id": "aurora_corona",
+    "family": "nature",
+    "modes": "ma",
+    "min": 5,
+    "name": "aurora corona",
+    "visual": "radial luminous curtains in night sky",
+    "verification": "untested"
+  },
+  {
+    "id": "airglow",
+    "family": "nature",
+    "modes": "ma",
+    "min": 5,
+    "name": "airglow",
+    "visual": "faint atmospheric emission in night sky",
+    "verification": "untested"
+  },
+  {
+    "id": "lenticular_clouds",
+    "family": "nature",
+    "modes": "ma",
+    "min": 5,
+    "name": "lenticular clouds",
+    "visual": "smooth lens-shaped clouds",
+    "verification": "untested"
+  },
+  {
+    "id": "mammatus_clouds",
+    "family": "nature",
+    "modes": "ma",
+    "min": 5,
+    "name": "mammatus clouds",
+    "visual": "hanging cloud pouches",
+    "verification": "untested"
+  },
+  {
+    "id": "bioluminescent_tide",
+    "family": "nature",
+    "modes": "ma",
+    "min": 5,
+    "name": "bioluminescent tide",
+    "visual": "glowing disturbed seawater",
+    "verification": "untested"
+  },
+  {
+    "id": "wet_plate_collodion",
+    "family": "analog",
+    "modes": "ma",
+    "min": 5,
+    "name": "wet-plate collodion",
+    "visual": "antique emulsion edge pooling",
+    "verification": "untested"
+  },
+  {
+    "id": "daguerreotype",
+    "family": "analog",
+    "modes": "ma",
+    "min": 5,
+    "name": "daguerreotype",
+    "visual": "mirror silver antique image",
+    "verification": "untested"
+  },
+  {
+    "id": "mordan_age",
+    "family": "analog",
+    "modes": "ma",
+    "min": 5,
+    "name": "mordançage",
+    "visual": "peeling veil-like emulsion",
+    "verification": "untested"
+  },
+  {
+    "id": "cyanotype",
+    "family": "analog",
+    "modes": "ma",
+    "min": 5,
+    "name": "cyanotype",
+    "visual": "Prussian blue print",
+    "verification": "untested"
+  },
+  {
+    "id": "tintype",
+    "family": "analog",
+    "modes": "ma",
+    "min": 5,
+    "name": "tintype",
+    "visual": "dark metallic antique portrait",
+    "verification": "untested"
+  },
+  {
+    "id": "photogram",
+    "family": "analog",
+    "modes": "ma",
+    "min": 5,
+    "name": "photogram",
+    "visual": "cameraless silhouette",
+    "verification": "untested"
+  },
+  {
+    "id": "solarization",
+    "family": "analog",
+    "modes": "ma",
+    "min": 5,
+    "name": "solarization",
+    "visual": "partial tonal reversal and edge outlines",
+    "verification": "untested"
+  },
+  {
+    "id": "orton_effect",
+    "family": "analog",
+    "modes": "ma",
+    "min": 5,
+    "name": "Orton effect",
+    "visual": "sharp structure within dreamy glow",
+    "verification": "untested"
+  },
+  {
+    "id": "silver_mirroring",
+    "family": "analog",
+    "modes": "ma",
+    "min": 5,
+    "name": "silver mirroring",
+    "visual": "metallic sheen in aged dark areas",
+    "verification": "untested"
+  },
+  {
+    "id": "optical_printer_dupe",
+    "family": "analog",
+    "modes": "ma",
+    "min": 5,
+    "name": "optical printer dupe",
+    "visual": "layered grain and softened detail",
+    "verification": "untested"
+  },
+  {
+    "id": "film_burn",
+    "family": "analog",
+    "modes": "ma",
+    "min": 5,
+    "name": "film burn",
+    "visual": "light-struck colored edge",
+    "verification": "untested"
+  },
+  {
+    "id": "lumen_print",
+    "family": "analog",
+    "modes": "ma",
+    "min": 5,
+    "name": "lumen print",
+    "visual": "soft irregular photographic tone",
+    "verification": "untested"
+  },
+  {
+    "id": "polaroid_emulsion_lift",
+    "family": "analog",
+    "modes": "ma",
+    "min": 5,
+    "name": "Polaroid emulsion lift",
+    "visual": "wrinkled transferred photographic surface",
+    "verification": "untested"
+  },
+  {
+    "id": "caffenol",
+    "family": "analog",
+    "modes": "ma",
+    "min": 5,
+    "name": "caffenol",
+    "visual": "brown-stained uneven development",
+    "verification": "untested"
+  },
+  {
+    "id": "cloud_tank",
+    "family": "practical",
+    "modes": "ma",
+    "min": 4,
+    "name": "cloud tank",
+    "visual": "sculpted dense fluid-like clouds",
+    "verification": "untested"
+  },
+  {
+    "id": "hanging_miniature",
+    "family": "practical",
+    "modes": "ma",
+    "min": 4,
+    "name": "hanging miniature",
+    "visual": "foreground scale model extends architecture",
+    "verification": "untested"
+  },
+  {
+    "id": "dry_for_wet",
+    "family": "practical",
+    "modes": "ma",
+    "min": 4,
+    "name": "dry-for-wet",
+    "visual": "floating fabric and underwater-like light shafts",
+    "verification": "untested"
+  },
+  {
+    "id": "rear_projection",
+    "family": "practical",
+    "modes": "ma",
+    "min": 4,
+    "name": "rear projection",
+    "visual": "slightly flat vintage process background",
+    "verification": "untested"
+  },
+  {
+    "id": "wet_down",
+    "family": "practical",
+    "modes": "ma",
+    "min": 4,
+    "name": "wet-down",
+    "visual": "wet pavement reflecting practical light",
+    "verification": "untested"
+  },
+  {
+    "id": "theatrical_haze",
+    "family": "practical",
+    "modes": "ma",
+    "min": 4,
+    "name": "theatrical haze",
+    "visual": "fine atmospheric light scattering",
+    "verification": "untested"
+  },
+  {
+    "id": "ground_fog",
+    "family": "practical",
+    "modes": "ma",
+    "min": 4,
+    "name": "ground fog",
+    "visual": "low rolling mist",
+    "verification": "untested"
+  },
+  {
+    "id": "rain_curtain",
+    "family": "practical",
+    "modes": "ma",
+    "min": 4,
+    "name": "rain curtain",
+    "visual": "backlit sheets of rain",
+    "verification": "untested"
+  },
+  {
+    "id": "smoke_vortex",
+    "family": "practical",
+    "modes": "ma",
+    "min": 4,
+    "name": "smoke vortex",
+    "visual": "toroidal smoke ring",
+    "verification": "untested"
+  },
+  {
+    "id": "breakaway_glass",
+    "family": "practical",
+    "modes": "ma",
+    "min": 4,
+    "name": "breakaway glass",
+    "visual": "suspended translucent stage fragments",
+    "verification": "untested"
+  },
+  {
+    "id": "bigature",
+    "family": "practical",
+    "modes": "ma",
+    "min": 4,
+    "name": "bigature",
+    "visual": "oversized miniature with tactile detail",
+    "verification": "untested"
+  },
+  {
+    "id": "datamosh_still",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "datamosh still",
+    "visual": "old image fragments smear into new shapes",
+    "verification": "untested"
+  },
+  {
+    "id": "pixel_sorting",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "pixel sorting",
+    "visual": "ordered vertical color streaks",
+    "verification": "untested"
+  },
+  {
+    "id": "macroblocking",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "macroblocking",
+    "visual": "square compression tiles",
+    "verification": "untested"
+  },
+  {
+    "id": "dct_ringing",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "DCT ringing",
+    "visual": "bright dark halos around hard edges",
+    "verification": "untested"
+  },
+  {
+    "id": "mosquito_noise",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "mosquito noise",
+    "visual": "small noisy pixels around sharp contours",
+    "verification": "untested"
+  },
+  {
+    "id": "bayer_dither",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "Bayer dither",
+    "visual": "regular limited color grid",
+    "verification": "untested"
+  },
+  {
+    "id": "floyd_steinberg_dither",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "Floyd Steinberg dither",
+    "visual": "irregular fine pixel pattern",
+    "verification": "untested"
+  },
+  {
+    "id": "rutt_etra",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "Rutt-Etra",
+    "visual": "scanlines displaced by luminance",
+    "verification": "untested"
+  },
+  {
+    "id": "vhs_tracking",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "VHS tracking",
+    "visual": "horizontal torn noise band",
+    "verification": "untested"
+  },
+  {
+    "id": "head_switching_noise",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "head-switching noise",
+    "visual": "distorted bottom-edge band",
+    "verification": "untested"
+  },
+  {
+    "id": "crt_aperture_grille",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "CRT aperture grille",
+    "visual": "fine vertical RGB phosphor stripes",
+    "verification": "untested"
+  },
+  {
+    "id": "ccd_smear",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "CCD smear",
+    "visual": "vertical streaks above bright lights",
+    "verification": "untested"
+  },
+  {
+    "id": "vidicon_lag",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "vidicon lag",
+    "visual": "luminous comet-shaped trails",
+    "verification": "untested"
+  },
+  {
+    "id": "gaussian_splat_floaters",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "Gaussian splat floaters",
+    "visual": "translucent reconstruction blobs",
+    "verification": "untested"
+  },
+  {
+    "id": "photogrammetry_holes",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "photogrammetry holes",
+    "visual": "missing patches and smeared scan textures",
+    "verification": "untested"
+  },
+  {
+    "id": "point_cloud_dissolve",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "point-cloud dissolve",
+    "visual": "surfaces scatter into surveyed dots",
+    "verification": "untested"
+  },
+  {
+    "id": "interlace_combing",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "interlace combing",
+    "visual": "horizontal teeth along movement edges",
+    "verification": "untested"
+  },
+  {
+    "id": "anisotropic_specular",
+    "family": "material",
+    "modes": "vma",
+    "min": 3,
+    "name": "anisotropic specular",
+    "visual": "streaked highlights along brushed metal",
+    "verification": "untested"
+  },
+  {
+    "id": "shot_silk",
+    "family": "material",
+    "modes": "vma",
+    "min": 3,
+    "name": "shot silk",
+    "visual": "two-tone fabric shimmer",
+    "verification": "untested"
+  },
+  {
+    "id": "velvet_nap",
+    "family": "material",
+    "modes": "vma",
+    "min": 3,
+    "name": "velvet nap",
+    "visual": "directional light and dark pile",
+    "verification": "untested"
+  },
+  {
+    "id": "micro_scratched_chrome",
+    "family": "material",
+    "modes": "vma",
+    "min": 3,
+    "name": "micro-scratched chrome",
+    "visual": "small fine scratches in mirror reflections",
+    "verification": "untested"
+  },
+  {
+    "id": "pearlescent_finish",
+    "family": "material",
+    "modes": "vma",
+    "min": 3,
+    "name": "pearlescent finish",
+    "visual": "angle dependent soft spectral colors",
+    "verification": "untested"
+  },
+  {
+    "id": "subsurface_scattering",
+    "family": "material",
+    "modes": "vma",
+    "min": 3,
+    "name": "subsurface scattering",
+    "visual": "soft light transmitted through translucent edges",
+    "verification": "untested"
+  },
+  {
+    "id": "holographic_foil",
+    "family": "material",
+    "modes": "vma",
+    "min": 3,
+    "name": "holographic foil",
+    "visual": "angle shifting spectral reflections",
+    "verification": "untested"
+  },
+  {
+    "id": "kintsugi",
+    "family": "material",
+    "modes": "vma",
+    "min": 3,
+    "name": "kintsugi",
+    "visual": "gold seams across cracked material",
+    "verification": "untested"
+  },
+  {
+    "id": "rule_of_thirds",
+    "family": "composition",
+    "modes": "cvma",
+    "min": 2,
+    "name": "rule of thirds",
+    "visual": "subject off center in balanced frame",
+    "verification": "untested"
+  },
+  {
+    "id": "layered_depth",
+    "family": "composition",
+    "modes": "cvma",
+    "min": 2,
+    "name": "layered depth",
+    "visual": "clear foreground middle and background",
+    "verification": "untested"
+  },
+  {
+    "id": "negative_space",
+    "family": "composition",
+    "modes": "cvma",
+    "min": 2,
+    "name": "negative space",
+    "visual": "deliberate open space around subject",
+    "verification": "untested"
+  },
+  {
+    "id": "leading_lines",
+    "family": "composition",
+    "modes": "cvma",
+    "min": 2,
+    "name": "leading lines",
+    "visual": "environmental lines lead toward subject",
+    "verification": "untested"
+  },
+  {
+    "id": "frame_within_frame",
+    "family": "composition",
+    "modes": "cvma",
+    "min": 2,
+    "name": "frame within frame",
+    "visual": "architectural elements frame subject",
+    "verification": "untested"
+  },
+  {
+    "id": "visual_triangle",
+    "family": "composition",
+    "modes": "cvma",
+    "min": 2,
+    "name": "visual triangle",
+    "visual": "three elements form a balanced triangle",
+    "verification": "untested"
+  },
+  {
+    "id": "snorricam_inspired_still",
+    "family": "motion",
+    "modes": "ma",
+    "min": 4,
+    "name": "Snorricam-inspired still",
+    "visual": "sharp central face with rotating background smear",
+    "verification": "untested"
+  },
+  {
+    "id": "whip_pan_inspired_still",
+    "family": "motion",
+    "modes": "ma",
+    "min": 4,
+    "name": "whip-pan-inspired still",
+    "visual": "directional streaks around recognizable subject",
+    "verification": "untested"
+  },
+  {
+    "id": "bullet_time_inspired_still",
+    "family": "motion",
+    "modes": "ma",
+    "min": 4,
+    "name": "bullet-time-inspired still",
+    "visual": "subject frozen mid-motion with suspended particles",
+    "verification": "untested"
+  },
+  {
+    "id": "rear_curtain_flash",
+    "family": "motion",
+    "modes": "ma",
+    "min": 4,
+    "name": "rear-curtain flash",
+    "visual": "sharp subject with trailing ambient motion blur",
+    "verification": "untested"
+  },
+  {
+    "id": "chronophotography",
+    "family": "motion",
+    "modes": "ma",
+    "min": 4,
+    "name": "chronophotography",
+    "visual": "overlapping successive motion stages",
+    "verification": "untested"
+  },
+  {
+    "id": "zoom_burst",
+    "family": "motion",
+    "modes": "ma",
+    "min": 4,
+    "name": "zoom burst",
+    "visual": "radial streaks converging toward subject",
+    "verification": "untested"
+  },
+  {
+    "id": "slit_scan_portrait",
+    "family": "motion",
+    "modes": "ma",
+    "min": 4,
+    "name": "slit-scan portrait",
+    "visual": "temporal streaks around recognizable face",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_inverted_rainfall",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "inverted rainfall",
+    "visual": "rain rises from puddles toward the sky",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_weightless_furniture",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "weightless furniture",
+    "visual": "chairs and lamps float above their contact points",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_cloud_floor",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "cloud floor",
+    "visual": "clouds lie beneath a transparent floor",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_scale_violating_moon",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "scale-violating moon",
+    "visual": "huge moon suspended at street level",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_rigid_smoke_sculpture",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "rigid smoke sculpture",
+    "visual": "smoke holds carved solid edges",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_orbiting_water_ribbons",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "orbiting water ribbons",
+    "visual": "water streams curve around the subject",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_independent_mirror_image",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "independent mirror image",
+    "visual": "reflection performs a different gesture while face stays recognizable",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_infinite_mirror_tunnel",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "infinite mirror tunnel",
+    "visual": "reflections shrink into an endless tunnel",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_upside_down_city",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "upside-down city",
+    "visual": "city hangs overhead while subject stands upright",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_melting_architecture",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "melting architecture",
+    "visual": "rigid buildings sag like wax",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_floating_islands",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "floating islands",
+    "visual": "land masses hover above grounded scenery",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_impossible_balance",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "impossible balance",
+    "visual": "massive objects balance on tiny contact points",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_world_inside_a_water_drop",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "world inside a water drop",
+    "visual": "tiny landscape refracted inside a suspended droplet",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_surface_tension_portal",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "surface tension portal",
+    "visual": "water membrane reveals another environment",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_doorway_to_nowhere",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "doorway to nowhere",
+    "visual": "free-standing door opens onto an alternate view",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_local_time_fracture",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "local time fracture",
+    "visual": "background shows adjacent moments simultaneously",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_entropy_reversal",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "entropy reversal",
+    "visual": "broken objects appear frozen while reassembling",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_multi_gravity_staging",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "multi-gravity staging",
+    "visual": "objects rest on different gravity planes",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_portal_parallax_discontinuity",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "portal parallax discontinuity",
+    "visual": "window reveals an incompatible perspective",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_inverted_buoyancy",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "inverted buoyancy",
+    "visual": "dense material floats above lighter liquid",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_anisotropic_gravity",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "anisotropic gravity",
+    "visual": "objects fall in different directions",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_impossible_cantilever",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "impossible cantilever",
+    "visual": "huge architecture extends unsupported",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_topological_surgery",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "topological surgery",
+    "visual": "surfaces reconnect through an impossible opening",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_four_dimensional_cross_section",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "four-dimensional cross-section",
+    "visual": "interconnected shapes intersect ordinary space",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_gravitational_caustic",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "gravitational caustic",
+    "visual": "background light folds into a bright arc",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_viscoelastic_environment",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "viscoelastic environment",
+    "visual": "rigid background stretches like elastic",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_giant_everyday_prop",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "giant everyday prop",
+    "visual": "ordinary object towers over a normally proportioned subject",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_sky_peeling_back",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "sky peeling back",
+    "visual": "sky curls away like a sheet revealing another sky",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_day_night_paradox",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "day-night paradox",
+    "visual": "midnight street fixtures under a bright midday sky",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_ocean_in_a_bedroom",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "ocean in a bedroom",
+    "visual": "standing water occupies a furnished room without moving its walls",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_frozen_shatter",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "frozen shatter",
+    "visual": "fragments hang suspended in their original arrangement",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_liquid_architecture",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "liquid architecture",
+    "visual": "building surfaces flow like thick liquid",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_negative_space_figure",
+    "family": "surreal",
+    "modes": "a",
+    "min": 5,
+    "name": "negative space figure",
+    "visual": "environmental void forms a recognizable silhouette",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_non_euclidean_corridor",
+    "family": "architecture",
+    "modes": "a",
+    "min": 5,
+    "name": "non-Euclidean corridor",
+    "visual": "interior passage extends beyond visible outer walls",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_infinite_library",
+    "family": "architecture",
+    "modes": "a",
+    "min": 5,
+    "name": "infinite library",
+    "visual": "bookshelves recede into impossible depth",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_glass_labyrinth",
+    "family": "architecture",
+    "modes": "a",
+    "min": 5,
+    "name": "glass labyrinth",
+    "visual": "interlocking transparent corridors distort distant lines",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_floating_brutalist_monolith",
+    "family": "architecture",
+    "modes": "a",
+    "min": 5,
+    "name": "floating brutalist monolith",
+    "visual": "concrete volume floats above ordinary ground",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_cathedral_of_light",
+    "family": "architecture",
+    "modes": "a",
+    "min": 5,
+    "name": "cathedral of light",
+    "visual": "architectural vaults made of luminous beams",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_underwater_cathedral",
+    "family": "architecture",
+    "modes": "a",
+    "min": 5,
+    "name": "underwater cathedral",
+    "visual": "stone arches refract through water",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_tesseract_hallway",
+    "family": "architecture",
+    "modes": "a",
+    "min": 5,
+    "name": "tesseract hallway",
+    "visual": "connected corridors fold into overlapping cubes",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_mobius_building",
+    "family": "architecture",
+    "modes": "a",
+    "min": 5,
+    "name": "Mobius building",
+    "visual": "continuous architectural ribbon twists back into itself",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_klein_bottle_house",
+    "family": "architecture",
+    "modes": "a",
+    "min": 5,
+    "name": "Klein-bottle house",
+    "visual": "architectural surface passes through its own interior",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_spiral_tower",
+    "family": "architecture",
+    "modes": "a",
+    "min": 5,
+    "name": "spiral tower",
+    "visual": "stacked levels coil into a vertical helix",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_ring_city",
+    "family": "architecture",
+    "modes": "a",
+    "min": 5,
+    "name": "ring city",
+    "visual": "city structures follow a vast circular axis",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_liminal_poolrooms",
+    "family": "architecture",
+    "modes": "a",
+    "min": 5,
+    "name": "liminal poolrooms",
+    "visual": "empty tiled chambers connected by still water",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_floating_doors",
+    "family": "architecture",
+    "modes": "a",
+    "min": 5,
+    "name": "floating doors",
+    "visual": "unattached door frames suspended in the sky",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_biomorphic_architecture",
+    "family": "architecture",
+    "modes": "a",
+    "min": 5,
+    "name": "biomorphic architecture",
+    "visual": "curved organic building structures",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_hyperbolic_architecture",
+    "family": "architecture",
+    "modes": "a",
+    "min": 5,
+    "name": "hyperbolic architecture",
+    "visual": "curved repeating geometry recedes toward infinity",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_atrium_void",
+    "family": "architecture",
+    "modes": "a",
+    "min": 5,
+    "name": "atrium void",
+    "visual": "stacked balconies frame a deep central opening",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_helical_staircase",
+    "family": "architecture",
+    "modes": "a",
+    "min": 5,
+    "name": "helical staircase",
+    "visual": "coiling stair seen through layered railings",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_enfilade_vistas",
+    "family": "architecture",
+    "modes": "a",
+    "min": 5,
+    "name": "enfilade vistas",
+    "visual": "aligned doorways recede along one axis",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_infinity_cove",
+    "family": "architecture",
+    "modes": "a",
+    "min": 5,
+    "name": "infinity cove",
+    "visual": "seamless studio floor blends into background",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_shadowbox_diorama",
+    "family": "architecture",
+    "modes": "a",
+    "min": 5,
+    "name": "shadowbox diorama",
+    "visual": "layered depth planes resemble a physical miniature",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_mandelbulb",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "Mandelbulb",
+    "visual": "three-dimensional recursive fractal forms",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_julia_set",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "Julia set",
+    "visual": "branching recursive contours",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_voronoi_cells",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "Voronoi cells",
+    "visual": "irregular polygon cellular pattern",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_strange_attractor",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "strange attractor",
+    "visual": "looping trajectories trace a chaotic structure",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_lissajous_curves",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "Lissajous curves",
+    "visual": "intersecting oscillation loops",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_gyroid",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "gyroid",
+    "visual": "continuous curved interlocking surfaces",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_moire_interference",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "moire interference",
+    "visual": "rippling waves formed by overlapping patterns",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_leidenfrost_skitter",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "Leidenfrost skitter",
+    "visual": "liquid droplets appear to hover on a hot surface",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_bz_reaction_waves",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "BZ reaction waves",
+    "visual": "concentric oscillating chemical spiral patterns",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_frost_fractals",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "frost fractals",
+    "visual": "branching ice crystals spread across glass",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_soap_film_macro",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "soap-film macro",
+    "visual": "spectral bands on a delicate bubble membrane",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_oil_and_water_macro",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "oil and water macro",
+    "visual": "colored circular droplets overlap",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_ink_dispersion",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "ink dispersion",
+    "visual": "translucent colored plumes spread through liquid",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_mycelium_network",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "mycelium network",
+    "visual": "fine organic branches form a living lattice",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_opal_microstructure",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "opal microstructure",
+    "visual": "angle-dependent iridescent cellular pattern",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_cymatic_water_patterns",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "cymatic water patterns",
+    "visual": "standing waves shape the liquid surface",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_ferrofluid_macro",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "ferrofluid macro",
+    "visual": "glossy black fluid forms pointed peaks",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_mineral_birefringence",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "mineral birefringence",
+    "visual": "polarized mineral sections show bright stress colors",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_sem_false_color",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "SEM false color",
+    "visual": "microscopic structure appears in artificial color",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_snowflake_macro",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "snowflake macro",
+    "visual": "intricate crystalline radial symmetry",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_eye_iris_landscape",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "eye iris landscape",
+    "visual": "radial fibers resemble a miniature landscape",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_vinyl_groove_canyon",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "vinyl groove canyon",
+    "visual": "macro grooves resemble monumental valleys",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_foam_cell_lattice",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "foam cell lattice",
+    "visual": "packed bubbles form curved cellular walls",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_crystal_growth",
+    "family": "science",
+    "modes": "a",
+    "min": 5,
+    "name": "crystal growth",
+    "visual": "faceted crystalline forms branch outward",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_schlieren_portrait",
+    "family": "optical_fx",
+    "modes": "a",
+    "min": 4,
+    "name": "Schlieren portrait",
+    "visual": "air ripples visible around a sharply recognizable face",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_anamorphosis",
+    "family": "optical_fx",
+    "modes": "a",
+    "min": 4,
+    "name": "anamorphosis",
+    "visual": "stretched oblique distortion across an environmental surface",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_glass_matte_painting",
+    "family": "optical_fx",
+    "modes": "a",
+    "min": 4,
+    "name": "glass matte painting",
+    "visual": "painted scenery extends the physical set",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_prismatic_dispersion",
+    "family": "optical_fx",
+    "modes": "a",
+    "min": 4,
+    "name": "prismatic dispersion",
+    "visual": "spectral fans split from bright edges",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_reeded_glass",
+    "family": "optical_fx",
+    "modes": "a",
+    "min": 4,
+    "name": "reeded glass",
+    "visual": "vertical flutes slice the background into distorted strips",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_pebbled_glass",
+    "family": "optical_fx",
+    "modes": "a",
+    "min": 4,
+    "name": "pebbled glass",
+    "visual": "irregular translucent glass obscures the background",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_lenticular_interlace",
+    "family": "optical_fx",
+    "modes": "a",
+    "min": 4,
+    "name": "lenticular interlace",
+    "visual": "striped surface contains two alternating images",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_anaglyph_offset",
+    "family": "optical_fx",
+    "modes": "a",
+    "min": 4,
+    "name": "anaglyph offset",
+    "visual": "red cyan stereo ghosting around objects",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_cross_polarized_capture",
+    "family": "optical_fx",
+    "modes": "a",
+    "min": 4,
+    "name": "cross-polarized capture",
+    "visual": "glossy reflections disappear from selected surfaces",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_polarization_extinction",
+    "family": "optical_fx",
+    "modes": "a",
+    "min": 4,
+    "name": "polarization extinction",
+    "visual": "reflective areas darken with viewing angle",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_matte_edge_halo",
+    "family": "optical_fx",
+    "modes": "a",
+    "min": 4,
+    "name": "matte-edge halo",
+    "visual": "thin luminous composite outline",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_optical_generation_loss",
+    "family": "optical_fx",
+    "modes": "a",
+    "min": 4,
+    "name": "optical generation loss",
+    "visual": "duplicated image layers become softer and grainier",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_dichroic_split_flare",
+    "family": "optical_fx",
+    "modes": "a",
+    "min": 4,
+    "name": "dichroic split flare",
+    "visual": "reflected and transmitted light separates into different hues",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_lensball_refraction",
+    "family": "optical_fx",
+    "modes": "a",
+    "min": 4,
+    "name": "lensball refraction",
+    "visual": "inverted scenery appears inside glass sphere",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_prism_ghost_copies",
+    "family": "optical_fx",
+    "modes": "a",
+    "min": 4,
+    "name": "prism ghost copies",
+    "visual": "angular spectral replicas appear near frame edge",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_helios_swirl",
+    "family": "optics",
+    "modes": "a",
+    "min": 3,
+    "name": "Helios swirl",
+    "visual": "sharp face surrounded by circular defocused scenery",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_lensbaby_sweet_spot",
+    "family": "optics",
+    "modes": "a",
+    "min": 3,
+    "name": "Lensbaby sweet spot",
+    "visual": "sharp center surrounded by radial softness",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_probe_lens",
+    "family": "optics",
+    "modes": "a",
+    "min": 3,
+    "name": "probe lens",
+    "visual": "close ground-level perspective reveals miniature depth",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_aperture_mask_bokeh",
+    "family": "optics",
+    "modes": "a",
+    "min": 3,
+    "name": "aperture-mask bokeh",
+    "visual": "defocused lights have deliberate geometric shapes",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_spherical_aberration_glow",
+    "family": "optics",
+    "modes": "a",
+    "min": 3,
+    "name": "spherical aberration glow",
+    "visual": "sharp detail surrounded by a soft luminous halo",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_field_curvature_falloff",
+    "family": "optics",
+    "modes": "a",
+    "min": 3,
+    "name": "field curvature falloff",
+    "visual": "center stays sharp while outer background softens",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_barrel_distortion",
+    "family": "optics",
+    "modes": "a",
+    "min": 3,
+    "name": "barrel distortion",
+    "visual": "straight outer lines bow outward",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_pincushion_distortion",
+    "family": "optics",
+    "modes": "a",
+    "min": 3,
+    "name": "pincushion distortion",
+    "visual": "outer lines bend toward frame center",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_mustache_distortion",
+    "family": "optics",
+    "modes": "a",
+    "min": 3,
+    "name": "mustache distortion",
+    "visual": "straight lines form alternating waves near edges",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_longitudinal_chromatic_aberration",
+    "family": "optics",
+    "modes": "a",
+    "min": 3,
+    "name": "longitudinal chromatic aberration",
+    "visual": "foreground and background blur carry opposite color fringes",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_lateral_chromatic_aberration",
+    "family": "optics",
+    "modes": "a",
+    "min": 3,
+    "name": "lateral chromatic aberration",
+    "visual": "colored outlines increase toward corners",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_vaseline_edge_smear",
+    "family": "optics",
+    "modes": "a",
+    "min": 3,
+    "name": "Vaseline edge smear",
+    "visual": "peripheral highlights smear around a sharp core",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_rain_on_lens",
+    "family": "optics",
+    "modes": "a",
+    "min": 3,
+    "name": "rain on lens",
+    "visual": "foreground water droplets refract background lights",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_foreground_glass_shard",
+    "family": "optics",
+    "modes": "a",
+    "min": 3,
+    "name": "foreground glass shard",
+    "visual": "angular refracted fragments enter from the frame edge",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_uncoated_optical_elements",
+    "family": "optics",
+    "modes": "a",
+    "min": 3,
+    "name": "uncoated optical elements",
+    "visual": "bright sources create subtle internal ghosts",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_stocking_diffusion",
+    "family": "optics",
+    "modes": "a",
+    "min": 3,
+    "name": "stocking diffusion",
+    "visual": "fine gauze softens bright highlights",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_polygonal_iris_ghosts",
+    "family": "optics",
+    "modes": "a",
+    "min": 3,
+    "name": "polygonal iris ghosts",
+    "visual": "aperture-shaped reflections float near strong light",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_aperture_sunstar",
+    "family": "optics",
+    "modes": "a",
+    "min": 3,
+    "name": "aperture sunstar",
+    "visual": "bright point source radiates sharp spikes",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_reverse_lens_macro",
+    "family": "optics",
+    "modes": "a",
+    "min": 3,
+    "name": "reverse lens macro",
+    "visual": "extreme close detail surrounded by soft edges",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_tilt_shift_miniature",
+    "family": "optics",
+    "modes": "a",
+    "min": 3,
+    "name": "tilt-shift miniature",
+    "visual": "selective focus makes the environment resemble a model",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_soft_corner_falloff",
+    "family": "optics",
+    "modes": "a",
+    "min": 3,
+    "name": "soft corner falloff",
+    "visual": "outer corners lose contrast gently",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_rembrandt_key",
+    "family": "light",
+    "modes": "a",
+    "min": 3,
+    "name": "Rembrandt key",
+    "visual": "small triangle of light on far cheek",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_butterfly_key",
+    "family": "light",
+    "modes": "a",
+    "min": 3,
+    "name": "butterfly key",
+    "visual": "symmetrical light creates a shadow beneath nose",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_clamshell_beauty_light",
+    "family": "light",
+    "modes": "a",
+    "min": 3,
+    "name": "clamshell beauty light",
+    "visual": "soft frontal light with gentle underfill",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_hard_rim_light",
+    "family": "light",
+    "modes": "a",
+    "min": 3,
+    "name": "hard rim light",
+    "visual": "thin bright outline separates subject from scene",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_chiaroscuro",
+    "family": "light",
+    "modes": "a",
+    "min": 3,
+    "name": "chiaroscuro",
+    "visual": "distinct pools of light and dark sculpt the subject",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_tenebrism",
+    "family": "light",
+    "modes": "a",
+    "min": 3,
+    "name": "tenebrism",
+    "visual": "one lit area emerges from deep surrounding shadow",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_fresnel_spot",
+    "family": "light",
+    "modes": "a",
+    "min": 3,
+    "name": "Fresnel spot",
+    "visual": "controlled directional pool of light",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_venetian_blind_shadows",
+    "family": "light",
+    "modes": "a",
+    "min": 3,
+    "name": "Venetian blind shadows",
+    "visual": "parallel bars of light cross nearby surfaces",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_practical_lamp_pool",
+    "family": "light",
+    "modes": "a",
+    "min": 3,
+    "name": "practical lamp pool",
+    "visual": "light falls naturally from a visible fixture",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_projector_light",
+    "family": "light",
+    "modes": "a",
+    "min": 3,
+    "name": "projector light",
+    "visual": "visible patterned projection across scenery",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_soft_window_light",
+    "family": "light",
+    "modes": "a",
+    "min": 3,
+    "name": "soft window light",
+    "visual": "large natural directional illumination",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_caustic_pool_bounce",
+    "family": "light",
+    "modes": "a",
+    "min": 3,
+    "name": "caustic pool bounce",
+    "visual": "water-pattern reflections ripple across surfaces",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_blacklight_fluorescence",
+    "family": "light",
+    "modes": "a",
+    "min": 3,
+    "name": "blacklight fluorescence",
+    "visual": "selected pigments glow under ultraviolet light",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_lightning_backlight",
+    "family": "light",
+    "modes": "a",
+    "min": 3,
+    "name": "lightning backlight",
+    "visual": "bright distant flash silhouettes foreground",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_space_light",
+    "family": "light",
+    "modes": "a",
+    "min": 3,
+    "name": "space light",
+    "visual": "large soft overhead illumination",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_parabolic_umbrella",
+    "family": "light",
+    "modes": "a",
+    "min": 3,
+    "name": "parabolic umbrella",
+    "visual": "controlled punchy wraparound highlights",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_snoot_and_grid",
+    "family": "light",
+    "modes": "a",
+    "min": 3,
+    "name": "snoot and grid",
+    "visual": "small isolated pool of illumination",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_window_slash_lighting",
+    "family": "light",
+    "modes": "a",
+    "min": 3,
+    "name": "window slash lighting",
+    "visual": "narrow diagonal beam crosses dark interior",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_prism_rainbow_spill",
+    "family": "light",
+    "modes": "a",
+    "min": 3,
+    "name": "prism rainbow spill",
+    "visual": "light splits into spectral colors across background",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_unbleached_muslin",
+    "family": "light",
+    "modes": "a",
+    "min": 3,
+    "name": "unbleached muslin",
+    "visual": "warm soft reflected light",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_hard_direct_flash",
+    "family": "light",
+    "modes": "a",
+    "min": 3,
+    "name": "hard direct flash",
+    "visual": "sharp frontal flash with realistic falloff",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_stroboscopic_multiple_flash",
+    "family": "light",
+    "modes": "a",
+    "min": 3,
+    "name": "stroboscopic multiple flash",
+    "visual": "several frozen phases visible in one frame",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_firelight_glow",
+    "family": "light",
+    "modes": "a",
+    "min": 3,
+    "name": "firelight glow",
+    "visual": "warm directional practical glow",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_led_wall_glow",
+    "family": "light",
+    "modes": "a",
+    "min": 3,
+    "name": "LED wall glow",
+    "visual": "large colored panels illuminate surroundings",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_negative_fill_flag",
+    "family": "light",
+    "modes": "a",
+    "min": 3,
+    "name": "negative fill flag",
+    "visual": "one side remains in deeper shadow",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_light_wrap",
+    "family": "light",
+    "modes": "a",
+    "min": 3,
+    "name": "light wrap",
+    "visual": "background glow gently bleeds around composited edges",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_floor_bounce_uplight",
+    "family": "light",
+    "modes": "a",
+    "min": 3,
+    "name": "floor-bounce uplight",
+    "visual": "soft reflected light opens lower facial shadows",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_liquid_metal",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "liquid metal",
+    "visual": "reflective metallic fluid",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_iridescent_foil",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "iridescent foil",
+    "visual": "surface shifts color with angle",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_opalescent_glass",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "opalescent glass",
+    "visual": "milky transparent material with spectral reflections",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_obsidian",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "obsidian",
+    "visual": "polished deep black volcanic glass",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_aerogel",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "aerogel",
+    "visual": "translucent ghostly solid",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_frosted_glass",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "frosted glass",
+    "visual": "diffuse light passes through textured glass",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_cut_crystal",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "cut crystal",
+    "visual": "faceted reflections and refracted points",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_glossy_lacquer",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "glossy lacquer",
+    "visual": "deep smooth specular reflections",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_resin",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "resin",
+    "visual": "clear solid material with suspended detail",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_ink_in_water",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "ink in water",
+    "visual": "fluid tendrils swirl into surrounding water",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_suminagashi",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "suminagashi",
+    "visual": "flowing marbled ink bands",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_shattered_mirror_mosaic",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "shattered mirror mosaic",
+    "visual": "small facets reflect differing directions",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_gold_leaf",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "gold leaf",
+    "visual": "fine reflective metallic flakes",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_mylar",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "mylar",
+    "visual": "crumpled bright metallic film",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_stained_glass",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "stained glass",
+    "visual": "colored panes transmit patterned light",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_fiber_optics",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "fiber optics",
+    "visual": "fine illuminated strands",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_plasma_globe",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "plasma globe",
+    "visual": "branching glowing tendrils inside glass",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_brushed_metal",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "brushed metal",
+    "visual": "directional fine grain catches highlights",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_wet_sheen",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "wet sheen",
+    "visual": "thin reflective moisture layer",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_holographic_tpu",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "holographic TPU",
+    "visual": "angle-shifting oil-slick garment surface",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_shot_silk_iridescence",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "shot silk iridescence",
+    "visual": "two-tone fabric changes with viewing angle",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_moir_silk",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "moiré silk",
+    "visual": "rippled watermark sheen in fabric",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_devore_velvet",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "devore velvet",
+    "visual": "sheer patterns contrast with velvet pile",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_charmeuse",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "charmeuse",
+    "visual": "liquid drape with glossy face",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_organza",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "organza",
+    "visual": "crisp translucent structured fabric",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_patent_leather",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "patent leather",
+    "visual": "mirror-like highlights at creases",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_boucle",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "boucle",
+    "visual": "nubby looped weave",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_paillettes",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "paillettes",
+    "visual": "flat sequins catch discrete flashes",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_lam",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "lamé",
+    "visual": "metallic woven drape",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_waxed_canvas",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "waxed canvas",
+    "visual": "pale stress creases in coated fabric",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_denim_whiskering",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "denim whiskering",
+    "visual": "natural radiating fade creases",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_slub_yarn",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "slub yarn",
+    "visual": "irregular fiber thickness in weave",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_vellus_fuzz",
+    "family": "material",
+    "modes": "a",
+    "min": 3,
+    "name": "vellus fuzz",
+    "visual": "fine backlit skin hairs",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_smoke_filled_bubbles",
+    "family": "practical",
+    "modes": "a",
+    "min": 4,
+    "name": "smoke-filled bubbles",
+    "visual": "translucent bubbles enclose small clouds",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_wind_machine_frame",
+    "family": "practical",
+    "modes": "a",
+    "min": 4,
+    "name": "wind-machine frame",
+    "visual": "fabric and hair stream in a single direction",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_suspended_glass_shards",
+    "family": "practical",
+    "modes": "a",
+    "min": 4,
+    "name": "suspended glass shards",
+    "visual": "translucent stage fragments hang in midair",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_milk_drop_coronet",
+    "family": "practical",
+    "modes": "a",
+    "min": 4,
+    "name": "milk drop coronet",
+    "visual": "crown-shaped splash held in a moment",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_rotating_set_still",
+    "family": "practical",
+    "modes": "a",
+    "min": 4,
+    "name": "rotating set still",
+    "visual": "furniture rests against wall while camera horizon stays level",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_wire_gag_float",
+    "family": "practical",
+    "modes": "a",
+    "min": 4,
+    "name": "wire-gag float",
+    "visual": "figure appears suspended in a believable pose",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_poor_man_s_process_still",
+    "family": "practical",
+    "modes": "a",
+    "min": 4,
+    "name": "poor man's process still",
+    "visual": "passing-light streaks outside parked car window",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_front_projection",
+    "family": "practical",
+    "modes": "a",
+    "min": 4,
+    "name": "front projection",
+    "visual": "sharp subject against slightly stylized projected scenery",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_miniature_wave_tank",
+    "family": "practical",
+    "modes": "a",
+    "min": 4,
+    "name": "miniature wave tank",
+    "visual": "small-scale waves resemble distant ocean",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_retroreflective_backdrop",
+    "family": "practical",
+    "modes": "a",
+    "min": 4,
+    "name": "retroreflective backdrop",
+    "visual": "projected scenery and matching light coexist",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_step_printing_still",
+    "family": "motion",
+    "modes": "a",
+    "min": 4,
+    "name": "step-printing still",
+    "visual": "repeated translucent motion echoes follow a sharp subject",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_dolly_zoom_still",
+    "family": "motion",
+    "modes": "a",
+    "min": 4,
+    "name": "dolly zoom still",
+    "visual": "background perspective stretches behind stationary subject",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_long_exposure_light_painting",
+    "family": "motion",
+    "modes": "a",
+    "min": 4,
+    "name": "long exposure light painting",
+    "visual": "continuous luminous trails surround a sharp subject",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_panning_blur",
+    "family": "motion",
+    "modes": "a",
+    "min": 4,
+    "name": "panning blur",
+    "visual": "sharp subject against lateral background streaks",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_high_speed_splash_freeze",
+    "family": "motion",
+    "modes": "a",
+    "min": 4,
+    "name": "high-speed splash freeze",
+    "visual": "individual droplets remain suspended and sharp",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_intentional_camera_movement",
+    "family": "motion",
+    "modes": "a",
+    "min": 4,
+    "name": "intentional camera movement",
+    "visual": "environment becomes painterly directional streaks",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_stroboscopic_still",
+    "family": "motion",
+    "modes": "a",
+    "min": 4,
+    "name": "stroboscopic still",
+    "visual": "overlapping frozen phases of one gesture",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_45_degree_shutter_look",
+    "family": "motion",
+    "modes": "a",
+    "min": 4,
+    "name": "45-degree shutter look",
+    "visual": "crisp frozen action with minimal blur",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_time_slice_still",
+    "family": "motion",
+    "modes": "a",
+    "min": 4,
+    "name": "time-slice still",
+    "visual": "adjacent strips show different moments",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_reverse_action_still",
+    "family": "motion",
+    "modes": "a",
+    "min": 4,
+    "name": "reverse-action still",
+    "visual": "upward-moving debris appears caught while reforming",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_object_mounted_frame",
+    "family": "motion",
+    "modes": "a",
+    "min": 4,
+    "name": "object-mounted frame",
+    "visual": "foreground object remains sharp while surroundings streak",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_parallax_slide_still",
+    "family": "motion",
+    "modes": "a",
+    "min": 4,
+    "name": "parallax slide still",
+    "visual": "layered foreground appears offset from distant background",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_little_planet",
+    "family": "motion",
+    "modes": "a",
+    "min": 4,
+    "name": "little planet",
+    "visual": "environment curls into a tiny spherical landscape",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_corkscrew_frame",
+    "family": "motion",
+    "modes": "a",
+    "min": 4,
+    "name": "corkscrew frame",
+    "visual": "background rotates in spiral streaks around sharp center",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_locked_off_multiplicity",
+    "family": "motion",
+    "modes": "a",
+    "min": 4,
+    "name": "locked-off multiplicity",
+    "visual": "same recognizable person appears at several positions in one composition",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_optical_flow_ghost_still",
+    "family": "motion",
+    "modes": "a",
+    "min": 4,
+    "name": "optical-flow ghost still",
+    "visual": "background movement appears as smeared intermediate shapes",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_chroma_subsampling_bleed",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "chroma-subsampling bleed",
+    "visual": "color extends beyond sharp luminance boundaries",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_quantization_banding",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "quantization banding",
+    "visual": "smooth gradients break into distinct steps",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_frame_buffer_feedback",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "frame-buffer feedback",
+    "visual": "recursive image fragments accumulate around the scene",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_motion_vector_smear",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "motion-vector smear",
+    "visual": "background textures drag into improbable directions",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_macroblock_persistence",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "macroblock persistence",
+    "visual": "rectangular patches appear frozen in different states",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_horizontal_scanout_tearing",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "horizontal scanout tearing",
+    "visual": "horizontal image sections shift out of alignment",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_rgb_channel_swapping",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "RGB channel swapping",
+    "visual": "selected colors shift into unusual channel values",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_tape_dropout",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "tape dropout",
+    "visual": "small white horizontal gaps interrupt signal",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_crt_burn_in",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "CRT burn-in",
+    "visual": "faint persistent ghost silhouette",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_kinescope_look",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "kinescope look",
+    "visual": "curved screen geometry and soft scanlines",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_timebase_error_still",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "timebase error still",
+    "visual": "top edge bends in a frozen horizontal skew",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_photogrammetry_melt",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "photogrammetry melt",
+    "visual": "scan texture stretches around missing surfaces",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_wireframe_overlay",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "wireframe overlay",
+    "visual": "thin geometric mesh appears over environmental surfaces",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_depth_map_displacement",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "depth-map displacement",
+    "visual": "layered scenery separates into distinct depth planes",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_halftone_rosette",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "halftone rosette",
+    "visual": "overlapping printed color dots form rosettes",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_ascii_glyph_render",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "ASCII glyph render",
+    "visual": "selected background reconstructed from typographic characters",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_ps1_affine_warp",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "PS1 affine warp",
+    "visual": "low-poly surfaces carry distorted texture mapping",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_video_feedback_tunnel",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "video feedback tunnel",
+    "visual": "recursive luminous screen imagery",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_lissajous_oscilloscope",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "Lissajous oscilloscope",
+    "visual": "green phosphor loops trace against dark background",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_analog_broadcast_decay",
+    "family": "signal",
+    "modes": "a",
+    "min": 5,
+    "name": "analog broadcast decay",
+    "visual": "soft horizontal signal interference around scene edges",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_kodak_portra_160",
+    "family": "film",
+    "modes": "a",
+    "min": 4,
+    "name": "Kodak Portra 160",
+    "visual": "soft restrained portrait colors",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_kodak_portra_800",
+    "family": "film",
+    "modes": "a",
+    "min": 4,
+    "name": "Kodak Portra 800",
+    "visual": "warm low-light negative look",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_kodak_ultramax_400",
+    "family": "film",
+    "modes": "a",
+    "min": 4,
+    "name": "Kodak UltraMax 400",
+    "visual": "consumer film color and contrast",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_fuji_pro_400h",
+    "family": "film",
+    "modes": "a",
+    "min": 4,
+    "name": "Fuji Pro 400H",
+    "visual": "soft pastel color negative response",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_fuji_superia_400",
+    "family": "film",
+    "modes": "a",
+    "min": 4,
+    "name": "Fuji Superia 400",
+    "visual": "consumer color with greenish shadow character",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_cinestill_50d",
+    "family": "film",
+    "modes": "a",
+    "min": 4,
+    "name": "CineStill 50D",
+    "visual": "clean daylight cinema-inspired color",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_lomochrome_purple",
+    "family": "film",
+    "modes": "a",
+    "min": 4,
+    "name": "LomoChrome Purple",
+    "visual": "purple-shifted foliage and unexpected hues",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_lomochrome_metropolis",
+    "family": "film",
+    "modes": "a",
+    "min": 4,
+    "name": "LomoChrome Metropolis",
+    "visual": "muted color with punchy contrast",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_lomochrome_turquoise",
+    "family": "film",
+    "modes": "a",
+    "min": 4,
+    "name": "LomoChrome Turquoise",
+    "visual": "unexpected blue and orange shifts",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_kodak_aerochrome",
+    "family": "film",
+    "modes": "a",
+    "min": 4,
+    "name": "Kodak Aerochrome",
+    "visual": "infrared false-color pink foliage",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_redscale_film",
+    "family": "film",
+    "modes": "a",
+    "min": 4,
+    "name": "redscale film",
+    "visual": "warm red-orange dominant palette",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_two_strip_technicolor",
+    "family": "film",
+    "modes": "a",
+    "min": 4,
+    "name": "two-strip Technicolor",
+    "visual": "coral red and cyan green limited palette",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_three_strip_dye_transfer",
+    "family": "film",
+    "modes": "a",
+    "min": 4,
+    "name": "three-strip dye transfer",
+    "visual": "dense theatrical primary colors",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_cinecolor",
+    "family": "film",
+    "modes": "a",
+    "min": 4,
+    "name": "Cinecolor",
+    "visual": "limited orange and blue-green palette",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_printer_light_imbalance",
+    "family": "film",
+    "modes": "a",
+    "min": 4,
+    "name": "printer-light imbalance",
+    "visual": "controlled overall photochemical bias",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_dye_layer_crossover",
+    "family": "film",
+    "modes": "a",
+    "min": 4,
+    "name": "dye-layer crossover",
+    "visual": "shadows and highlights carry opposing casts",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_highlight_chroma_rolloff",
+    "family": "film",
+    "modes": "a",
+    "min": 4,
+    "name": "highlight chroma rolloff",
+    "visual": "bright colors resolve toward neutral highlights",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_density_preserving_saturation",
+    "family": "film",
+    "modes": "a",
+    "min": 4,
+    "name": "density-preserving saturation",
+    "visual": "rich deep color without fluorescent clipping",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_skin_tone_isolation",
+    "family": "film",
+    "modes": "a",
+    "min": 4,
+    "name": "skin-tone isolation",
+    "visual": "natural skin remains stable against shifted scenery",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_ilfochrome_gloss",
+    "family": "film",
+    "modes": "a",
+    "min": 4,
+    "name": "Ilfochrome gloss",
+    "visual": "glassy saturated print and deep blacks",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_cross_processed_e_6",
+    "family": "film",
+    "modes": "a",
+    "min": 4,
+    "name": "cross-processed E-6",
+    "visual": "unexpected reversal color shifts",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_polaroid_chemical_drift",
+    "family": "film",
+    "modes": "a",
+    "min": 4,
+    "name": "Polaroid chemical drift",
+    "visual": "milky shadows and warm color shifts",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_ilford_delta_3200",
+    "family": "mono",
+    "modes": "a",
+    "min": 3,
+    "name": "Ilford Delta 3200",
+    "visual": "coarse monochrome tonal texture",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_ilford_fp4",
+    "family": "mono",
+    "modes": "a",
+    "min": 3,
+    "name": "Ilford FP4",
+    "visual": "fine monochrome detail",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_kodak_t_max_100",
+    "family": "mono",
+    "modes": "a",
+    "min": 3,
+    "name": "Kodak T-Max 100",
+    "visual": "clean fine-grain black and white",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_infrared_wood_effect",
+    "family": "mono",
+    "modes": "a",
+    "min": 3,
+    "name": "infrared Wood effect",
+    "visual": "white foliage against dark sky in monochrome",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_panchromatic_monochrome",
+    "family": "mono",
+    "modes": "a",
+    "min": 3,
+    "name": "panchromatic monochrome",
+    "visual": "natural grayscale separation",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_nitrate_silver_glow",
+    "family": "mono",
+    "modes": "a",
+    "min": 3,
+    "name": "nitrate silver glow",
+    "visual": "luminous antique silver blacks",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_high_contrast_noir",
+    "family": "mono",
+    "modes": "a",
+    "min": 3,
+    "name": "high contrast noir",
+    "visual": "strong grayscale light and shadow separation",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_sabattier_effect",
+    "family": "analog",
+    "modes": "a",
+    "min": 5,
+    "name": "Sabattier effect",
+    "visual": "partial tonal reversal with luminous contour lines",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_wet_plate_edge_pooling",
+    "family": "analog",
+    "modes": "a",
+    "min": 5,
+    "name": "wet plate edge pooling",
+    "visual": "irregular chemical edges around sharp center",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_gum_bichromate",
+    "family": "analog",
+    "modes": "a",
+    "min": 5,
+    "name": "gum bichromate",
+    "visual": "soft pigmented photographic print",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_platinum_palladium_print",
+    "family": "analog",
+    "modes": "a",
+    "min": 5,
+    "name": "platinum palladium print",
+    "visual": "long matte tonal gradation",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_albumen_print",
+    "family": "analog",
+    "modes": "a",
+    "min": 5,
+    "name": "albumen print",
+    "visual": "antique purple-brown print character",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_bromoil",
+    "family": "analog",
+    "modes": "a",
+    "min": 5,
+    "name": "bromoil",
+    "visual": "soft ink-like photographic texture",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_chemigram",
+    "family": "analog",
+    "modes": "a",
+    "min": 5,
+    "name": "chemigram",
+    "visual": "chemical patterns across photographic surface",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_scanography",
+    "family": "analog",
+    "modes": "a",
+    "min": 5,
+    "name": "scanography",
+    "visual": "flatbed capture with crisp planar texture",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_emulsion_lift",
+    "family": "analog",
+    "modes": "a",
+    "min": 5,
+    "name": "emulsion lift",
+    "visual": "wrinkled transferred photographic surface",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_light_leak",
+    "family": "analog",
+    "modes": "a",
+    "min": 5,
+    "name": "light leak",
+    "visual": "edge fogged by stray light",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_mordancage_veil",
+    "family": "analog",
+    "modes": "a",
+    "min": 5,
+    "name": "mordancage veil",
+    "visual": "peeling photographic emulsion appears as translucent drapes",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_vinegar_syndrome_look",
+    "family": "analog",
+    "modes": "a",
+    "min": 5,
+    "name": "vinegar syndrome look",
+    "visual": "warped buckled archival film image",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_optical_printing",
+    "family": "analog",
+    "modes": "a",
+    "min": 5,
+    "name": "optical printing",
+    "visual": "softened analog composite edges",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_cigarette_burn_cue",
+    "family": "analog",
+    "modes": "a",
+    "min": 5,
+    "name": "cigarette burn cue",
+    "visual": "small circular reel-change cue near top corner",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_pre_flashed_negative",
+    "family": "analog",
+    "modes": "a",
+    "min": 5,
+    "name": "pre-flashed negative",
+    "visual": "softened contrast and lifted shadow floor",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_sun_dogs",
+    "family": "nature",
+    "modes": "a",
+    "min": 5,
+    "name": "sun dogs",
+    "visual": "bright secondary sunlike spots flank sun",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_st_elmo_glow",
+    "family": "nature",
+    "modes": "a",
+    "min": 5,
+    "name": "St Elmo glow",
+    "visual": "blue luminous corona on protruding structures",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_ball_lightning",
+    "family": "nature",
+    "modes": "a",
+    "min": 5,
+    "name": "ball lightning",
+    "visual": "glowing sphere in storm atmosphere",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_green_flash",
+    "family": "nature",
+    "modes": "a",
+    "min": 5,
+    "name": "green flash",
+    "visual": "brief green rim at horizon near setting sun",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_belt_of_venus",
+    "family": "nature",
+    "modes": "a",
+    "min": 5,
+    "name": "Belt of Venus",
+    "visual": "pink atmospheric band above shadowed horizon",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_earthshine",
+    "family": "nature",
+    "modes": "a",
+    "min": 5,
+    "name": "earthshine",
+    "visual": "dim illumination on dark portion of moon",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_zodiacal_light",
+    "family": "nature",
+    "modes": "a",
+    "min": 5,
+    "name": "zodiacal light",
+    "visual": "faint triangular sky glow",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_circumhorizontal_arc",
+    "family": "nature",
+    "modes": "a",
+    "min": 5,
+    "name": "circumhorizontal arc",
+    "visual": "spectral band across high clouds",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_shelf_cloud",
+    "family": "nature",
+    "modes": "a",
+    "min": 5,
+    "name": "shelf cloud",
+    "visual": "low rolling storm-cloud edge",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_supercell_sky",
+    "family": "nature",
+    "modes": "a",
+    "min": 5,
+    "name": "supercell sky",
+    "visual": "rotating layered storm-cloud structure",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_double_rainbow",
+    "family": "nature",
+    "modes": "a",
+    "min": 5,
+    "name": "double rainbow",
+    "visual": "two concentric spectral arcs",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_aurora_ribbons",
+    "family": "nature",
+    "modes": "a",
+    "min": 5,
+    "name": "aurora ribbons",
+    "visual": "flowing luminous curtains in night sky",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_bilateral_symmetry",
+    "family": "composition",
+    "modes": "a",
+    "min": 2,
+    "name": "bilateral symmetry",
+    "visual": "balanced mirrored arrangement around central axis",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_radial_symmetry",
+    "family": "composition",
+    "modes": "a",
+    "min": 2,
+    "name": "radial symmetry",
+    "visual": "elements radiate from one center",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_one_point_perspective",
+    "family": "composition",
+    "modes": "a",
+    "min": 2,
+    "name": "one-point perspective",
+    "visual": "parallel architectural lines converge centrally",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_two_point_perspective",
+    "family": "composition",
+    "modes": "a",
+    "min": 2,
+    "name": "two-point perspective",
+    "visual": "architecture converges toward two vanishing points",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_golden_spiral",
+    "family": "composition",
+    "modes": "a",
+    "min": 2,
+    "name": "golden spiral",
+    "visual": "visual attention follows a curved path",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_dynamic_diagonal",
+    "family": "composition",
+    "modes": "a",
+    "min": 2,
+    "name": "dynamic diagonal",
+    "visual": "environmental lines form a diagonal visual flow",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_visual_rhyme",
+    "family": "composition",
+    "modes": "a",
+    "min": 2,
+    "name": "visual rhyme",
+    "visual": "repeated shapes echo one another",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_s_curve",
+    "family": "composition",
+    "modes": "a",
+    "min": 2,
+    "name": "S-curve",
+    "visual": "curving leading line guides the eye",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_repeating_pattern",
+    "family": "composition",
+    "modes": "a",
+    "min": 2,
+    "name": "repeating pattern",
+    "visual": "regular visual forms frame subject",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_foreground_occlusion",
+    "family": "composition",
+    "modes": "a",
+    "min": 2,
+    "name": "foreground occlusion",
+    "visual": "partial foreground object frames scene",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_mirror_composition",
+    "family": "composition",
+    "modes": "a",
+    "min": 2,
+    "name": "mirror composition",
+    "visual": "reflections echo surrounding structure",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_color_isolation",
+    "family": "composition",
+    "modes": "a",
+    "min": 2,
+    "name": "color isolation",
+    "visual": "one dominant color stands apart from background",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_tiny_figure_scale",
+    "family": "composition",
+    "modes": "a",
+    "min": 2,
+    "name": "tiny figure scale",
+    "visual": "small human silhouette anchors monumental scene",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_floating_dust_motes",
+    "family": "atmosphere",
+    "modes": "a",
+    "min": 3,
+    "name": "floating dust motes",
+    "visual": "small particles illuminated in a beam",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_drifting_embers",
+    "family": "atmosphere",
+    "modes": "a",
+    "min": 3,
+    "name": "drifting embers",
+    "visual": "isolated glowing points in surrounding air",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_glowing_pollen",
+    "family": "atmosphere",
+    "modes": "a",
+    "min": 3,
+    "name": "glowing pollen",
+    "visual": "luminous fine particles drift in depth",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_luminous_spores",
+    "family": "atmosphere",
+    "modes": "a",
+    "min": 3,
+    "name": "luminous spores",
+    "visual": "soft glowing organic particles around scenery",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_backlit_rain",
+    "family": "atmosphere",
+    "modes": "a",
+    "min": 3,
+    "name": "backlit rain",
+    "visual": "individual illuminated droplets separated from background",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_heat_haze",
+    "family": "atmosphere",
+    "modes": "a",
+    "min": 3,
+    "name": "heat haze",
+    "visual": "ripples distort distant air",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_mist_layers",
+    "family": "atmosphere",
+    "modes": "a",
+    "min": 3,
+    "name": "mist layers",
+    "visual": "successive thin fog planes create depth",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_breath_vapor",
+    "family": "atmosphere",
+    "modes": "a",
+    "min": 3,
+    "name": "breath vapor",
+    "visual": "small natural cloud of condensation in cold air",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_light_threads",
+    "family": "atmosphere",
+    "modes": "a",
+    "min": 3,
+    "name": "light threads",
+    "visual": "fine luminous strands suspended in space",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_fiber_optic_haze",
+    "family": "atmosphere",
+    "modes": "a",
+    "min": 3,
+    "name": "fiber optic haze",
+    "visual": "lit filaments and fine atmospheric scatter",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_neon_smoke",
+    "family": "atmosphere",
+    "modes": "a",
+    "min": 3,
+    "name": "neon smoke",
+    "visual": "colored illuminated haze",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_volumetric_shadows",
+    "family": "atmosphere",
+    "modes": "a",
+    "min": 3,
+    "name": "volumetric shadows",
+    "visual": "solid dark shapes carve through lit fog",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_prism_spill",
+    "family": "atmosphere",
+    "modes": "a",
+    "min": 3,
+    "name": "prism spill",
+    "visual": "spectral colors spread through thin mist",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_drifting_petals",
+    "family": "atmosphere",
+    "modes": "a",
+    "min": 3,
+    "name": "drifting petals",
+    "visual": "isolated petals caught midair",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_uncanny",
+    "family": "mood",
+    "modes": "a",
+    "min": 2,
+    "name": "uncanny",
+    "visual": "ordinary details feel subtly impossible",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_awe",
+    "family": "mood",
+    "modes": "a",
+    "min": 2,
+    "name": "awe",
+    "visual": "monumental scene suggests wonder",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_defiant",
+    "family": "mood",
+    "modes": "a",
+    "min": 2,
+    "name": "defiant",
+    "visual": "confident rebellious visual attitude",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_triumphant",
+    "family": "mood",
+    "modes": "a",
+    "min": 2,
+    "name": "triumphant",
+    "visual": "strong aspirational presence",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_dreamlike",
+    "family": "mood",
+    "modes": "a",
+    "min": 2,
+    "name": "dreamlike",
+    "visual": "softly strange but coherent visual atmosphere",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_hypnagogic",
+    "family": "mood",
+    "modes": "a",
+    "min": 2,
+    "name": "hypnagogic",
+    "visual": "between waking reality and dream imagery",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_playful",
+    "family": "mood",
+    "modes": "a",
+    "min": 2,
+    "name": "playful",
+    "visual": "lighthearted visual absurdity",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_sublime",
+    "family": "mood",
+    "modes": "a",
+    "min": 2,
+    "name": "sublime",
+    "visual": "vast scale evokes wonder",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_electric",
+    "family": "mood",
+    "modes": "a",
+    "min": 2,
+    "name": "electric",
+    "visual": "energized color and visual rhythm",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_serene",
+    "family": "mood",
+    "modes": "a",
+    "min": 2,
+    "name": "serene",
+    "visual": "calm composition and restrained atmosphere",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_nostalgic",
+    "family": "mood",
+    "modes": "a",
+    "min": 2,
+    "name": "nostalgic",
+    "visual": "warm familiar visual memory",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_liminal",
+    "family": "mood",
+    "modes": "a",
+    "min": 2,
+    "name": "liminal",
+    "visual": "quiet transitional environment",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_vertiginous",
+    "family": "mood",
+    "modes": "a",
+    "min": 2,
+    "name": "vertiginous",
+    "visual": "perspective creates disorienting depth",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_fluid_abstraction",
+    "family": "abstract_pattern",
+    "modes": "a",
+    "min": 5,
+    "name": "fluid abstraction",
+    "visual": "flowing colored forms surround recognizable subject",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_color_field",
+    "family": "abstract_pattern",
+    "modes": "a",
+    "min": 5,
+    "name": "color field",
+    "visual": "broad restrained areas of color frame subject",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_op_art_waves",
+    "family": "abstract_pattern",
+    "modes": "a",
+    "min": 5,
+    "name": "op-art waves",
+    "visual": "contrasting lines create visual vibration",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_topographic_contours",
+    "family": "abstract_pattern",
+    "modes": "a",
+    "min": 5,
+    "name": "topographic contours",
+    "visual": "layered contour lines map environmental surfaces",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_generative_geometry",
+    "family": "abstract_pattern",
+    "modes": "a",
+    "min": 5,
+    "name": "generative geometry",
+    "visual": "repeating algorithmic-looking shapes form backdrop",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_vector_field",
+    "family": "abstract_pattern",
+    "modes": "a",
+    "min": 5,
+    "name": "vector field",
+    "visual": "curving lines visualize flow direction",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_ink_wash",
+    "family": "abstract_pattern",
+    "modes": "a",
+    "min": 5,
+    "name": "ink wash",
+    "visual": "soft bleeding pigment forms abstract surroundings",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_dendritic_crystal_pattern",
+    "family": "abstract_pattern",
+    "modes": "a",
+    "min": 5,
+    "name": "dendritic crystal pattern",
+    "visual": "branching fractal shapes frame subject",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_halftone_dot_field",
+    "family": "abstract_pattern",
+    "modes": "a",
+    "min": 5,
+    "name": "halftone dot field",
+    "visual": "printed dot patterns vary across background",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_cymatic_sand_mandala",
+    "family": "abstract_pattern",
+    "modes": "a",
+    "min": 5,
+    "name": "cymatic sand mandala",
+    "visual": "radial granular standing-wave geometry",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_light_abstraction",
+    "family": "abstract_pattern",
+    "modes": "a",
+    "min": 5,
+    "name": "light abstraction",
+    "visual": "defocused luminous forms frame a sharp portrait",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_hard_edge_abstraction",
+    "family": "abstract_pattern",
+    "modes": "a",
+    "min": 5,
+    "name": "hard-edge abstraction",
+    "visual": "clean geometric colored shapes behind subject",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_mercury_noir",
+    "family": "hybrid",
+    "modes": "a",
+    "min": 6,
+    "name": "mercury noir",
+    "visual": "mirror-like metallic floor under directional shadow",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_liquid_cathedral",
+    "family": "hybrid",
+    "modes": "a",
+    "min": 6,
+    "name": "liquid cathedral",
+    "visual": "stone-like vaults appear to flow into liquid",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_hyperglass_brutalism",
+    "family": "hybrid",
+    "modes": "a",
+    "min": 6,
+    "name": "hyperglass brutalism",
+    "visual": "monumental polished glass with refractive concrete forms",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_mirror_world_motel",
+    "family": "hybrid",
+    "modes": "a",
+    "min": 6,
+    "name": "mirror-world motel",
+    "visual": "ordinary motel reflected as an alternate space",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_time_frozen_ballroom",
+    "family": "hybrid",
+    "modes": "a",
+    "min": 6,
+    "name": "time-frozen ballroom",
+    "visual": "dancers and fabric appear paused in midair",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_gravity_flipped_diner",
+    "family": "hybrid",
+    "modes": "a",
+    "min": 6,
+    "name": "gravity-flipped diner",
+    "visual": "objects rest on ceiling while subject stands normally",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_liquid_mirror_desert",
+    "family": "hybrid",
+    "modes": "a",
+    "min": 6,
+    "name": "liquid-mirror desert",
+    "visual": "reflective desert floor bends horizon into liquid ripples",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_honey_glass_skyline",
+    "family": "hybrid",
+    "modes": "a",
+    "min": 6,
+    "name": "honey-glass skyline",
+    "visual": "translucent amber buildings refract distant scenery",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_chrome_fog_forest",
+    "family": "hybrid",
+    "modes": "a",
+    "min": 6,
+    "name": "chrome-fog forest",
+    "visual": "metallic tree reflections disappear into soft mist",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_slit_scan_city",
+    "family": "hybrid",
+    "modes": "a",
+    "min": 6,
+    "name": "slit-scan city",
+    "visual": "architectural edges stretch into temporal ribbons",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_hologram_fashion",
+    "family": "hybrid",
+    "modes": "a",
+    "min": 6,
+    "name": "hologram fashion",
+    "visual": "iridescent garment detail framed by optical diffraction",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_bioluminescent_highway",
+    "family": "hybrid",
+    "modes": "a",
+    "min": 6,
+    "name": "bioluminescent highway",
+    "visual": "roadside organic lights illuminate ordinary pavement",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_floating_archive",
+    "family": "hybrid",
+    "modes": "a",
+    "min": 6,
+    "name": "floating archive",
+    "visual": "doors hover in orderly rows above grounded floor",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_orbital_swimming_pool",
+    "family": "hybrid",
+    "modes": "a",
+    "min": 6,
+    "name": "orbital swimming pool",
+    "visual": "water surface curves into a ring around ordinary scenery",
+    "verification": "untested"
+  },
+  {
+    "id": "ax_cyanotype_hologram",
+    "family": "hybrid",
+    "modes": "a",
+    "min": 6,
+    "name": "cyanotype hologram",
+    "visual": "blue photographic tones with spectral reflected highlights",
+    "verification": "untested"
+  }
+]
