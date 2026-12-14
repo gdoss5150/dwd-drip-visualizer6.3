@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101014">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="DWD Drip Visualizer. Compose a photography prompt on your phone, with a local wardrobe, vehicle and technique catalog.">
+<title>Drip Visualizer · DWD</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='9' fill='%23101014'/%3E%3Cpath d='M4 10l8 6 6-11 6 11 8-6-4 15H8zm5 17h18v3H9z' fill='%23be9aff'/%3E%3C/svg%3E">
+<style>/*CSS*/</style>
+</head>
+<body>
+<header><div class="wrap header">
+  <div class="brand"><svg viewBox="0 0 43 39" width="42" height="39" aria-hidden="true"><path d="M3 9l10 7 8-13 8 13 11-7-4 19H7zM8 31h27v4H8z" fill="currentColor"/><path d="m21 16 3 5-3 4-3-4z" fill="#171222"/></svg>
+    <div>DRIP <span>VISUALIZER</span></div><sup>v24</sup></div>
+  <nav aria-label="Workspace">
+    <button data-tab="studio" aria-pressed="true"><i data-icon="sliders"></i>Studio</button>
+    <button data-tab="codex"><i data-icon="book"></i>Codex</button>
+    <button data-tab="saved"><i data-icon="bookmark"></i>Saved <small id="savedCount">0</small></button>
+  </nav>
+  <div class="tools"><button id="offline" aria-label="Download offline app" title="Download offline app"><i data-icon="download"></i><span>Get offline app</span></button><button id="help" class="icon" aria-label="Open guide" title="Guide"><i data-icon="help"></i></button></div>
+</div></header>
+<main class="wrap">
+  <noscript>Enable JavaScript to assemble a prompt on this device.</noscript>
+  <section id="studio">
+    <div class="controls">
+      <div class="line"><h1>Visual mode</h1><button class="link" id="reset"><i data-icon="reset"></i>Reset</button></div>
+      <div id="modes" role="group" aria-label="Visual mode"></div>
+      <div class="settings panel">
+        <div class="tabs" role="group" aria-label="Settings">
+          <button data-panel="direction" aria-pressed="true"><i data-icon="sliders"></i>Direction</button>
+          <button data-panel="character"><i data-icon="person"></i>Character<i id="lockMark" data-icon="lock" hidden></i></button>
+          <button data-panel="scene"><i data-icon="frame"></i>Scene</button>
+        </div>
+        <section id="direction" class="fields">
+          <label>Substyle<select id="substyle"></select></label>
+          <label>Camera<select id="camera"></select></label>
+          <label>Treatment<select id="treatment"></select></label>
+          <label>Vehicle<select id="vehicle"></select></label>
+          <label>Target engine<select id="engine"></select></label>
+          <label>Aspect ratio<select id="ratio"></select></label>
+          <div class="wide scale">
+            <label class="line" for="intensity">Visual intensity <output id="level"></output></label>
+            <input id="intensity" type="range" min="1" max="7" step="1">
+            <div class="scaleText"><span>Reality</span><span>Surreal</span></div>
+          </div>
+        </section>
+        <section id="character" class="fields" hidden>
+          <div class="wide lockrow"><div><b>Character lock</b><p id="lockNote">Hold these four traits across new scenes.</p></div><label class="switch"><input id="lock" type="checkbox" aria-label="Lock character"><span></span></label></div>
+          <label>Sex<select id="sex"></select></label><label>Hairstyle<select id="hair"></select></label>
+          <label>Body style<select id="body"></select></label><label>Skin tone<select id="skin"></select></label>
+          <label class="wide">Reference direction <textarea id="ref" rows="3" maxlength="600" placeholder="Keep the face and hair from my reference photo."></textarea></label>
+          <p class="wide note">Attach the reference in your image tool. This field adds a written instruction only.</p>
+        </section>
+        <section id="scene" class="fields" hidden>
+          <label class="wide">Location<select id="location"></select></label>
+          <label>Time of day<select id="time"></select></label><label>Camera height<select id="height"></select></label>
+          <label>Crop<select id="crop"></select></label><label>Vehicle pool<select id="pool"></select></label>
+          <label class="wide">Vehicle model<select id="model"></select></label>
+          <label class="wide">Repeatable seed<input id="seed" maxlength="96" spellcheck="false" autocomplete="off" placeholder="Leave empty to vary each take"></label>
+        </section>
+        <div class="pin" id="pin"><button id="pick" class="link"><i data-icon="sparkles"></i><span id="pinText">Choose a technique</span></button><button class="icon" id="unpin" aria-label="Clear technique" hidden><i data-icon="close"></i></button></div>
+      </div>
+      <div id="notice" role="alert" hidden></div>
+    </div>
+    <article class="panel preview" id="preview" aria-label="Prompt output">
+      <div class="line outhead"><h2><i data-icon="file"></i>Prompt</h2>
+        <div class="tools">
+          <button class="icon" aria-label="Edit prompt" title="Edit prompt" id="edit"><i data-icon="edit"></i></button>
+          <button class="icon" aria-label="Save prompt" title="Save prompt" id="save"><i data-icon="bookmark"></i></button>
+          <button class="icon" aria-label="Download prompt" title="Download text file" id="download"><i data-icon="download"></i></button>
+        </div>
+      </div>
+      <div class="format" role="group" aria-label="Prompt format"><button data-format="prompt" aria-pressed="true">15 slots</button><button data-format="clean">Clean text</button><button data-format="set">3-shot set</button></div>
+      <div class="paper" id="output" role="region" aria-label="Prompt text" tabindex="0"></div>
+      <div class="line stats"><span id="length"></span><span id="target"></span></div>
+      <div class="actions"><button id="generate" class="primary"><i data-icon="shuffle"></i>Generate<span> prompt</span></button><button id="copy" class="secondary"><i data-icon="copy"></i>Copy</button></div>
+    </article>
+  </section>
+  <section id="codex" class="page" hidden>
+    <div class="line"><h1>Visual codex</h1><button class="link" data-back>Back to studio</button></div>
+    <div class="filters">
+      <div class="format"><button data-bank="active" aria-pressed="true">Techniques</button><button data-bank="extra">Companion</button></div>
+      <input type="search" id="query" placeholder="Search names and visual descriptions" aria-label="Search the codex">
+      <select id="family" aria-label="Technique family"></select>
+    </div>
+    <div class="line description"><p id="matches" aria-live="polite"></p><label class="check" id="filterLabel"><input id="compatible" type="checkbox">Fits my settings</label></div>
+    <p id="bankNote" class="note"></p><div id="techniques" class="cards"></div>
+    <button id="more" class="secondary">Load more</button>
+  </section>
+  <section id="saved" class="page" hidden>
+    <div class="line"><h1>Saved prompts</h1><button class="link" data-back>Back to studio</button></div>
+    <p class="note" id="storageNote"></p>
+    <div id="shelf" class="cards"></div>
+    <div class="empty" id="empty"><i data-icon="bookmark"></i><h2>Keep your favorite takes here</h2><p>Tap the bookmark above a prompt to save its text and settings.</p><button class="secondary" data-back>Open studio</button></div>
+  </section>
+  <footer><span>Dough Pour Down Productions</span><span>Text prompts only · Runs on your device</span></footer>
+</main>
+<dialog id="dialog"><div class="line"><h2 id="dialogTitle"></h2><button id="close" class="icon" aria-label="Close"><i data-icon="close"></i></button></div><div id="dialogContent"></div></dialog>
+<div role="status" id="toast" hidden></div>
+<script id="bank" type="application/json">/*BANK*/</script>
+<script>/*SCRIPT*/</script>
+</body></html>
