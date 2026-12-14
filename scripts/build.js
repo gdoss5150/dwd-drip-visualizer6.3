@@ -16,3 +16,7 @@ const output=path.join(root,'dist');
 fs.mkdirSync(output,{recursive:true});
 fs.writeFileSync(path.join(output,'index.html'),html);
 console.log('Built dist/index.html ('+Buffer.byteLength(html)+' bytes)');
+if (process.argv.includes('--release')) {
+  fs.writeFileSync(path.join(root,'Drip-Visualizer.html'),html);
+  console.log('Updated Drip-Visualizer.html');
+}
