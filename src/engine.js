@@ -267,11 +267,13 @@ function createStudio(bank) {
       ['CONSISTENCY',coherent],['REALISM',end+flags]
     ];
     const slots=items.map(([label,body],i)=>`[${i+1} ${label}] ${body}`);
-    const clothes=[top,w.bottom?.name,w.outer?.name,w.shoes,w.jewelry==='none'?null:w.jewelry].filter(Boolean).join(', ');
+    const tight=crop==='head and shoulders';
+    const clothes=(tight?[top,w.outer?.name]:[top,w.bottom?.name,w.outer?.name,w.shoes,w.jewelry==='none'?null:w.jewelry]).filter(Boolean).join(', ');
+    const carLine=car&&tight?'The '+car.name+' with '+car.paint+' sits softly out of focus in the background':car?.description;
     const sentences=[`${style}, ${intent[s.mode]}`,subject,'Wearing '+clothes,
       `${pose} at ${l.name}, ${detail}, ${time} in ${l.season}, ${l.temp} and ${l.weather}`,
-      car?.description||'Keep the scene vehicle-free',camera,look,photo,framing,coherent,end];
-    const clean=sentences.filter(Boolean).map(t=>t[0].toUpperCase()+t.slice(1).replace(/[. ]+$/,'')).join('. ')+'.'+flags;
+      carLine||'Keep the scene vehicle-free',camera,look,photo,framing,coherent,end];
+    const clean=sentences.filter(Boolean).map(t=>(t.startsWith('iPhone')?'i':t[0].toUpperCase())+t.slice(1).replace(/[. ]+$/,'')).join('. ')+'.'+flags;
     return {items,slots,prompt:slots.join(' | '),clean};
   }
 
@@ -303,7 +305,28 @@ function createStudio(bank) {
     const data={s,l,person,w,car,pose,selected,cam,time,style,crop,height,anchor};
     return {...data,...render(data)};
   }
-  return {defaults, choices, levels, poolNames, targets, ratios, crops, heights, identities,
+  // Deliberately change only camera blocking and pose. Never re-roll styling.
+  function photoSet(take) {
+    const {car,anchor}=take;
+    const shots=[
+      ['Establishing shot','eye-level','full body',
+        car?'standing beside the parked car, both fully in frame':'standing with relaxed shoulders, environment stretching behind'],
+      ['Three-quarter shot','low-angle','3/4',
+        car?'one hand resting on the driver door, eyes off camera':'turning three quarters toward the camera, eyes off lens'],
+      ['Close portrait','eye-level','head and shoulders',
+        'chin slightly lifted, eyes meeting the lens, relaxed jaw']
+    ];
+    return shots.map(([title,height,crop,pose],i)=>{
+      const view={...take,anchor:String(anchor)+'-'+(i+1),height,crop,pose};
+      // A tighter view changes what is visible, never what the subject wears.
+      const base=render(view);
+      const framing=i===0?'Show the whole figure and the setting.':i===1?
+        'Frame from mid-thigh up. Keep the light direction unchanged.':
+        'Only the face and shoulders are visible. Keep the setting soft in the background.';
+      return {title,pose,crop,height,text:framing+' '+base.clean};
+    });
+  }
+  return {photoSet, defaults, choices, levels, poolNames, targets, ratios, crops, heights, identities,
     compile, resolveCharacter, budget, heroes, eligible, scenes, cameras, wardrobeOK, modes};
 }
 if (typeof module!=='undefined' && module.exports) module.exports=createStudio;

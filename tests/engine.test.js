@@ -143,3 +143,18 @@ test('CLI supports clean prose and fails clearly on unknown input',()=>{
     compile({mode:'abstract',seed:'club',intensity:6}).clean);
   assert.notEqual(spawnSync(process.execPath,[cli,'--fake']).status,0);
 });
+
+test('photo sets keep the subject, lighting, outfit, location and vehicle across three different frames',()=>{
+  for (const mode of Object.keys(b.MODES)) for (const vehicle of [true,false]) {
+    const take=compile({mode,vehicle,seed:'studio',engine:'Midjourney'});
+    const shots=studio.photoSet(take);
+    assert.equal(new Set(shots.map(s=>s.crop)).size,3);
+    assert.equal(new Set(shots.map(s=>s.pose)).size,3);
+    for (const shot of shots) {
+      for (const item of [take.l.name,take.cam,take.person.skin,(take.w.top||take.w.outfit).name,take.car?.name].filter(Boolean)) {
+        assert.ok(shot.text.includes(item),item);
+      }
+      assert.ok(shot.text.endsWith('--ar 9:16 --style raw'));
+    }
+  }
+});
