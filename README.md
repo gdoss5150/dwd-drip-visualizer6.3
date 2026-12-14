@@ -54,7 +54,7 @@ Open `dist/index.html`. It should match `Drip-Visualizer.html` byte for byte. Af
 
 ## Catalog
 
-The December 2026 v23 data carries forward into the v24 codebase. It includes 42 locations, 77 vehicles across four pools, 113 garments and 541 named techniques. The 342 Abstract additions are included in those 541. A separate 281-entry curated companion has 171 exact name matches with the active bank. It is searchable for inspiration and does not change automatic selection odds. Names and IDs do not measure the number of distinct visual concepts.
+The December 2026 v23 data carries forward into the v24 codebase. It includes 42 locations, 77 vehicles across four pools, 113 garments and 541 named techniques. The compiler can currently pin 536 in compatible scenes. Five are deliberately excluded from automatic or pinned output. The 342 Abstract additions are included in those 541. A separate 281-entry curated companion has 171 exact name matches with the active bank. It is searchable for inspiration and does not change automatic selection odds. Names and IDs do not measure the number of distinct visual concepts.
 
 ## Maintenance
 

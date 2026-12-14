@@ -34,7 +34,7 @@
 - `assets/scenes.v23.json` contains the versioned identity, scene, fashion, pose, vehicle, camera and style banks.
 - `assets/techniques.v23.json` holds the active entries, with ID, family, minimum, mode mask, name, visible result and verification state. Mode letters are c for Candid, m for Cinematic, v for Vogue and a for Abstract. The 342 expansion rows match the v23 standalone Abstract data.
 - `assets/companion.v23.json` is a browse-and-copy reference. Constraint tags and name matches are informational. Inclusion here never makes an entry automatic.
-- Some entries remain searchable while blocked by compatibility rules. Catalog size does not imply that every item can appear in every mode. Do not claim that different ID strings settle semantic duplication.
+- Five entries remain searchable while blocked by compatibility rules. Anamorphic mumps, spaghettification and anamorphosis conflict with the anatomy safeguard. Day-night paradox conflicts with the single time-of-day rule. Selenium toning has a purple cast incompatible with neutral grayscale. Catalog size does not imply that every item can appear in every mode. Do not claim that different ID strings settle semantic duplication.
 - Manually edited text is user-controlled. The compatibility rules apply to generated drafts only. A repeated seed controls local choices within the same build and state. It cannot control downstream image generation.
 
 ## Reusing the compiler

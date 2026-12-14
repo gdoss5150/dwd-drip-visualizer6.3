@@ -1,5 +1,10 @@
 # Changes
 
+## 24.0.1 · December 14, 2026
+
+- Correct two substring filters. Panchromatic and orthochromatic monochrome can now be selected in black and white. Distortion of a surface no longer triggers the face-distortion rule for PS1 affine warp.
+- Exercise the whole active catalog. Verify that 536 techniques can be pinned and that five deliberate exclusions stay blocked.
+
 ## 24.0.0 · December 14, 2026
 
 Initial release candidate for this repository. Built from the December 11 v23 JavaScript app and data.

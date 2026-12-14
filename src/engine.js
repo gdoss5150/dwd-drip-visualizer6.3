@@ -43,8 +43,8 @@ function createStudio(bank) {
     'Visual Candy':/light|liquid|mirror|prism|cymatic|spectral|ferrofluid|glass/i
   };
   const byID = new Map(CODEX.map(t=>[t.id,t]));
-  const colorOnly = /rainbow|spectral|iridescen|magenta|cyan|purple|blue-green|red-cyan|colo[u]?r|phosphor green|prussian.blue|two.tone|gold leaf|pink|holograph|chromatic|dichroic|neon smoke|aurora|glowing pollen|cyanotype|sepia|warm red|rgb|lissajous oscilloscope|anaglyph|redscale|purplish|turquoise|green flash|prismatic dispersion|red branching/i;
-  const forbidden = /anamorphic mumps|spaghettification|anamorphosis|wide.angle close.up|face.*(melt|stretch|distort)|extra limbs|six fingers|day-night paradox/i;
+  const colorOnly = /rainbow|spectral|iridescen|magenta|cyan|purple|blue-green|red-cyan|colo[u]?r|phosphor green|prussian.blue|two.tone|gold leaf|pink|holograph|\bchromatic\b|dichroic|neon smoke|aurora|glowing pollen|cyanotype|sepia|warm red|rgb|lissajous oscilloscope|anaglyph|redscale|purplish|turquoise|green flash|prismatic dispersion|red branching/i;
+  const forbidden = /anamorphic mumps|spaghettification|anamorphosis|wide.angle close.up|\b(faces?|facial)\b.*(melt|stretch|distort)|extra limbs|six fingers|day-night paradox/i;
 
   function random(seed) {
     if (!seed) return Math.random;

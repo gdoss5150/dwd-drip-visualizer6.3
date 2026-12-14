@@ -289,7 +289,7 @@
       ['Build a set.','The 3-shot set keeps the subject, outfit, vehicle and scene. Copy each frame separately into your image tool. A shared prompt cannot guarantee identical faces.'],
       ['Use the codex.','Search the active techniques or browse the curated companion. Manual pins must fit your current settings. Effects are descriptions, not verified image results.'],
       ['Stay offline.','The app makes text. No rendering, API key or account is needed in the downloaded file. Settings and bookmarks stay in this browser when storage is available.'],
-      ['DWD Drip Visualizer v24.0.0','Dough Pour Down Productions · MIT license. Original illustrations identify modes. They do not depict the generated prompt.']
+      ['DWD Drip Visualizer v24.0.1','Dough Pour Down Productions · MIT license. Original illustrations identify modes. They do not depict the generated prompt.']
     ];
     const content=paras.map(([label,info])=>{const p=node('p');p.append(node('b','',label+' '),info);return p});
     modal('Studio guide',...content);

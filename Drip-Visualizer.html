@@ -316,8 +316,8 @@ function createStudio(bank) {
     'Visual Candy':/light|liquid|mirror|prism|cymatic|spectral|ferrofluid|glass/i
   };
   const byID = new Map(CODEX.map(t=>[t.id,t]));
-  const colorOnly = /rainbow|spectral|iridescen|magenta|cyan|purple|blue-green|red-cyan|colo[u]?r|phosphor green|prussian.blue|two.tone|gold leaf|pink|holograph|chromatic|dichroic|neon smoke|aurora|glowing pollen|cyanotype|sepia|warm red|rgb|lissajous oscilloscope|anaglyph|redscale|purplish|turquoise|green flash|prismatic dispersion|red branching/i;
-  const forbidden = /anamorphic mumps|spaghettification|anamorphosis|wide.angle close.up|face.*(melt|stretch|distort)|extra limbs|six fingers|day-night paradox/i;
+  const colorOnly = /rainbow|spectral|iridescen|magenta|cyan|purple|blue-green|red-cyan|colo[u]?r|phosphor green|prussian.blue|two.tone|gold leaf|pink|holograph|\bchromatic\b|dichroic|neon smoke|aurora|glowing pollen|cyanotype|sepia|warm red|rgb|lissajous oscilloscope|anaglyph|redscale|purplish|turquoise|green flash|prismatic dispersion|red branching/i;
+  const forbidden = /anamorphic mumps|spaghettification|anamorphosis|wide.angle close.up|\b(faces?|facial)\b.*(melt|stretch|distort)|extra limbs|six fingers|day-night paradox/i;
 
   function random(seed) {
     if (!seed) return Math.random;
@@ -977,7 +977,7 @@ function modeArt(mode) {
       ['Build a set.','The 3-shot set keeps the subject, outfit, vehicle and scene. Copy each frame separately into your image tool. A shared prompt cannot guarantee identical faces.'],
       ['Use the codex.','Search the active techniques or browse the curated companion. Manual pins must fit your current settings. Effects are descriptions, not verified image results.'],
       ['Stay offline.','The app makes text. No rendering, API key or account is needed in the downloaded file. Settings and bookmarks stay in this browser when storage is available.'],
-      ['DWD Drip Visualizer v24.0.0','Dough Pour Down Productions · MIT license. Original illustrations identify modes. They do not depict the generated prompt.']
+      ['DWD Drip Visualizer v24.0.1','Dough Pour Down Productions · MIT license. Original illustrations identify modes. They do not depict the generated prompt.']
     ];
     const content=paras.map(([label,info])=>{const p=node('p');p.append(node('b','',label+' '),info);return p});
     modal('Studio guide',...content);

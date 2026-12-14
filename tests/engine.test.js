@@ -158,3 +158,26 @@ test('photo sets keep the subject, lighting, outfit, location and vehicle across
     }
   }
 });
+
+test('catalog filters distinguish monochrome, surfaces and deliberate exclusions',()=>{
+  const blocked=[];
+  for (const t of b.CODEX) {
+    let result;
+    search: for (const treatment of ['Color','Black & White']) {
+      for (const vehicle of [false,true]) {
+        for (const time of ['','sunset','night','afternoon']) {
+          const s={...studio.defaults,mode:'abstract',time,vehicle,intensity:7,treatment};
+          if (!studio.scenes(s).some(l=>studio.eligible(t,s,l,'Hasselblad medium format'))) continue;
+          result=compile({...s,effect:t.id,seed:'catalog-check'});
+          break search;
+        }
+      }
+    }
+    if (result) {
+      assert.ok(result.selected.some(e=>e.id===t.id),t.id);
+      verify(result);
+    } else blocked.push(t.id);
+  }
+  assert.deepEqual(blocked.sort(),['anamorphic_mumps','ax_anamorphosis','ax_day_night_paradox',
+    'selenium_toning','spaghettification']);
+});
