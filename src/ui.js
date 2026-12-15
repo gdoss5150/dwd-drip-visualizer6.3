@@ -37,14 +37,24 @@
   const pretty=s=>s.replaceAll('_',' ').replace(/^./,c=>c.toUpperCase());
   const fresh=()=>Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,11);
   const initial=(anchor=1)=>({s:{...E.defaults},locked:null,anchor,roll:fresh(),recent:[],edits:{}});
+  const profilesAPI=characterProfiles(E.identities);
+  let profiles=[];
   const storeKey='dwd-drip-24';
   let state=initial(), saved=[], serial=1, format='prompt', current, persistOK=true;
   let pool='active', visible=21, timer, lastError='';
   try {
     const prior=JSON.parse(localStorage.getItem(storeKey)||'null');
     if (prior) {
-      if (prior.state?.s) { E.compile(prior.state.s,prior.state); state=prior.state; }
-      saved=Array.isArray(prior.saved)?prior.saved.slice(0,60):[];
+      profiles=profilesAPI.restore(prior.profiles);
+      const valid=record=>{
+        if (!record?.s || !Array.isArray(record.recent) || !record.edits ||
+            typeof record.edits!=='object' || Array.isArray(record.edits) ||
+            Object.values(record.edits).some(v=>typeof v!=='string')) return false;
+        try { E.compile(record.s,record); return true; } catch { return false; }
+      };
+      if (valid(prior.state)) state=prior.state;
+      saved=Array.isArray(prior.saved)?prior.saved.slice(0,60).filter(t=>
+        typeof t?.text==='string' && ['prompt','clean','set'].includes(t.format) && valid(t.state)):[];
       serial=Number.isSafeInteger(prior.serial)?Math.max(1,prior.serial):1;
       format=['prompt','clean','set'].includes(prior.format)?prior.format:'prompt';
     } else {
@@ -55,7 +65,7 @@
     }
   } catch { /* malformed or unavailable storage is non-fatal */ }
   function persist(){
-    try {localStorage.setItem(storeKey,JSON.stringify({state,saved,serial,format}));persistOK=true}
+    try {localStorage.setItem(storeKey,JSON.stringify({state,saved,serial,format,profiles}));persistOK=true}
     catch {persistOK=false}
     $('savedCount').textContent=saved.length;
     $('storageNote').textContent=persistOK?'Stored in this browser only. Export important takes before clearing browser data.':
@@ -116,7 +126,7 @@
     options('pool',Object.entries(E.poolNames),true);
     options('model',(s.pool?bank.VEH[s.pool]:Object.values(bank.VEH).flat()).slice().sort(),true);
     options('location',bank.LOC.map(l=>[String(l.id),l.name]).sort((a,b)=>a[1].localeCompare(b[1])),true);
-    for (const k of Object.keys(s)) {
+    for (const k of Object.keys(E.defaults)) {
       const el=$(k);if(el&&el.value!==String(s[k])) el.value=String(s[k]);
     }
     const locked=!!state.locked;
@@ -216,6 +226,44 @@
     modal('Edit prompt',node('p','note','Changes apply to this format. Other formats keep their generated text.'),editing,ok);
     editing.focus();
   }
+  function listProfiles(selected=0) {
+    const select=$('profiles');
+    options('profiles',profiles.length?profiles.map((item,i)=>[String(i),item.name]):[['','None saved yet']]);
+    select.selectedIndex=selected;
+    select.disabled=$('useProfile').disabled=$('removeProfile').disabled=!profiles.length;
+  }
+  function saveProfile() {
+    if (!current) {toast('Resolve scene settings first.');return}
+    const field=node('input'), error=node('p','note');
+    field.maxLength=40;field.placeholder='Character name';field.autocomplete='off';
+    field.setAttribute('aria-label','Character name');error.setAttribute('role','alert');
+    const save=button('Save character',()=>{
+      try {profiles=profilesAPI.add(profiles,field.value,current.person)}
+      catch(e){error.textContent=e.message;field.focus();return}
+      listProfiles(profiles.length-1);persist();$('dialog').close();
+      toast(persistOK?'Character saved':'Saved for this session only');
+    },'primary');
+    field.onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing)save.click()};
+    modal('Save character',node('p','note','Save the current four traits. Reference text and the scene stay out of this profile.'),field,error,save);
+    field.focus();
+  }
+  function useProfile() {
+    const profile=profiles[$('profiles').selectedIndex];
+    if(!profile)return;
+    change(s=>{
+      state.locked={...profile.traits};
+      Object.assign(s,state.locked,{ref:''});
+      toast('Character loaded and locked');
+    });
+  }
+  function removeProfile() {
+    const i=$('profiles').selectedIndex;
+    if(!profiles[i])return;
+    confirmAction('Remove character?',profiles[i].name+' will be removed. The current scene and bookmarks stay unchanged.',()=>{
+      profiles.splice(i,1);listProfiles();persist();
+      toast(persistOK?'Profile removed':'Storage unavailable. Removal applies to this session only.');
+    },'Remove');
+  }
   function saveTake(){
     if(saved.some(t=>t.text===textNow())) {tab('saved');return}
     if(saved.length>=60) {toast('60 takes saved. Remove one before saving another.');return}
@@ -289,7 +337,7 @@
       ['Build a set.','The 3-shot set keeps the subject, outfit, vehicle and scene. Copy each frame separately into your image tool. A shared prompt cannot guarantee identical faces.'],
       ['Use the codex.','Search the active techniques or browse the curated companion. Manual pins must fit your current settings. Effects are descriptions, not verified image results.'],
       ['Stay offline.','The app makes text. No rendering, API key or account is needed in the downloaded file. Settings and bookmarks stay in this browser when storage is available.'],
-      ['DWD Drip Visualizer v24.0.1','Dough Pour Down Productions · MIT license. Original illustrations identify modes. They do not depict the generated prompt.']
+      ['DWD Drip Visualizer v24.1.0','Dough Pour Down Productions · MIT license. Original illustrations identify modes. They do not depict the generated prompt.']
     ];
     const content=paras.map(([label,info])=>{const p=node('p');p.append(node('b','',label+' '),info);return p});
     modal('Studio guide',...content);
@@ -317,6 +365,10 @@
       if(['intensity','seed','ref'].includes(key))el.oninput=update;
       else el.onchange=update;
     }
+    listProfiles();
+    $('addProfile').onclick=saveProfile;
+    $('useProfile').onclick=useProfile;
+    $('removeProfile').onclick=removeProfile;
     $('lock').onchange=()=>{const lock=$('lock').checked;change(s=>{
       state.locked=lock?(current?.person||E.resolveCharacter(s)):null;
       if(state.locked) Object.assign(s,state.locked);
@@ -327,7 +379,7 @@
     $('unpin').onclick=()=>setOption('effect','');
     $('offline').onclick=()=>download('DWD-Drip-Visualizer-v24.html',portable(),'text/html');
     $('help').onclick=guide;
-    $('reset').onclick=()=>confirmAction('Reset studio?','Restore defaults and release all locks. Saved prompts stay in this browser.',()=>{
+    $('reset').onclick=()=>confirmAction('Reset studio?','Restore defaults and release all locks. Saved prompts and profiles stay in this browser.',()=>{
       state=initial(++serial);format='prompt';panel('direction');render();toast('Studio reset');
     },'Reset');
     $('generate').onclick=generate;$('save').onclick=saveTake;$('edit').onclick=edit;

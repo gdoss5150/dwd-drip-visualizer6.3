@@ -48,6 +48,15 @@
         </section>
         <section id="character" class="fields" hidden>
           <div class="wide lockrow"><div><b>Character lock</b><p id="lockNote">Hold these four traits across new scenes.</p></div><label class="switch"><input id="lock" type="checkbox" aria-label="Lock character"><span></span></label></div>
+          <div class="wide profile">
+            <label>Saved characters<select id="profiles"></select></label>
+            <div class="line">
+              <button id="useProfile" class="link">Load &amp; lock</button>
+              <button id="addProfile" class="link">Save current</button>
+              <button id="removeProfile" class="link">Remove</button>
+            </div>
+            <p class="note">Profiles keep four traits on this device. Loading one clears the previous reference direction.</p>
+          </div>
           <label>Sex<select id="sex"></select></label><label>Hairstyle<select id="hair"></select></label>
           <label>Body style<select id="body"></select></label><label>Skin tone<select id="skin"></select></label>
           <label class="wide">Reference direction <textarea id="ref" rows="3" maxlength="600" placeholder="Keep the face and hair from my reference photo."></textarea></label>
