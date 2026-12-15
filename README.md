@@ -11,14 +11,15 @@ Build a connected set of image prompts for a record cover, a promo portrait and 
 1. Save **Drip-Visualizer.html** from this repo and open it with a modern browser. If GitHub displays source, use **Download raw file**. No install, key or server is needed.
 2. Pick **Cinematic** and **Southern Chrome**. Under **Scene**, choose **1996 Chevrolet Impala SS**. Use **Character** to set the look and enable character lock.
 3. Tap **Generate**. Choose **3-shot set** and copy the establishing shot, three-quarter shot or close portrait into your image tool. **Clean text** generates a single flowing prompt. **15 slots** keeps every choice labeled.
-4. Bookmark a take to reopen it later. Use the download icon beside Prompt to save a text copy.
+4. Under **Character**, tap **Save current** to name a character. **Load & lock** restores four traits in a different scene and clears the old reference direction. The studio stores up to 24 profiles in the current browser.
+5. Bookmark a take to reopen it later. Use the download icon beside Prompt to save a text copy.
 
 The four illustrated covers select visual modes. The output is text. Image rendering, reference photos, pricing and model access belong to the image service you choose. Character locks and seeds preserve prompt choices. Appearance in a generated picture can still vary.
 
 ## What happens on your device
 
 - The standalone file includes the compiler, illustrations, styles and catalogs. It makes no network requests. There are no external runtime dependencies or usage counters.
-- The current draft, lock, recent locations and up to 60 bookmarks use local browser storage when available. Browser cleanup, private tabs, opening a file at a different path or switching devices can hide or erase them. Export important prompts as text.
+- The current draft, character profiles, lock, recent locations and up to 60 bookmarks use local browser storage when available. Browser cleanup, private tabs, opening a file at a different path or switching devices can hide or erase them. Export important prompts as text.
 - Copy uses the system clipboard. Downloading the app creates a clean copy without bookmarks. Avoid putting personal details in public bug reports.
 
 ## Use the compiler in another project

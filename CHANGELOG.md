@@ -1,5 +1,11 @@
 # Changes
 
+## 24.1.0 · Unreleased
+
+- Save, load, lock and remove named character profiles locally. Store only resolved identity traits with each name. Clear stale reference instructions when switching characters.
+- Reject duplicate names and ignore invalid stored records. Add a manual build artifact for offline testing.
+
+
 ## 24.0.1 · December 14, 2026
 
 - Correct two substring filters. Panchromatic and orthochromatic monochrome can now be selected in black and white. Distortion of a surface no longer triggers the face-distortion rule for PS1 affine warp.

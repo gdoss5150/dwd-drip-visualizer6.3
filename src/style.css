@@ -169,3 +169,8 @@ dialog b{color:var(--accent)}
   .fields{padding:11px}.mode>span{font-size:.91rem}.stats{font-size:.76rem}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.profile{padding:14px;border:1px solid var(--border);border-radius:14px;min-width:0}
+.profile .line{gap:4px;flex-wrap:wrap}
+.profile button{min-height:44px}
+.profile button:disabled{opacity:.45}
+#dialogContent input{margin:10px 0}
